@@ -27,7 +27,7 @@ const PrivacyForm = () => {
   };
 
   return (
-    <form onSubmit={handleSubmit} className="rounded-[20px] bg-white p-6 lg:p-[42px]">
+    <form onSubmit={handleSubmit} className="rounded-[20px] bg-surface p-6 lg:p-[42px]">
       {fields.map((field) => (
         <fieldset key={field.id} className="mb-8 space-y-2">
           <label htmlFor={field.id} className="text-tagline-1 block font-medium text-secondary">
@@ -50,7 +50,7 @@ const PrivacyForm = () => {
         </label>
         <label htmlFor="agree-terms" className="text-tagline-3 cursor-pointer text-secondary/60">
           I agree with the{' '}
-          <Link href="/terms-conditions" className="text-tagline-3 text-primary-500 underline">
+          <Link href="/terms-conditions" className="text-tagline-3 text-primary-400 underline">
             terms and conditions
           </Link>
         </label>

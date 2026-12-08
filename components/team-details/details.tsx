@@ -48,7 +48,7 @@ const Details = ({ data, content }: DetailsProps) => {
           <RevealAnimation
             asChild={false}
             delay={0.2}
-            className="border-background-4 bg-secondary relative col-span-12 space-y-2.5 overflow-hidden rounded-[20px] border backdrop-blur-[12.5px] md:col-span-5"
+            className="border-background-4 bg-card relative col-span-12 space-y-2.5 overflow-hidden rounded-[20px] border backdrop-blur-[12.5px] md:col-span-5"
           >
             <div className="pointer-events-none absolute -right-[105%] -bottom-[15%] -z-10 size-[860px] -rotate-[75deg]">
               <Image src={gradientImg} alt="gradient" className="size-full object-contain" />

@@ -11,7 +11,7 @@ const FunFactsGrid = () => {
           value={120}
           suffix="+"
           label="Projects Successfully Delivered"
-          className="border-stroke-3 col-span-12 h-[186px] border bg-white md:col-span-6 xl:col-span-3"
+          className="border-stroke-3 col-span-12 h-[186px] border bg-surface md:col-span-6 xl:col-span-3"
         />
       </RevealAnimation>
       <RevealAnimation delay={0.2}>
@@ -29,7 +29,7 @@ const FunFactsGrid = () => {
           value={50}
           suffix="+"
           label="Global Brands Served"
-          className="border-stroke-3 col-span-12 h-[251px] border bg-white md:col-span-6 xl:col-span-3"
+          className="border-stroke-3 col-span-12 h-[251px] border bg-surface md:col-span-6 xl:col-span-3"
         />
       </RevealAnimation>
       <RevealAnimation delay={0.4}>
@@ -38,7 +38,7 @@ const FunFactsGrid = () => {
           suffix="+ Years"
           label="Industry Experience"
           media={ns27}
-          className="relative col-span-12 h-[373px] bg-white md:col-span-6 xl:col-span-3"
+          className="relative col-span-12 h-[373px] bg-surface md:col-span-6 xl:col-span-3"
         />
       </RevealAnimation>
     </div>

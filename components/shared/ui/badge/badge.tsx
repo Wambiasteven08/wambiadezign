@@ -19,7 +19,7 @@ const Badge = ({ text, className, ...props }: BadgeProps) => {
           xmlns="http://www.w3.org/2000/svg"
           viewBox="0 0 17 16"
           fill="none"
-          className="fill-primary-500 size-4.25"
+          className="fill-primary-400 size-4.25"
         >
           <path d="M8.33333 0L10.9083 5.21667L16.6667 6.05833L12.5 10.1167L13.4833 15.85L8.33333 13.1417L3.18333 15.85L4.16667 10.1167L0 6.05833L5.75833 5.21667L8.33333 0Z" />
         </svg>

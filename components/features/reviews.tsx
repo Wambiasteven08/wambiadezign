@@ -45,7 +45,7 @@ const Reviews = () => {
                 {reviews.map((review) => (
                   <div
                     key={review.name}
-                    className="hover:shadow-1 w-full max-w-[358px] min-w-[358px] shrink-0 rounded-[20px] bg-background-1/90 p-8 transition-colors duration-300 ease-linear hover:bg-white"
+                    className="hover:shadow-1 w-full max-w-[358px] min-w-[358px] shrink-0 rounded-[20px] bg-background-1/90 p-8 transition-colors duration-300 ease-linear hover:bg-surface"
                   >
                     <p className="line-clamp-4 text-wrap">{review.quote}</p>
                     <div className="my-8 h-px w-full bg-stroke-4" />

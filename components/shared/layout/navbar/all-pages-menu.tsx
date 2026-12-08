@@ -22,7 +22,7 @@ const AllPagesMenu = ({ menuDropdownId, setMenuDropdownId }: AllPagesMenuProps) 
     <div
       id={ALL_PAGES_MEGA_MENU_ID}
       className={cn(
-        'mega-menu border-stroke-1 pointer-events-none absolute top-full z-50 mt-3 rounded-[20px] border bg-white p-5 opacity-0 shadow-lg transition-all duration-300 xl:p-5',
+        'mega-menu border-stroke-1 pointer-events-none absolute top-full z-50 mt-3 rounded-[20px] border bg-surface p-5 opacity-0 shadow-lg transition-all duration-300 xl:p-5',
         isOpen && 'active'
       )}
     >

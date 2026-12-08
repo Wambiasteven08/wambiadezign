@@ -55,7 +55,7 @@ const StatCards = ({ items }: StatCardsProps) => {
               cardRefs.current[index] = node;
             }}
             className={cn(
-              'mb-6 w-full overflow-hidden rounded-xl bg-white p-8 will-change-transform',
+              'mb-6 w-full overflow-hidden rounded-xl bg-surface p-8 will-change-transform',
               item.tall
                 ? 'flex h-80 flex-col items-start justify-between'
                 : 'flex h-[166px] items-center justify-center'
@@ -64,7 +64,7 @@ const StatCards = ({ items }: StatCardsProps) => {
             <Image src={item.logo} alt={item.logoAlt} className="h-9 w-auto" />
             {isCounter && (
               <div className="space-y-1">
-                <h3 className="text-heading-4 text-black">
+                <h3 className="text-heading-4 text-secondary">
                   <CounterNumberOnScroll
                     value={item.value as number}
                     format={

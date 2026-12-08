@@ -35,13 +35,13 @@ const WhyUs = () => {
               {avatars.map((avatar) => (
                 <AvatarItem
                   key={avatar.src.src}
-                  className="size-9 shrink-0 overflow-hidden rounded-full ring-2 ring-white"
+                  className="size-9 shrink-0 overflow-hidden rounded-full ring-2 ring-surface"
                 >
                   <Image src={avatar.src} alt={avatar.alt} className="size-full object-cover" />
                 </AvatarItem>
               ))}
               <AvatarItem>
-                <div className="bg-background-13/50 z-5 flex size-9 shrink-0 items-center justify-center rounded-full ring-2 ring-white backdrop-blur-[5.5px]">
+                <div className="bg-background-13/50 z-5 flex size-9 shrink-0 items-center justify-center rounded-full ring-2 ring-surface backdrop-blur-[5.5px]">
                   <p className="text-tagline-4 text-secondary/80 font-normal">99+</p>
                 </div>
               </AvatarItem>

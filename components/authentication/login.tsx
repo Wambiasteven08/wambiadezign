@@ -46,7 +46,7 @@ const Login = () => {
                     id="login-email"
                     name="email"
                     autoComplete="email"
-                    className="border-stroke-3 text-tagline-2 text-secondary placeholder:text-tagline-2 placeholder:text-secondary/60 shadow-1 focus:border-primary-500 h-12 w-full rounded-full border bg-white px-[18px] py-3 font-normal placeholder:font-normal focus:outline-none"
+                    className="border-stroke-3 text-tagline-2 text-secondary placeholder:text-tagline-2 placeholder:text-secondary/60 shadow-1 focus:border-primary-500 h-12 w-full rounded-full border bg-surface px-[18px] py-3 font-normal placeholder:font-normal focus:outline-none"
                     placeholder="Email address"
                     required
                   />
@@ -64,7 +64,7 @@ const Login = () => {
                     id="login-password"
                     name="password"
                     autoComplete="current-password"
-                    className="border-stroke-3 text-tagline-2 text-secondary placeholder:text-tagline-2 placeholder:text-secondary/60 shadow-1 focus:border-primary-500 h-12 w-full rounded-full border bg-white px-[18px] py-3 font-normal placeholder:font-normal focus:outline-none"
+                    className="border-stroke-3 text-tagline-2 text-secondary placeholder:text-tagline-2 placeholder:text-secondary/60 shadow-1 focus:border-primary-500 h-12 w-full rounded-full border bg-surface px-[18px] py-3 font-normal placeholder:font-normal focus:outline-none"
                     placeholder="At least 8 characters"
                     required
                   />

@@ -1,0 +1,68 @@
+/* =========================================================
+   Wambia Dezign brand colours
+   Dark gradient: #000000 -> #29282A
+   These override the theme's default (light) colours.
+   ========================================================= */
+@theme {
+  /* Main text / icon colour (was near-black) */
+  --color-secondary: #f5f5f5;
+  --color-split-text: #f5f5f5;
+  --color-background-14: #ededee;
+
+  /* New tokens used in place of white / dark cards */
+  --color-surface: #1c1b1d;
+  --color-card: #29282a;
+
+  /* Light section & card backgrounds -> soft dark layers */
+  --color-background-1: rgba(255, 255, 255, 0.03);
+  --color-background-2: rgba(255, 255, 255, 0.04);
+  --color-background-3: rgba(255, 255, 255, 0.05);
+  --color-background-4: #29282a;
+  --color-background-10: #232225;
+  --color-background-11: #5a595d;
+  --color-background-12: #1f1e20;
+  --color-background-13: rgba(255, 255, 255, 0.05);
+
+  /* Already-dark backgrounds -> brand blacks/greys */
+  --color-background-5: #141315;
+  --color-background-6: #0e0e0f;
+  --color-background-7: #1c1b1d;
+  --color-background-8: #000000;
+  --color-background-9: #29282a;
+
+  /* Borders */
+  --color-stroke-1: #3a393c;
+  --color-stroke-2: #353437;
+  --color-stroke-3: #333235;
+  --color-stroke-4: #2e2d30;
+  --color-stroke-10: #3a393c;
+  --color-stroke-11: #6b6a6e;
+
+  /* Accent (was purple) -> monochrome greys */
+  --color-primary-50: #1f1e20;
+  --color-primary-100: #262527;
+  --color-primary-200: #2e2d30;
+  --color-primary-300: #3d3c40;
+  --color-primary-400: #c9c8cc;
+  --color-primary-500: #3d3c40;
+  --color-primary-600: #4a494d;
+  --color-primary-700: #5a595d;
+  --color-primary-800: #6b6a6e;
+
+  /* Small decorative colours -> greys */
+  --color-ns-yellow: #3a393c;
+  --color-ns-cyan: #333235;
+  --color-ns-red: #2e2d30;
+  --color-ns-green: #d9d9db;
+}
+
+html,
+body {
+  background-color: #000000;
+}
+
+body {
+  background-image: linear-gradient(180deg, #000000 0%, #29282a 100%);
+  background-attachment: fixed;
+  color: #f5f5f5;
+}

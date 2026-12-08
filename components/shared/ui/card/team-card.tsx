@@ -11,7 +11,7 @@ const TeamCard = ({ member }: TeamCardProps) => {
   const href = `/team/${member.slug}`;
 
   return (
-    <div className="group relative z-10 overflow-hidden rounded-[20px] bg-white p-3">
+    <div className="group relative z-10 overflow-hidden rounded-[20px] bg-surface p-3">
       <figure className="mx-auto overflow-hidden lg:max-w-[408px]">
         <Image
           src={member.image}
@@ -21,7 +21,7 @@ const TeamCard = ({ member }: TeamCardProps) => {
           className="bg-background-3 h-full w-full rounded-2xl object-cover"
         />
       </figure>
-      <div className="shadow-1 ease-team-ease-1 absolute bottom-7 left-1/2 z-20 mx-auto w-[calc(100%-44px)] max-w-[384px] -translate-x-1/2 cursor-pointer space-y-3 rounded-xl bg-white p-6 transition-all duration-[400ms] sm:bottom-5 lg:translate-y-[30%] lg:scale-[90%] lg:opacity-0 lg:group-hover:translate-y-0 lg:group-hover:scale-100 lg:group-hover:opacity-100">
+      <div className="shadow-1 ease-team-ease-1 absolute bottom-7 left-1/2 z-20 mx-auto w-[calc(100%-44px)] max-w-[384px] -translate-x-1/2 cursor-pointer space-y-3 rounded-xl bg-surface p-6 transition-all duration-[400ms] sm:bottom-5 lg:translate-y-[30%] lg:scale-[90%] lg:opacity-0 lg:group-hover:translate-y-0 lg:group-hover:scale-100 lg:group-hover:opacity-100">
         <div className="text-center">
           <h3 className="text-heading-5 text-secondary font-normal">
             <Link href={href}>{member.name}</Link>

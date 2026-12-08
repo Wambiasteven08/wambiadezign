@@ -27,7 +27,7 @@ const FunFactCard = ({ value, suffix, label, className, accent, media }: FunFact
       <h3
         className={cn(
           'text-heading-4',
-          accent ? 'text-accent' : 'text-black',
+          accent ? 'text-accent' : 'text-secondary',
           media && 'relative z-1'
         )}
       >

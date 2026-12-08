@@ -66,14 +66,14 @@ const Hero = () => {
                       {heroAvatars.map((avatar) => (
                         <AvatarItem
                           key={avatar.src.src}
-                          className="size-14 overflow-hidden rounded-full ring-2 ring-white"
+                          className="size-14 overflow-hidden rounded-full ring-2 ring-surface"
                         >
                           <Image src={avatar.src} alt={avatar.alt} className="size-full object-cover" />
                         </AvatarItem>
                       ))}
                     </AvatarReveal>
 
-                    <p className="max-w-41.75 font-medium text-black">
+                    <p className="max-w-41.75 font-medium text-secondary">
                       <CounterNumberOnScroll value={2000} />+ teams shipping faster this week.
                     </p>
 
@@ -82,13 +82,13 @@ const Hero = () => {
 
                   <div className="flex w-full items-center justify-center max-md:gap-x-5 lg:w-full lg:justify-between">
                     <div className="space-y-1 lg:max-w-39">
-                      <h3 className="text-heading-4 text-black">
+                      <h3 className="text-heading-4 text-secondary">
                         <CounterNumberOnScroll value={95} />%
                       </h3>
                       <p>Client Satisfaction Rate</p>
                     </div>
                     <div className="space-y-1 lg:max-w-39">
-                      <h3 className="text-heading-4 text-black">
+                      <h3 className="text-heading-4 text-secondary">
                         <CounterNumberOnScroll value={130} />+
                       </h3>
                       <p>Client Satisfaction Rate</p>

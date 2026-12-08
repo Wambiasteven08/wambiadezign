@@ -68,7 +68,7 @@ const Privacy = () => {
                   <span className="text-secondary">&quot;Device Information.&quot;</span>
                 </p>
                 <ul className="space-y-2.5">
-                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-secondary before:content-['']">
+                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-card before:content-['']">
                     <span>
                       <strong className="font-normal text-secondary">Cookies – </strong>
                       Data files placed on your device, often including an anonymous unique
@@ -80,14 +80,14 @@ const Privacy = () => {
                       )
                     </span>
                   </li>
-                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-secondary before:content-['']">
+                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-card before:content-['']">
                     <span>
                       <strong className="font-normal text-secondary">Log Files – </strong>
                       Track actions on the Site and collect IP address, browser type, ISP,
                       referring/exit pages, and timestamps.
                     </span>
                   </li>
-                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-secondary before:content-['']">
+                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-card before:content-['']">
                     <span>
                       <strong className="font-normal text-secondary">
                         Web Beacons, Tags, and Pixels –
@@ -95,7 +95,7 @@ const Privacy = () => {
                       Electronic files to monitor site usage and interaction.
                     </span>
                   </li>
-                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-secondary before:content-['']">
+                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-card before:content-['']">
                     <span>
                       <strong className="font-normal text-secondary">
                         Google Analytics and Pixels –
@@ -147,7 +147,7 @@ const Privacy = () => {
                 </p>
                 <ul className="space-y-2.5">
                   {useInfoList.map((item) => (
-                    <li key={item} className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-secondary before:content-['']">
+                    <li key={item} className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-card before:content-['']">
                       {item}
                     </li>
                   ))}
@@ -157,7 +157,7 @@ const Privacy = () => {
                 </p>
                 <ul className="space-y-2.5">
                   {deviceInfoList.map((item) => (
-                    <li key={item} className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-secondary before:content-['']">
+                    <li key={item} className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-card before:content-['']">
                       {item}
                     </li>
                   ))}
@@ -177,7 +177,7 @@ const Privacy = () => {
                   help us operate effectively:
                 </p>
                 <ul className="space-y-2.5">
-                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-secondary before:content-['']">
+                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-card before:content-['']">
                     <span>
                       Google Analytics: To understand visitor interactions and optimize experience
                       (Learn more:{' '}
@@ -192,11 +192,11 @@ const Privacy = () => {
                       )
                     </span>
                   </li>
-                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-secondary before:content-['']">
+                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-card before:content-['']">
                     Payment and invoicing providers (such as PayPal or Stripe) when processing
                     project payments
                   </li>
-                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-secondary before:content-['']">
+                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-card before:content-['']">
                     Project collaboration tools used to deliver your engagement, when necessary to
                     complete the work
                   </li>
@@ -223,10 +223,10 @@ const Privacy = () => {
                   If you are a resident of the European Economic Area (EEA):
                 </p>
                 <ul className="space-y-2.5">
-                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-secondary before:content-['']">
+                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-card before:content-['']">
                     You have the right to access, update, or delete your personal information.
                   </li>
-                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-secondary before:content-['']">
+                  <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-card before:content-['']">
                     <span>
                       If you wish to exercise these rights, please contact us at{' '}
                       <a href="mailto:support@Nexsas.com" className="text-secondary">

@@ -25,7 +25,7 @@ const SquadCard = forwardRef<HTMLDivElement, SquadCardProps>(function SquadCard(
       ref={ref}
       data-squad-card
       className={cn(
-        'space-y-5 rounded-xl bg-white px-2 pt-2 pb-6 will-change-transform',
+        'space-y-5 rounded-xl bg-surface px-2 pt-2 pb-6 will-change-transform',
         isDesktop ? 'h-[414px] w-[330px]' : 'w-full max-w-[330px]',
         className
       )}

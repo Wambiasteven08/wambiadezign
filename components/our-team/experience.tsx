@@ -23,7 +23,7 @@ const Experience = () => {
           </div>
         </div>
         <RevealAnimation delay={0.3}>
-          <div className="bg-secondary flex flex-col rounded-[20px] py-6 md:flex-row">
+          <div className="bg-card flex flex-col rounded-[20px] py-6 md:flex-row">
             <div className="max-md:border-b-accent/20 md:border-r-accent/20 flex-1 space-y-6 py-6 max-md:border-b md:border-r">
               <figure className="bg-ns-yellow mx-auto flex h-[52px] w-20 items-center justify-center rounded-full px-7 py-3.5">
                 <Image src={checkCircle} alt="Project completed" className="size-6" />

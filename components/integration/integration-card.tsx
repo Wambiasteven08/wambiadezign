@@ -21,7 +21,7 @@ const IntegrationCard = () => {
   return (
     <section className="pt-14 pb-20 md:pt-16 md:pb-28 lg:pt-[88px] lg:pb-44 xl:pt-[200px] xl:pb-[200px]">
       <RevealAnimation delay={0.1} offset={80} asChild={false}>
-        <div className="relative z-10 mx-auto w-[95%] rounded-4xl bg-white px-10 py-[70px] md:min-h-[740px] md:px-[75px] 2xl:max-w-[1440px]">
+        <div className="relative z-10 mx-auto w-[95%] rounded-4xl bg-surface px-10 py-[70px] md:min-h-[740px] md:px-[75px] 2xl:max-w-[1440px]">
           <div className="relative z-10 mx-auto w-fit max-w-[410px] text-center lg:mt-20">
             <RevealAnimation delay={0.2}>
               <h2 className="mb-3">

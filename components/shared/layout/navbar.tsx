@@ -29,7 +29,7 @@ const Navbar = () => {
         )}
       >
         <RevealAnimation direction="up" offset={100}>
-          <div className="flex w-full items-center justify-between rounded-full bg-white px-2.5 py-2.5 opacity-0 backdrop-blur-[25px] xl:py-0">
+          <div className="flex w-full items-center justify-between rounded-full bg-surface px-2.5 py-2.5 opacity-0 backdrop-blur-[25px] xl:py-0">
             <div>
               <Link href="/">
                 <span className="sr-only">Home</span>

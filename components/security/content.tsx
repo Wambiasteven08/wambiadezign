@@ -49,7 +49,7 @@ const SecurityContent = () => {
                 <ul className="mt-4 mb-6 space-y-3">
                   {checkPoints.map((point) => (
                     <li key={point} className="flex items-center gap-x-2">
-                      <span className="flex size-5 shrink-0 items-center justify-center rounded-full bg-secondary">
+                      <span className="flex size-5 shrink-0 items-center justify-center rounded-full bg-card">
                         <svg
                           xmlns="http://www.w3.org/2000/svg"
                           width="10"

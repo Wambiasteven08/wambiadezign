@@ -216,7 +216,7 @@ const MobileMenu = () => {
         type="button"
         ref={backdropRef}
         className={cn(
-          'mobile-nav-backdrop fixed inset-0 z-60 bg-secondary/40 opacity-0 xl:hidden',
+          'mobile-nav-backdrop fixed inset-0 z-60 bg-card/40 opacity-0 xl:hidden',
           isOpen ? 'pointer-events-auto' : 'pointer-events-none'
         )}
         aria-label="Close menu"
@@ -228,13 +228,13 @@ const MobileMenu = () => {
         id="mobile-nav-sidebar"
         ref={sidebarRef}
         className={cn(
-          'sidebar fixed top-0 left-0 z-70 flex h-dvh w-full flex-col overflow-hidden bg-white shadow-xl md:w-[min(100vw,22rem)] xl:hidden',
+          'sidebar fixed top-0 left-0 z-70 flex h-dvh w-full flex-col overflow-hidden bg-surface shadow-xl md:w-[min(100vw,22rem)] xl:hidden',
           isOpen ? 'pointer-events-auto visible' : 'pointer-events-none invisible'
         )}
         aria-hidden={!isOpen}
       >
         <div ref={rootRef} className="mobile-nav-root flex min-h-0 flex-1 flex-col" data-mobile-root>
-          <div className="border-stroke-1 flex items-center justify-between border-b bg-white px-7 py-5">
+          <div className="border-stroke-1 flex items-center justify-between border-b bg-surface px-7 py-5">
             <Link href="/" className="block w-full max-w-[44px]" onClick={() => closeMenu()}>
               <span className="sr-only">Home</span>
               <Image src={mobileLogo} alt="Nexsas" className="size-full object-cover" priority />
@@ -288,12 +288,12 @@ const MobileMenu = () => {
         <div
           ref={panelRef}
           className={cn(
-            'mobile-nav-panel absolute inset-0 z-10 flex flex-col bg-white',
+            'mobile-nav-panel absolute inset-0 z-10 flex flex-col bg-surface',
             isPanelVisible ? 'pointer-events-auto visible' : 'pointer-events-none invisible'
           )}
           data-panel="all-pages"
         >
-          <div className="border-stroke-1 flex items-center gap-2 border-b bg-white px-4 py-4">
+          <div className="border-stroke-1 flex items-center gap-2 border-b bg-surface px-4 py-4">
             <button
               type="button"
               className="mobile-nav-back flex size-9 shrink-0 cursor-pointer items-center justify-center rounded-md text-secondary transition-all duration-300 hover:bg-background-4"

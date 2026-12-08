@@ -7,7 +7,7 @@ const ContactMap = () => {
       aria-label="Location Map"
     >
       <div className="main-container">
-        <RevealAnimation delay={0.1} asChild={false} className="rounded-[20px] bg-white p-2.5">
+        <RevealAnimation delay={0.1} asChild={false} className="rounded-[20px] bg-surface p-2.5">
           <div className="min-h-[300px] w-full overflow-hidden rounded-2xl lg:min-h-[566px]">
             <iframe
               title="Nexsas studio location"

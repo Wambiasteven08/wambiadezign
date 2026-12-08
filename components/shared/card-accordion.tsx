@@ -127,7 +127,7 @@ const CardAccordion = ({ items, className }: CardAccordionProps) => {
                 </span>
                 <span
                   data-expend={open ? 'true' : undefined}
-                  className="flex size-7 shrink-0 items-center justify-center rounded border border-stroke-3 transition-all duration-500 data-[expend=true]:border-transparent data-[expend=true]:bg-white data-[expend=true]:shadow-[0_8px_6px_rgba(0,0,0,0.16)]"
+                  className="flex size-7 shrink-0 items-center justify-center rounded border border-stroke-3 transition-all duration-500 data-[expend=true]:border-transparent data-[expend=true]:bg-surface data-[expend=true]:shadow-[0_8px_6px_rgba(0,0,0,0.16)]"
                 >
                   <svg
                     xmlns="http://www.w3.org/2000/svg"

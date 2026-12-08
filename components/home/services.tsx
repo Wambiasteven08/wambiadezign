@@ -13,7 +13,7 @@ const Services = () => {
   );
 
   return (
-    <section className="space-y-10 bg-white py-18 md:space-y-18 md:py-28 xl:py-39">
+    <section className="space-y-10 bg-surface py-18 md:space-y-18 md:py-28 xl:py-39">
       <div className="main-container">
         <div className="space-y-5">
           <RevealAnimation delay={0.1}>

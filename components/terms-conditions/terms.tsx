@@ -179,7 +179,7 @@ const Terms = () => {
                   {terminationReasons.map((reason) => (
                     <li
                       key={reason}
-                      className="font-inter-tight text-tagline-2 text-secondary/60 before:bg-secondary flex items-start gap-x-2 font-normal before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:content-['']"
+                      className="font-inter-tight text-tagline-2 text-secondary/60 before:bg-card flex items-start gap-x-2 font-normal before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:content-['']"
                     >
                       {reason}
                     </li>
@@ -202,7 +202,7 @@ const Terms = () => {
                   {privacyUses.map((use) => (
                     <li
                       key={use}
-                      className="font-inter-tight text-tagline-2 text-secondary/60 before:bg-secondary flex items-start gap-x-2 font-normal before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:content-['']"
+                      className="font-inter-tight text-tagline-2 text-secondary/60 before:bg-card flex items-start gap-x-2 font-normal before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:content-['']"
                     >
                       {use}
                     </li>

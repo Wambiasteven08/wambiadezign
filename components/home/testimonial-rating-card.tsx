@@ -6,12 +6,12 @@ import Image from 'next/image';
 
 const TestimonialRatingCard = () => {
   return (
-    <div className="flex h-[450px] w-full flex-col items-start justify-between rounded-xl bg-white p-5 will-change-transform">
+    <div className="flex h-[450px] w-full flex-col items-start justify-between rounded-xl bg-surface p-5 will-change-transform">
       <div className="flex w-full flex-col items-start gap-2.5 rounded-md bg-background-3 p-4">
         <div className="flex w-full items-center justify-between gap-3">
           <div className="isolate flex min-w-0 items-center">
             <div className="z-[4] -mr-5 flex size-14 shrink-0 items-center justify-center rounded-lg bg-accent p-1">
-              <p className="text-tagline-3 text-black">+243</p>
+              <p className="text-tagline-3 text-secondary">+243</p>
             </div>
             <div className="z-[3] -mr-5 flex h-[52px] shrink-0 items-center justify-center rounded-lg bg-background-4 p-1">
               <Image src={avatar7} alt="Client avatar" className="size-11 rounded object-cover" />
@@ -29,17 +29,17 @@ const TestimonialRatingCard = () => {
           </div>
           <div className="flex shrink-0 flex-col items-start gap-1">
             <div className="flex items-center gap-0.5" aria-label="5 out of 5 stars">
-              <StarIcon className="size-4 fill-black" />
-              <StarIcon className="size-4 fill-black" />
-              <StarIcon className="size-4 fill-black" />
-              <StarIcon className="size-4 fill-black" />
-              <StarIcon className="size-4 fill-black" />
+              <StarIcon className="size-4 fill-secondary" />
+              <StarIcon className="size-4 fill-secondary" />
+              <StarIcon className="size-4 fill-secondary" />
+              <StarIcon className="size-4 fill-secondary" />
+              <StarIcon className="size-4 fill-secondary" />
             </div>
             <p className="text-tagline-2 text-secondary/60">Happy by 20k+ clients</p>
           </div>
         </div>
         <div className="flex flex-col items-start">
-          <p className="text-black">
+          <p className="text-secondary">
             <span className="text-heading-4 font-normal">4.8</span>
             <span className="text-tagline-2 text-background-14/60">/5</span>
           </p>

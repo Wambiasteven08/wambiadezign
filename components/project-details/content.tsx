@@ -54,7 +54,7 @@ const ProjectDetailsContent = ({ data, content }: ProjectDetailsContentProps) =>
                   </figure>
                   <div className="relative z-10 flex w-full flex-col gap-y-5 md:flex-row md:items-stretch md:gap-x-6">
                     <div className="min-w-0 flex-1">
-                      <div className="border-stroke-1 h-full rounded-sm border bg-white/90 px-6 py-8">
+                      <div className="border-stroke-1 h-full rounded-sm border bg-surface/90 px-6 py-8">
                         <p className="text-heading-5 mb-8 font-normal">Before</p>
                         <ul className="text-tagline-2 text-secondary/60 list-inside list-disc space-y-4 font-normal">
                           {before.map((item) => (
@@ -64,7 +64,7 @@ const ProjectDetailsContent = ({ data, content }: ProjectDetailsContentProps) =>
                       </div>
                     </div>
                     <div className="min-w-0 flex-1">
-                      <div className="border-stroke-1 h-full rounded-sm border bg-white/90 px-6 py-8">
+                      <div className="border-stroke-1 h-full rounded-sm border bg-surface/90 px-6 py-8">
                         <p className="text-heading-5 mb-8 font-normal">After</p>
                         <ul className="text-tagline-2 text-secondary/60 list-inside list-disc space-y-4 font-normal">
                           {after.map((item) => (
@@ -128,7 +128,7 @@ const ProjectDetailsContent = ({ data, content }: ProjectDetailsContentProps) =>
           {details ? (
             <RevealAnimation delay={0.2} direction="right">
               <aside className="w-full shrink-0 xl:w-[390px]">
-                <div className="border-stroke-1 relative w-full space-y-6 overflow-hidden rounded-2xl border bg-white p-8">
+                <div className="border-stroke-1 relative w-full space-y-6 overflow-hidden rounded-2xl border bg-surface p-8">
                   <figure className="absolute top-0 left-1/2 z-0 -translate-x-1/2" aria-hidden>
                     <svg
                       xmlns="http://www.w3.org/2000/svg"

@@ -10,7 +10,7 @@ interface BlogCardProps {
 
 const BlogCard = ({ post }: BlogCardProps) => {
   return (
-    <article className="border-stroke-4 mx-auto max-w-[500px] overflow-hidden rounded-[20px] border bg-white md:mx-0 md:max-w-full">
+    <article className="border-stroke-4 mx-auto max-w-[500px] overflow-hidden rounded-[20px] border bg-surface md:mx-0 md:max-w-full">
       <figure className="relative aspect-[1.6/1] w-full overflow-hidden">
         <Image
           src={post.coverImage}

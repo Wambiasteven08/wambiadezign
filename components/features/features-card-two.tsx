@@ -47,7 +47,7 @@ const FeaturesCardTwo = () => {
             {points.map((point, index) => (
               <RevealAnimation key={point} delay={0.4 + index * 0.1}>
                 <li className="text-tagline-1 flex items-center gap-3 font-medium">
-                  <span className="flex size-[18px] items-center justify-center rounded-full bg-secondary">
+                  <span className="flex size-[18px] items-center justify-center rounded-full bg-card">
                     <svg
                       xmlns="http://www.w3.org/2000/svg"
                       width="10"

@@ -86,7 +86,7 @@ const TestimonialCard = ({ testimonial, className }: TestimonialCardProps) => {
       onMouseEnter={handleEnter}
       onMouseLeave={handleLeave}
       className={cn(
-        'flex h-[400px] w-full flex-col items-start justify-between rounded-xl bg-white p-5 will-change-transform',
+        'flex h-[400px] w-full flex-col items-start justify-between rounded-xl bg-surface p-5 will-change-transform',
         className
       )}
     >
@@ -102,7 +102,7 @@ const TestimonialCard = ({ testimonial, className }: TestimonialCardProps) => {
           />
         </div>
         <div className="flex min-w-0 flex-col items-start">
-          <p className="text-tagline-1 font-medium text-black">{name}</p>
+          <p className="text-tagline-1 font-medium text-secondary">{name}</p>
           <p className="text-tagline-2 text-secondary/60">{jobTitle}</p>
         </div>
       </div>
@@ -113,10 +113,10 @@ const TestimonialCard = ({ testimonial, className }: TestimonialCardProps) => {
           className="flex items-center gap-1"
           aria-label="4 out of 5 stars"
         >
-          <StarIcon className="size-3 fill-black" />
-          <StarIcon className="size-3 fill-black" />
-          <StarIcon className="size-3 fill-black" />
-          <StarIcon className="size-3 fill-black" />
+          <StarIcon className="size-3 fill-secondary" />
+          <StarIcon className="size-3 fill-secondary" />
+          <StarIcon className="size-3 fill-secondary" />
+          <StarIcon className="size-3 fill-secondary" />
           <StarIcon className="size-3 fill-background-11" />
         </div>
         <p className="text-tagline-1 text-background-14/60">

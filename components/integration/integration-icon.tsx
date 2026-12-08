@@ -20,7 +20,7 @@ const IntegrationIcon = ({ src, alt, variant = 'desktop' }: IntegrationIconProps
     >
       <div
         className={cn(
-          'rounded-full bg-white',
+          'rounded-full bg-surface',
           isMobile ? 'size-10 p-2 sm:size-[60px]' : 'size-[80px] p-6 2xl:size-[100px]'
         )}
       >

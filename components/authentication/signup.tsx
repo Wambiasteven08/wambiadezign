@@ -45,7 +45,7 @@ const Signup = () => {
                     id="signup-username"
                     name="username"
                     autoComplete="name"
-                    className="border-stroke-3 text-tagline-2 text-secondary placeholder:text-tagline-2 placeholder:text-secondary/60 shadow-1 focus:border-primary-500 h-12 w-full rounded-full border bg-white px-[18px] py-3 font-normal placeholder:font-normal focus:outline-none"
+                    className="border-stroke-3 text-tagline-2 text-secondary placeholder:text-tagline-2 placeholder:text-secondary/60 shadow-1 focus:border-primary-500 h-12 w-full rounded-full border bg-surface px-[18px] py-3 font-normal placeholder:font-normal focus:outline-none"
                     placeholder="Your name or company"
                     required
                   />
@@ -63,7 +63,7 @@ const Signup = () => {
                     id="signup-email"
                     name="email"
                     autoComplete="email"
-                    className="border-stroke-3 text-tagline-2 text-secondary placeholder:text-tagline-2 placeholder:text-secondary/60 shadow-1 focus:border-primary-500 h-12 w-full rounded-full border bg-white px-[18px] py-3 font-normal placeholder:font-normal focus:outline-none"
+                    className="border-stroke-3 text-tagline-2 text-secondary placeholder:text-tagline-2 placeholder:text-secondary/60 shadow-1 focus:border-primary-500 h-12 w-full rounded-full border bg-surface px-[18px] py-3 font-normal placeholder:font-normal focus:outline-none"
                     placeholder="Email address"
                     required
                   />
@@ -81,7 +81,7 @@ const Signup = () => {
                     id="signup-password"
                     name="password"
                     autoComplete="new-password"
-                    className="border-stroke-3 text-tagline-2 text-secondary placeholder:text-tagline-2 placeholder:text-secondary/60 shadow-1 focus:border-primary-500 h-12 w-full rounded-full border bg-white px-[18px] py-3 font-normal placeholder:font-normal focus:outline-none"
+                    className="border-stroke-3 text-tagline-2 text-secondary placeholder:text-tagline-2 placeholder:text-secondary/60 shadow-1 focus:border-primary-500 h-12 w-full rounded-full border bg-surface px-[18px] py-3 font-normal placeholder:font-normal focus:outline-none"
                     placeholder="At least 8 characters"
                     required
                   />
@@ -99,7 +99,7 @@ const Signup = () => {
                     id="signup-confirm-password"
                     name="confirm-password"
                     autoComplete="new-password"
-                    className="border-stroke-3 text-tagline-2 text-secondary placeholder:text-tagline-2 placeholder:text-secondary/60 shadow-1 focus:border-primary-500 h-12 w-full rounded-full border bg-white px-[18px] py-3 font-normal placeholder:font-normal focus:outline-none"
+                    className="border-stroke-3 text-tagline-2 text-secondary placeholder:text-tagline-2 placeholder:text-secondary/60 shadow-1 focus:border-primary-500 h-12 w-full rounded-full border bg-surface px-[18px] py-3 font-normal placeholder:font-normal focus:outline-none"
                     placeholder="Re-enter your password"
                     required
                   />

@@ -24,7 +24,7 @@ const ClientStory = ({ quote, name, role, avatar, ref }: ClientStoryProps) => {
         </RevealAnimation>
       </div>
       <RevealAnimation asChild={false} delay={0.1}>
-        <div className="bg-secondary space-y-6 rounded-[20px] p-8">
+        <div className="bg-card space-y-6 rounded-[20px] p-8">
           <figure className="size-16 overflow-hidden rounded-full bg-linear-[180deg,#ffffff_0%,#83e7ee_100%]">
             {avatar && (
               <Image

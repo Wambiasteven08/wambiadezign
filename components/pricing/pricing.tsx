@@ -56,7 +56,7 @@ const Pricing = () => {
                     <div
                       className={cn(
                         'space-y-8 rounded-[20px] px-6 py-8',
-                        plan.featured ? 'bg-secondary relative overflow-hidden' : 'bg-background-3'
+                        plan.featured ? 'bg-card relative overflow-hidden' : 'bg-background-3'
                       )}
                     >
                       {plan.featured && (

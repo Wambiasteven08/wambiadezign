@@ -59,7 +59,7 @@ const FeaturedBlog = ({ posts }: FeaturedBlogProps) => {
                           <span className="text-tagline-3 text-secondary/60 font-normal">
                             {post.author}
                           </span>
-                          <span className="h-[6px] w-[5px] rounded-full bg-[#ECE8FF]" />
+                          <span className="h-[6px] w-[5px] rounded-full bg-surface" />
                           <time
                             dateTime={post.dateTime}
                             className="text-tagline-3 text-secondary/60 font-normal"

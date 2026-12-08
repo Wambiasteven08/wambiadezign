@@ -39,7 +39,7 @@ const DetailsBody = ({ data, content }: DetailsBodyProps) => {
           </TextReveal>
           <div className="flex items-center gap-3">
             <RevealAnimation asChild={false} delay={0.2}>
-              <figure className="size-12 overflow-hidden rounded-full bg-[#ECEAED]">
+              <figure className="size-12 overflow-hidden rounded-full bg-surface">
                 {data.authorImage && (
                   <Image
                     src={data.authorImage}
@@ -143,7 +143,7 @@ const DetailsBody = ({ data, content }: DetailsBodyProps) => {
               <h6 className="text-tagline-1">Reply</h6>
             </div>
 
-            <div className="max-w-[850px] rounded-[20px] bg-white px-4 py-6 md:w-full md:p-6 lg:p-[42px]">
+            <div className="max-w-[850px] rounded-[20px] bg-surface px-4 py-6 md:w-full md:p-6 lg:p-[42px]">
               <form>
                 <fieldset className="mb-8 flex w-full flex-col items-start justify-start gap-2">
                   <label htmlFor="fullName" className="text-tagline-1 text-secondary font-medium">
@@ -196,7 +196,7 @@ const DetailsBody = ({ data, content }: DetailsBodyProps) => {
                   </label>
                   <label htmlFor="agree-terms" className="text-tagline-3 text-secondary/60 cursor-pointer">
                     I agree with the{' '}
-                    <a href="/terms-conditions" className="text-primary-500 text-tagline-3 underline">
+                    <a href="/terms-conditions" className="text-primary-400 text-tagline-3 underline">
                       terms and conditions
                     </a>
                   </label>

@@ -29,7 +29,7 @@ const FeaturesV2 = () => {
           </div>
         </div>
         <RevealAnimation delay={0.5}>
-          <div className="flex flex-col space-y-8 rounded-[20px] bg-secondary py-6 md:flex-row md:space-y-0">
+          <div className="flex flex-col space-y-8 rounded-[20px] bg-card py-6 md:flex-row md:space-y-0">
             <div className="flex-1 space-y-6 py-6 max-md:border-b max-md:border-b-accent/20 md:border-r md:border-r-accent/20">
               <figure className="mx-auto flex h-[52px] w-20 items-center justify-center rounded-full bg-ns-yellow px-7 py-3.5">
                 <Image src={checkCircle} alt="Projects delivered" className="size-6" />

@@ -7,7 +7,7 @@ import Link from 'next/link';
 
 const Process = () => {
   return (
-    <section className="bg-white py-18 md:py-28 xl:py-39">
+    <section className="bg-surface py-18 md:py-28 xl:py-39">
       <div className="main-container">
         <div className="space-y-10 xl:space-y-18">
           <div className="space-y-5">

@@ -149,7 +149,7 @@ const CircularText = ({
         data-circular-text
         aria-label={ariaLabel}
         className={cn(
-          'relative inline-flex size-40 items-center justify-center rounded-full bg-white',
+          'relative inline-flex size-40 items-center justify-center rounded-full bg-surface',
           className
         )}
         onMouseMove={onMouseMove}

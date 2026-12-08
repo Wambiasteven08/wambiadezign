@@ -44,7 +44,7 @@ const OurMission = () => {
             </RevealAnimation>
 
             <RevealAnimation delay={0.6}>
-              <div className="shadow-2 relative z-10 flex h-full min-h-[380px] items-center justify-center overflow-hidden rounded-[20px] bg-white/60 p-[26px] backdrop-blur-[20px]">
+              <div className="shadow-2 relative z-10 flex h-full min-h-[380px] items-center justify-center overflow-hidden rounded-[20px] bg-surface/60 p-[26px] backdrop-blur-[20px]">
                 <figure className="pointer-events-none absolute right-[-33%] bottom-[-54%] -z-10 w-full max-w-[500px] rotate-180 select-none max-[376px]:bottom-[-45%] md:right-[-30%] md:bottom-[-112%] md:max-w-[700px] lg:bottom-[-80%] xl:right-[-32%] xl:bottom-[-90%]">
                   <Image src={img496} alt="hero author bg" className="size-full object-cover" />
                 </figure>
@@ -55,7 +55,7 @@ const OurMission = () => {
                       {avatars.map((avatar, index) => (
                         <figure
                           key={index}
-                          className="relative inline-block size-11 overflow-hidden rounded-full bg-linear-[156deg,_#FFF_32.92%,_#A585FF_91%] ring-3 ring-white"
+                          className="relative inline-block size-11 overflow-hidden rounded-full bg-linear-[156deg,_#FFF_32.92%,_#A585FF_91%] ring-3 ring-surface"
                         >
                           <Image src={avatar} alt="avatar" className="max-w-full" />
                           <Image
@@ -65,7 +65,7 @@ const OurMission = () => {
                           />
                         </figure>
                       ))}
-                      <div className="text-tagline-3 relative z-10 inline-flex size-12 items-center justify-center overflow-hidden rounded-full bg-ns-yellow font-medium text-secondary/80 ring-3 ring-white">
+                      <div className="text-tagline-3 relative z-10 inline-flex size-12 items-center justify-center overflow-hidden rounded-full bg-ns-yellow font-medium text-secondary/80 ring-3 ring-surface">
                         <svg
                           width="24"
                           height="24"
@@ -76,14 +76,14 @@ const OurMission = () => {
                         >
                           <path
                             d="M6 18L18 6"
-                            stroke="#1A1A1C"
+                            stroke="#F5F5F5"
                             strokeWidth="2"
                             strokeLinecap="round"
                             strokeLinejoin="round"
                           />
                           <path
                             d="M8.25 6H18V15.75"
-                            stroke="#1A1A1C"
+                            stroke="#F5F5F5"
                             strokeWidth="2"
                             strokeLinecap="round"
                             strokeLinejoin="round"
@@ -99,14 +99,14 @@ const OurMission = () => {
                         >
                           <path
                             d="M6 18L18 6"
-                            stroke="#1A1A1C"
+                            stroke="#F5F5F5"
                             strokeWidth="2"
                             strokeLinecap="round"
                             strokeLinejoin="round"
                           />
                           <path
                             d="M8.25 6H18V15.75"
-                            stroke="#1A1A1C"
+                            stroke="#F5F5F5"
                             strokeWidth="2"
                             strokeLinecap="round"
                             strokeLinejoin="round"

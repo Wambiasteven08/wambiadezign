@@ -30,7 +30,7 @@ const Contact = () => {
 
           <div className="flex flex-col items-center justify-center gap-10 lg:flex-row lg:items-start lg:gap-8 xl:gap-[70px]">
             <RevealAnimation delay={0.4} asChild={false} className="flex flex-col gap-8 md:flex-row lg:flex-col">
-              <div className="bg-secondary relative w-full space-y-6 overflow-hidden rounded-[20px] p-11 text-center md:max-w-[371px]">
+              <div className="bg-card relative w-full space-y-6 overflow-hidden rounded-[20px] p-11 text-center md:max-w-[371px]">
                 <figure className="pointer-events-none absolute top-[-187px] left-[174px] size-[350px] -rotate-[78deg] overflow-hidden select-none">
                   <Image src={overlay510} alt="Decorative gradient overlay" className="size-full object-cover" />
                 </figure>
@@ -43,7 +43,7 @@ const Contact = () => {
                 </div>
               </div>
 
-              <div className="bg-secondary relative w-full overflow-hidden rounded-[20px] p-11 text-center md:max-w-[371px]">
+              <div className="bg-card relative w-full overflow-hidden rounded-[20px] p-11 text-center md:max-w-[371px]">
                 <figure className="pointer-events-none absolute top-[-206px] left-[-36px] size-[350px] rotate-[62deg] overflow-hidden select-none">
                   <Image src={overlay509} alt="Decorative gradient overlay" className="size-full object-cover" />
                 </figure>
@@ -60,7 +60,7 @@ const Contact = () => {
                 </div>
               </div>
 
-              <div className="bg-secondary relative w-full overflow-hidden rounded-[20px] p-11 text-center md:max-w-[371px]">
+              <div className="bg-card relative w-full overflow-hidden rounded-[20px] p-11 text-center md:max-w-[371px]">
                 <figure className="pointer-events-none absolute top-[-264px] left-[-255px] size-[450px] select-none">
                   <Image src={overlay498} alt="Decorative gradient overlay" />
                 </figure>
@@ -78,7 +78,7 @@ const Contact = () => {
               </div>
             </RevealAnimation>
 
-            <RevealAnimation delay={0.3} asChild={false} className="mx-auto w-full max-w-[847px] rounded-4xl bg-white p-6 md:p-8 lg:p-11">
+            <RevealAnimation delay={0.3} asChild={false} className="mx-auto w-full max-w-[847px] rounded-4xl bg-surface p-6 md:p-8 lg:p-11">
               <ContactForm />
             </RevealAnimation>
           </div>

@@ -13,7 +13,7 @@ import Image from 'next/image';
 const Faq = () => {
   return (
     <section
-      className="overflow-hidden bg-white py-[50px] md:py-[70px] lg:py-[85px] xl:py-[100px]"
+      className="overflow-hidden bg-surface py-[50px] md:py-[70px] lg:py-[85px] xl:py-[100px]"
       aria-label="Frequently Asked Questions"
     >
       <div className="main-container">

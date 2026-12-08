@@ -160,12 +160,12 @@ const CardFlip = ({
             data-card-flip-front
             className="absolute inset-0 flex flex-col backface-hidden"
           >
-            <div className="border-stroke-11/25 space-y-6 rounded-xl rounded-b-none border border-b-0 bg-white p-6">
+            <div className="border-stroke-11/25 space-y-6 rounded-xl rounded-b-none border border-b-0 bg-surface p-6">
               <span className="font-inter-tight text-tagline-1 text-background-14/60 font-normal">
                 ({number})
               </span>
               <div className="space-y-1">
-                <h3 className="font-inter-tight text-heading-5 text-black">{title}</h3>
+                <h3 className="font-inter-tight text-heading-5 text-secondary">{title}</h3>
                 <p>{subtitle}</p>
               </div>
             </div>
@@ -183,7 +183,7 @@ const CardFlip = ({
           <div
             ref={backRef}
             data-card-flip-back
-            className="border-stroke-11/25 absolute inset-0 flex flex-col rounded-xl border bg-white p-6 backface-hidden"
+            className="border-stroke-11/25 absolute inset-0 flex flex-col rounded-xl border bg-surface p-6 backface-hidden"
           >
             <div className="flex-1 space-y-6">
               <div className="space-y-2">
@@ -194,7 +194,7 @@ const CardFlip = ({
                   ({number})
                 </span>
                 <div className="space-y-1">
-                  <h3 ref={titleRef} className="font-inter-tight text-heading-5 text-black">
+                  <h3 ref={titleRef} className="font-inter-tight text-heading-5 text-secondary">
                     {title}
                   </h3>
                   <p ref={descriptionRef}>{description}</p>
@@ -210,7 +210,7 @@ const CardFlip = ({
                     data-card-flip-feature
                     className="text-tagline-2 text-background-14 sm:text-tagline-1 flex items-center gap-2"
                   >
-                    <ArrowRightIcon className="stroke-primary-500 size-3.5 shrink-0" />
+                    <ArrowRightIcon className="stroke-primary-400 size-3.5 shrink-0" />
                     <span>{feature}</span>
                   </li>
                 ))}
@@ -222,12 +222,12 @@ const CardFlip = ({
                 href={href}
                 className="group/link hover:bg-primary-50 flex items-center justify-between rounded-xl p-3 transition-colors"
               >
-                <span className="font-inter-tight text-tagline-1 group-hover/link:text-primary-600 font-medium text-black transition-colors">
+                <span className="font-inter-tight text-tagline-1 group-hover/link:text-primary-600 font-medium text-secondary transition-colors">
                   {ctaText}
                 </span>
                 <span className="relative size-4 overflow-hidden">
-                  <ArrowRightIcon className="stroke-primary-500 ease-bouncy absolute inset-0 size-4 transition-transform duration-400 group-hover/link:translate-x-full" />
-                  <ArrowRightIcon className="stroke-primary-500 ease-bouncy absolute inset-0 size-4 -translate-x-full transition-transform duration-400 group-hover/link:translate-x-0" />
+                  <ArrowRightIcon className="stroke-primary-400 ease-bouncy absolute inset-0 size-4 transition-transform duration-400 group-hover/link:translate-x-full" />
+                  <ArrowRightIcon className="stroke-primary-400 ease-bouncy absolute inset-0 size-4 -translate-x-full transition-transform duration-400 group-hover/link:translate-x-0" />
                 </span>
               </Link>
             </div>

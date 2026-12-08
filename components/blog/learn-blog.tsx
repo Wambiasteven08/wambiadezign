@@ -65,7 +65,7 @@ const LearnBlog = ({ posts }: LearnBlogProps) => {
               onClick={() => setActiveIndex(index)}
               data-mobile-active={activeIndex === index}
               className={cn(
-                'text-tagline-2 text-secondary/60 border-stroke-2 col-span-4 cursor-pointer rounded-md border bg-white px-3.5 py-2 font-medium transition-all md:col-span-2',
+                'text-tagline-2 text-secondary/60 border-stroke-2 col-span-4 cursor-pointer rounded-md border bg-surface px-3.5 py-2 font-medium transition-all md:col-span-2',
                 'data-[mobile-active=true]:bg-primary-500 data-[mobile-active=true]:border-primary-600 data-[mobile-active=true]:scale-105 data-[mobile-active=true]:text-white'
               )}
             >

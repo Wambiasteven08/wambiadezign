@@ -19,7 +19,7 @@ const NotFound = () => {
               sizes="(min-width: 1280px) 1200px, calc(100vw - 32px)"
               className="object-cover"
             />
-            <div className="relative z-10 flex flex-col items-center gap-14 rounded-xl bg-white/5 px-8 py-20 backdrop-blur-[60px] md:gap-16 md:px-20 md:py-28 lg:px-39 lg:py-39">
+            <div className="relative z-10 flex flex-col items-center gap-14 rounded-xl bg-surface/5 px-8 py-20 backdrop-blur-[60px] md:gap-16 md:px-20 md:py-28 lg:px-39 lg:py-39">
               <div className="flex flex-col items-center gap-4 text-center">
                 <TextReveal delay={0.2}>
                   <h2 className="text-secondary/90 text-[100px] leading-[1.2] md:text-[150px] lg:text-[175px] xl:text-[200px]">

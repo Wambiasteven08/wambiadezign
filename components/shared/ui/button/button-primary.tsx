@@ -31,8 +31,8 @@ const ButtonPrimary = ({ text, className, ...props }: ButtonPrimaryProps) => {
             {text}
           </span>
         </span>
-        <span className="to-background-4 flex h-10 w-13.5 shrink-0 items-center justify-center rounded-full bg-linear-to-b from-white shadow-[0_8px_12px_0_rgba(0,0,0,0.16)]">
-          <ArrowUpRightIcon className="ease-bouncy size-6 stroke-black transition-transform duration-400 group-hover:rotate-45" />
+        <span className="to-background-4 flex h-10 w-13.5 shrink-0 items-center justify-center rounded-full bg-linear-to-b from-surface shadow-[0_8px_12px_0_rgba(0,0,0,0.16)]">
+          <ArrowUpRightIcon className="ease-bouncy size-6 stroke-secondary transition-transform duration-400 group-hover:rotate-45" />
         </span>
       </span>
     </span>

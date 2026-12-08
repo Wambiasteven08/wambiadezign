@@ -21,7 +21,7 @@ const Testimonial = () => {
             <h2 className="mb-3">
               What our clients say about
               <br className="hidden md:block" />
-              working with <span className="text-primary-500 inline-block">Nexsas</span>
+              working with <span className="text-primary-400 inline-block">Nexsas</span>
             </h2>
           </RevealAnimation>
         </div>
@@ -37,7 +37,7 @@ const Testimonial = () => {
               >
                 <div className="relative h-full min-h-[245px] w-full transition-transform duration-700 [transform-style:preserve-3d] group-hover:[transform:rotateY(180deg)]">
                   {/* Front */}
-                  <div className="absolute top-0 left-0 h-full w-full space-y-8 rounded-[20px] bg-white p-8 [backface-visibility:hidden]">
+                  <div className="absolute top-0 left-0 h-full w-full space-y-8 rounded-[20px] bg-surface p-8 [backface-visibility:hidden]">
                     <p className="text-secondary max-w-[297px] text-wrap">{review.quote}</p>
                     <div className="border-stroke-4 border-t" />
                     <figure className="flex items-center gap-3">
@@ -53,7 +53,7 @@ const Testimonial = () => {
                     </figure>
                   </div>
                   {/* Back */}
-                  <div className="bg-secondary absolute top-0 left-0 flex h-full min-h-[245px] w-full [transform:rotateY(180deg)] flex-col items-center justify-center space-y-2 overflow-hidden rounded-[20px] p-8 [backface-visibility:hidden]">
+                  <div className="bg-card absolute top-0 left-0 flex h-full min-h-[245px] w-full [transform:rotateY(180deg)] flex-col items-center justify-center space-y-2 overflow-hidden rounded-[20px] p-8 [backface-visibility:hidden]">
                     <div className="absolute -top-[185px] -left-[184px] z-10 h-full w-full -rotate-[90deg] bg-[url('/images/ns-img-501.png')] bg-contain bg-no-repeat" />
                     <h3 className="text-ns-green relative z-20 text-[64px] leading-[1.1] font-light">
                       {review.rating}
