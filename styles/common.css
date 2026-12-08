@@ -19,7 +19,7 @@
 }
 
 @utility main-container {
-  @apply lp:px-0 mx-auto max-w-[1290px] px-5;
+  @apply mx-auto w-full max-w-[1320px] px-6 sm:px-10 lg:px-16 xl:px-20;
 }
 
 /* ==========SCROLLBAR========== */

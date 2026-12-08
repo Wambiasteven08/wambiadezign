@@ -20,7 +20,7 @@ const ServicesGrid = () => {
           </RevealAnimation>
           <RevealAnimation delay={0.4}>
             <p className="mx-auto max-w-[500px] xl:max-w-[700px]">
-              From first impression to final conversion, Nexsas helps ambitious brands design, build,
+              From first impression to final conversion, Wambia Dezign helps ambitious brands design, build,
               and market digital experiences that drive real results.
             </p>
           </RevealAnimation>

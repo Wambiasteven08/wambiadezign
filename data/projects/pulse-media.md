@@ -28,7 +28,7 @@ testimonial:
   name: James Okonkwo
   role: Head of Product, Pulse Media
   avatar: /images/ns-avatar-21.png
-  quote: Nexsas made our content impossible to put down. Discovery finally works, and our retention numbers show it.
+  quote: Wambia Dezign made our content impossible to put down. Discovery finally works, and our retention numbers show it.
 closingParagraph: We designed for the next tap—making the right content easy to find and hard to resist.
 ---
 
@@ -38,7 +38,7 @@ Pulse Media needed a content hub that made discovery addictive and keeps viewers
 
 Audiences struggled to find relevant content, and slow load times hurt retention. Engagement features were scattered and inconsistent. Pulse needed a faster, more personalized experience that turned casual viewers into regulars.
 
-### How Nexsas built a streaming hub that keeps audiences engaged.
+### How Wambia Dezign built a streaming hub that keeps audiences engaged.
 
 We designed for the next tap—personalized discovery, faster performance, and consistent engagement patterns so the right content is easy to find and hard to resist.
 

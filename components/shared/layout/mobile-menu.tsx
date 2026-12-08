@@ -9,7 +9,7 @@ import { gsap } from 'gsap';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
-import mobileLogo from '@/public/images/logo/logo.svg';
+import mobileLogo from '@/public/images/logo/wambia-icon.svg';
 
 const BACKDROP_DURATION = 0.45;
 const DRAWER_DURATION = 0.75;
@@ -237,7 +237,7 @@ const MobileMenu = () => {
           <div className="border-stroke-1 flex items-center justify-between border-b bg-surface px-7 py-5">
             <Link href="/" className="block w-full max-w-[44px]" onClick={() => closeMenu()}>
               <span className="sr-only">Home</span>
-              <Image src={mobileLogo} alt="Nexsas" className="size-full object-cover" priority />
+              <Image src={mobileLogo} alt="Wambia Dezign" className="size-full object-cover" priority />
             </Link>
             <button
               type="button"

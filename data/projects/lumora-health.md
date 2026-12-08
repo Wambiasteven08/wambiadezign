@@ -28,7 +28,7 @@ testimonial:
   name: James Okonkwo
   role: Director of Digital, Lumora Health
   avatar: /images/ns-avatar-16.png
-  quote: Nexsas understood that healthcare UX is about trust. Every screen feels reassuring, and our patients notice the difference.
+  quote: Wambia Dezign understood that healthcare UX is about trust. Every screen feels reassuring, and our patients notice the difference.
 closingParagraph: Clarity and accessibility weren't features—they were the point. Lumora's team now has a foundation to expand care features with confidence.
 ---
 
@@ -38,7 +38,7 @@ Lumora Health wanted a patient platform that felt supportive rather than clinica
 
 Patients struggled to complete basic tasks across a disjointed set of tools, and staff fielded constant support requests. Accessibility gaps excluded some users entirely. Lumora needed a unified, inclusive experience that reduced friction for patients and load for their team.
 
-### How Nexsas designed a calmer, more accessible patient experience.
+### How Wambia Dezign designed a calmer, more accessible patient experience.
 
 We designed for real patients under real stress. Appointments, records, and care plans sit in a clear hierarchy, with accessibility built in from the first wireframe through visual design and QA.
 

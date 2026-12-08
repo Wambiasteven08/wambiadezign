@@ -2,7 +2,7 @@ import type { FaqItem } from '@/interface';
 
 export const processFaqs: FaqItem[] = [
   {
-    question: 'How long does a typical Nexsas project take?',
+    question: 'How long does a typical Wambia Dezign project take?',
     answer:
       'Timelines depend on scope — a landing page may take 4–6 weeks, while a full brand and website build can run 8–16 weeks. During discovery we provide a detailed schedule with milestones so you always know what comes next.',
   },

@@ -91,8 +91,8 @@ const ServicesIntegration = () => {
               </ul>
               <RevealAnimation delay={0.7}>
                 <div>
-                  <Link href="/integration" className="inline-block">
-                    <ButtonPrimary text="Explore our stack" />
+                  <Link href="/contact" className="inline-block">
+                    <ButtonPrimary text="Talk to us" />
                   </Link>
                 </div>
               </RevealAnimation>

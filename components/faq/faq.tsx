@@ -14,7 +14,7 @@ const Faq = () => {
           </RevealAnimation>
           <div className="space-y-3 text-center">
             <RevealAnimation delay={0.3}>
-              <h2>Questions about working with Nexsas</h2>
+              <h2>Questions about working with Wambia Dezign</h2>
             </RevealAnimation>
             <RevealAnimation delay={0.4}>
               <p className="mx-auto max-w-[600px]">

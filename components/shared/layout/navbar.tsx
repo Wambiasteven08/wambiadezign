@@ -8,8 +8,8 @@ import AllPagesMenu, {
 import ButtonPrimaryV2 from '@/components/shared/ui/button/button-primary-v2';
 import { navItems } from '@/data/navbar';
 import { useNavbarScroll } from '@/hooks/useScrollHeader';
-import mobileLogo from '@/public/images/logo/logo.svg';
-import mainLogo from '@/public/images/logo/main-logo.svg';
+import mobileLogo from '@/public/images/logo/wambia-icon.svg';
+import mainLogo from '@/public/images/logo/wambia-horizontal.svg';
 import { cn } from '@/utils/cn';
 import Image from 'next/image';
 import Link from 'next/link';
@@ -33,11 +33,11 @@ const Navbar = () => {
             <div>
               <Link href="/">
                 <span className="sr-only">Home</span>
-                <figure className="hidden lg:block lg:max-w-[198px]">
-                  <Image src={mainLogo} alt="Nexsas" priority />
+                <figure className="hidden lg:block lg:w-[190px]">
+                  <Image src={mainLogo} alt="Wambia Dezign" priority />
                 </figure>
-                <figure className="block max-w-[44px] lg:hidden">
-                  <Image src={mobileLogo} alt="Nexsas" className="block w-full" priority />
+                <figure className="block w-[40px] p-1 lg:hidden">
+                  <Image src={mobileLogo} alt="Wambia Dezign" className="block w-full" priority />
                 </figure>
               </Link>
             </div>

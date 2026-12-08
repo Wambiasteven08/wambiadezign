@@ -4,8 +4,8 @@ import { generateMetadata } from '@/utils/generateMetaData';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = generateMetadata(
-  'Terms & Conditions || Nexsas',
-  'The terms and conditions that govern your use of the Nexsas website and engagement of our digital agency services.'
+  'Terms & Conditions || Wambia Dezign',
+  'The terms and conditions that govern your use of the Wambia Dezign website and engagement of our digital agency services.'
 );
 
 const TermsConditionsPage = () => {

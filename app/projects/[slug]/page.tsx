@@ -19,7 +19,7 @@ export async function generateMetadata({
   const slug = (await params).slug;
   const doc = getMarkDownContent('data/projects/', slug);
   const data = doc.data as Partial<ProjectDetail>;
-  const title = data.title ? `${data.title} || Nexsas` : 'Project Details || Nexsas';
+  const title = data.title ? `${data.title} || Wambia Dezign` : 'Project Details || Wambia Dezign';
 
   return buildMeta(title, data.excerpt);
 }

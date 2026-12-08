@@ -10,7 +10,7 @@ const Features = () => {
         <div className="mb-14 space-y-3 text-center">
           <RevealAnimation delay={0.2}>
             <div className="flex items-center justify-center">
-              <Badge text="Why Nexsas" />
+              <Badge text="Why Wambia Dezign" />
             </div>
           </RevealAnimation>
           <RevealAnimation delay={0.3}>
@@ -18,7 +18,7 @@ const Features = () => {
           </RevealAnimation>
           <RevealAnimation delay={0.4}>
             <p className="mx-auto max-w-[482px]">
-              From strategy and design to development and growth — Nexsas delivers the full stack of
+              From strategy and design to development and growth — Wambia Dezign delivers the full stack of
               digital services your business needs to stand out online.
             </p>
           </RevealAnimation>

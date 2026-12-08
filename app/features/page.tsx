@@ -7,8 +7,8 @@ import { generateMetadata } from '@/utils/generateMetaData';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = generateMetadata(
-  'Features || Nexsas',
-  'Explore the full stack of Nexsas capabilities — brand strategy, UI/UX design, web development, and marketing built to deliver measurable results.'
+  'Features || Wambia Dezign',
+  'Explore the full stack of Wambia Dezign capabilities — brand strategy, UI/UX design, web development, and marketing built to deliver measurable results.'
 );
 
 const FeaturesPage = () => {
@@ -16,7 +16,7 @@ const FeaturesPage = () => {
     <div className="bg-background-13">
       <Features />
       <Team
-        title="The creative minds behind Nexsas"
+        title="The creative minds behind Wambia Dezign"
         description="Designers, developers, strategists, and marketers working together to build brands and digital experiences that perform."
         className="pt-14 pb-14 md:pt-16 md:pb-16 lg:pt-[88px] lg:pb-[88px] xl:pt-[180px] xl:pb-[100px]"
       />

@@ -26,7 +26,7 @@ const WhyUs = () => {
           <div className="text-center">
             <TextReveal>
               <h2 className="inline-block text-center">
-                Why <span className="text-secondary/40">Nexsas?</span>
+                Why <span className="text-secondary/40">Wambia Dezign?</span>
               </h2>
             </TextReveal>
           </div>

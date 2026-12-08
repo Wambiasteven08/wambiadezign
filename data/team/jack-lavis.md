@@ -3,8 +3,8 @@ name: Jack Lavis
 role: Senior Developer
 image: /images/ns-avatar-5.png
 phone: +1 (368) 567 89 54
-email: jack.lavis@nexsas.com
-bio: Jack builds fast, reliable web experiences at Nexsas, turning polished designs into performant, accessible, and maintainable products.
+email: jack.lavis@wambiadzgn.com
+bio: Jack builds fast, reliable web experiences at Wambia Dezign, turning polished designs into performant, accessible, and maintainable products.
 order: 5
 showHomePage: true
 cardImage: /images/ns-img-24.jpg
@@ -39,7 +39,7 @@ Senior frontend engineer building scalable web applications and design systems.
 
 2022 - Present
 
-#### Nexsas
+#### Wambia Dezign
 
 Senior Developer leading frontend architecture, performance, and engineering standards.
 

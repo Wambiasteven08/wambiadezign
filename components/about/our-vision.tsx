@@ -22,7 +22,7 @@ const OurVision = () => {
           <RevealAnimation delay={0.4}>
             <p className="mx-auto max-w-[806px]">
               We envision a future where every brand has a digital partner they can rely on—from
-              first impression to long-term performance. Nexsas exists to earn that trust through
+              first impression to long-term performance. Wambia Dezign exists to earn that trust through
               thoughtful design, precise development, and marketing that turns attention into lasting
               business results.
             </p>

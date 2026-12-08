@@ -28,7 +28,7 @@ testimonial:
   name: James Okonkwo
   role: Head of Product, Verdant Travel
   avatar: /images/ns-avatar-20.png
-  quote: Nexsas kept the magic of discovery and removed the friction of booking. Our conversion tells the whole story.
+  quote: Wambia Dezign kept the magic of discovery and removed the friction of booking. Our conversion tells the whole story.
 closingParagraph: We designed the path from daydream to booking as one continuous experience. That's where the conversion lived.
 ---
 
@@ -38,7 +38,7 @@ Verdant Travel wanted a booking experience as inspiring as the trips it sells. W
 
 Users loved browsing destinations but dropped off during a confusing, multi-step checkout. Mobile performance lagged, and inconsistent design undercut trust at the moment of purchase. Verdant needed a flow that carried inspiration all the way to confirmation.
 
-### How Nexsas made discovery and booking feel effortless.
+### How Wambia Dezign made discovery and booking feel effortless.
 
 We designed the path from daydream to booking as one continuous experience—faster mobile performance, fewer checkout steps, and a visual system that keeps trust intact at confirmation.
 

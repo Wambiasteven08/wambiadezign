@@ -1,13 +1,8 @@
 import {
   FaqIcon,
   FeatureIcon,
-  IntegrationIcon,
-  LoginIcon,
-  PricingIcon,
   PrivacyIcon,
   ProcessIcon,
-  SecurityIcon,
-  SigninIcon,
   TeamIcon,
   TermsIcon,
 } from '@/components/shared/icons';
@@ -23,28 +18,10 @@ export const navItems: NavItem[] = [
 export const allPagesMenuColumns: MegaMenuItem[][] = [
   [
     {
-      title: 'Login',
-      href: '/login',
-      description: 'Access your account',
-      icon: LoginIcon,
-    },
-    {
-      title: 'Sign up',
-      href: '/signup',
-      description: 'Create a new account',
-      icon: SigninIcon,
-    },
-    {
       title: 'Team',
       href: '/team',
       description: 'Meet the experts',
       icon: TeamIcon,
-    },
-    {
-      title: 'Pricing',
-      href: '/pricing',
-      description: 'Plans & packages',
-      icon: PricingIcon,
     },
     {
       title: 'FAQ',
@@ -65,18 +42,6 @@ export const allPagesMenuColumns: MegaMenuItem[][] = [
       href: '/features',
       description: 'What we deliver',
       icon: FeatureIcon,
-    },
-    {
-      title: 'Integration',
-      href: '/integration',
-      description: 'Tools & tech partners',
-      icon: IntegrationIcon,
-    },
-    {
-      title: 'Security',
-      href: '/security',
-      description: 'Secure project delivery',
-      icon: SecurityIcon,
     },
     {
       title: 'Privacy Policy',

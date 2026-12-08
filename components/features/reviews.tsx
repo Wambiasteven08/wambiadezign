@@ -18,7 +18,7 @@ const Reviews = () => {
           </RevealAnimation>
           <div className="space-y-3">
             <RevealAnimation delay={0.2}>
-              <h2>What our clients say about working with Nexsas</h2>
+              <h2>What our clients say about working with Wambia Dezign</h2>
             </RevealAnimation>
             <RevealAnimation delay={0.3}>
               <p>

@@ -5,8 +5,8 @@ import { generateMetadata } from '@/utils/generateMetaData';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = generateMetadata(
-  'Process || Nexsas',
-  'From discovery to launch in five clear phases — a proven Nexsas process built around aligned goals, thoughtful design, quality build, and a confident launch.'
+  'Process || Wambia Dezign',
+  'From discovery to launch in five clear phases — a proven Wambia Dezign process built around aligned goals, thoughtful design, quality build, and a confident launch.'
 );
 
 const ProcessPage = () => {

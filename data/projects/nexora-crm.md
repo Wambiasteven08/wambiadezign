@@ -38,7 +38,7 @@ Nexora CRM had the features but not the flow. We redesigned core workflows and r
 
 Reps spent more time navigating the tool than selling. Cluttered screens, slow performance, and inconsistent patterns created friction across daily tasks. Nexora needed an experience that got out of the way and surfaced the right information at the right time.
 
-### How Nexsas modernized a CRM sales teams actually enjoy.
+### How Wambia Dezign modernized a CRM sales teams actually enjoy.
 
 We designed around the sales motion, not the feature list. Core workflows were rebuilt for speed, with a frontend that surfaces pipeline context when reps need it—not after extra clicks.
 

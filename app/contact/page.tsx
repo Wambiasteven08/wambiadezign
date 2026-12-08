@@ -5,7 +5,7 @@ import { generateMetadata } from '@/utils/generateMetaData';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = generateMetadata(
-  'Contact || Nexsas',
+  'Contact || Wambia Dezign',
   "Have a website to build, a brand to refresh, or a campaign to launch? Tell us about your goals and we'll get back to you within one business day."
 );
 

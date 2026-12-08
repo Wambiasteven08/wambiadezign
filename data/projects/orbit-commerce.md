@@ -28,11 +28,11 @@ testimonial:
   name: James Okonkwo
   role: VP of Ecommerce, Orbit Commerce
   avatar: /images/ns-avatar-18.png
-  quote: We knew the site was holding us back, but we couldn't afford a six-month rebuild that paused revenue. Nexsas scoped the work clearly, kept us in the loop weekly, and launched without a single day of downtime.
-closingParagraph: The numbers speak for themselves—conversion up, bounce rate down, and the team finally has a store they're proud to market. Nexsas didn't just deliver a website; they delivered a platform Orbit can grow on for years.
+  quote: We knew the site was holding us back, but we couldn't afford a six-month rebuild that paused revenue. Wambia Dezign scoped the work clearly, kept us in the loop weekly, and launched without a single day of downtime.
+closingParagraph: The numbers speak for themselves—conversion up, bounce rate down, and the team finally has a store they're proud to market. Wambia Dezign didn't just deliver a website; they delivered a platform Orbit can grow on for years.
 ---
 
-Orbit Commerce came to Nexsas with a storefront that couldn't keep pace with growth—slow load times, a fragmented checkout flow, and a mobile experience that was costing sales. We led a full platform rebuild: brand refresh, UX redesign, headless commerce architecture, and a performance-first launch strategy. The result was a faster, clearer shopping experience built to convert at every touchpoint.
+Orbit Commerce came to Wambia Dezign with a storefront that couldn't keep pace with growth—slow load times, a fragmented checkout flow, and a mobile experience that was costing sales. We led a full platform rebuild: brand refresh, UX redesign, headless commerce architecture, and a performance-first launch strategy. The result was a faster, clearer shopping experience built to convert at every touchpoint.
 
 ### A legacy store that was losing customers at checkout.
 
@@ -40,7 +40,7 @@ Orbit Commerce's existing platform was built for a smaller catalog and simpler b
 
 ### End-to-end design, development, and launch delivery
 
-Nexsas assembled a cross-functional squad—UX, visual design, frontend, and ecommerce engineering—to rebuild Orbit Commerce from the ground up. We started with a conversion audit and customer journey mapping, then delivered a modular design system, streamlined checkout, and a headless architecture optimized for speed. Our team handled QA, analytics setup, and a phased rollout so the client could migrate catalog and campaigns without interrupting sales.
+Wambia Dezign assembled a cross-functional squad—UX, visual design, frontend, and ecommerce engineering—to rebuild Orbit Commerce from the ground up. We started with a conversion audit and customer journey mapping, then delivered a modular design system, streamlined checkout, and a headless architecture optimized for speed. Our team handled QA, analytics setup, and a phased rollout so the client could migrate catalog and campaigns without interrupting sales.
 
 ### Stack behind the rebuild
 

@@ -15,7 +15,7 @@ categories:
     id: our-process
   - title: Client stories
     id: client-stories
-clientQuote: The app Nexsas designed feels effortless. Engagement is up and our onboarding drop-off finally makes sense.
+clientQuote: The app Wambia Dezign designed feels effortless. Engagement is up and our onboarding drop-off finally makes sense.
 clientName: Aisha Khan
 clientRole: Product Lead, Pulse
 clientAvatar: /images/ns-avatar-6.png

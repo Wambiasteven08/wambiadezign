@@ -13,7 +13,7 @@ tag: Design
 
 ### Introduction
 
-Most websites attract traffic but fail to convert it. The gap is rarely about aesthetics alone — it's about clarity, trust, and removing friction at the moments that matter. At Nexsas, we treat conversion UX as a discipline: mapping user intent, designing clear paths to action, and validating every decision with real behavior data.
+Most websites attract traffic but fail to convert it. The gap is rarely about aesthetics alone — it's about clarity, trust, and removing friction at the moments that matter. At Wambia Dezign, we treat conversion UX as a discipline: mapping user intent, designing clear paths to action, and validating every decision with real behavior data.
 
 Whether you're launching a new product site or rebuilding a legacy platform, a conversion-first approach helps you prioritize what drives sign-ups, demo requests, and purchases — not just what looks polished in a mockup.
 
@@ -35,7 +35,7 @@ Over half of B2B research happens on mobile, yet many sites still treat mobile a
 
 ### Our conversion UX playbook
 
-Every Nexsas engagement follows a repeatable process: discovery and analytics review, heuristic audit, wireframe prototypes, A/B test planning, and post-launch iteration. We don't guess — we measure baseline performance, define success metrics upfront, and ship improvements in focused sprints.
+Every Wambia Dezign engagement follows a repeatable process: discovery and analytics review, heuristic audit, wireframe prototypes, A/B test planning, and post-launch iteration. We don't guess — we measure baseline performance, define success metrics upfront, and ship improvements in focused sprints.
 
 For brand-new sites, we wireframe key conversion pages before visual design begins. This keeps stakeholders aligned on structure and messaging, and prevents expensive rework when designs look great but don't perform.
 
@@ -47,7 +47,7 @@ For brand-new sites, we wireframe key conversion pages before visual design begi
 
 You don't need a full redesign to see results. Start with your highest-traffic landing page or checkout step, pull analytics on drop-off points, and run a quick heuristic audit against clarity, trust, and friction. Even one focused improvement — a clearer headline, a shorter form, a stronger CTA — can move the needle within weeks.
 
-If you're planning a launch or rebuild, involve UX strategy early. The best conversion outcomes come when design, development, and marketing share the same success metrics from day one. That's the approach we bring to every Nexsas project.
+If you're planning a launch or rebuild, involve UX strategy early. The best conversion outcomes come when design, development, and marketing share the same success metrics from day one. That's the approach we bring to every Wambia Dezign project.
 
 - Define one primary conversion goal per page
 - Remove friction before adding new features

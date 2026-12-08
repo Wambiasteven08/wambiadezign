@@ -7,8 +7,8 @@ import getMarkDownData from '@/utils/getMarkDownData';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = generateMetadata(
-  'Blog || Nexsas',
-  'Insights from the Nexsas studio on design, development, brand, and marketing—practical guides to help you build and grow.'
+  'Blog || Wambia Dezign',
+  'Insights from the Wambia Dezign studio on design, development, brand, and marketing—practical guides to help you build and grow.'
 );
 
 const BlogPage = () => {

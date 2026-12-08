@@ -9,7 +9,8 @@ import {
 import type { FooterColumn, SocialLink } from '@/interface';
 
 export const footerDescription =
-  'Nexsas is a digital agency that designs, builds, and grows brands through UI/UX, web development, brand strategy, and marketing that converts.';
+  'Titan Complex, 3rd Floor, Chaka Road, Nairobi
++254 737 001 324 · work@wambiadzgn.com';
 
 export const footerSocialLinks: SocialLink[] = [
   {
@@ -77,4 +78,4 @@ export const footerColumns: FooterColumn[] = [
 ];
 
 export const footerCopyright =
-  'Copyright (c)Pixels71. Nexsas - digital agency for modern brands';
+  `© ${new Date().getFullYear()} Wambia Dezign. All rights reserved.`;

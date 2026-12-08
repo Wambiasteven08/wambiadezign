@@ -5,23 +5,23 @@ import {
   footerDescription,
   footerSocialLinks,
 } from '@/data/footer';
-import mainLogo from '@/public/images/logo/main-logo.svg';
+import mainLogo from '@/public/images/logo/wambia-stacked.svg';
 import Image from 'next/image';
 import Link from 'next/link';
 import { Fragment } from 'react';
 
 const Footer = () => {
   return (
-    <footer className="footer relative z-0 overflow-hidden bg-background-1">
-      <div className="main-container px-5">
-        <div className="grid grid-cols-12 justify-between gap-x-0 gap-y-16 pt-39 pb-12">
+    <footer className="footer relative z-0 mt-20 overflow-hidden border-t border-stroke-1 bg-[#050505]">
+      <div className="main-container">
+        <div className="grid grid-cols-12 justify-between gap-x-0 gap-y-16 pt-20 pb-12 md:pt-24">
           <RevealAnimation delay={0.1} asChild>
             <div className="col-span-12 xl:col-span-4">
               <div className="max-w-[306px]">
-                <figure>
-                  <Image src={mainLogo} alt="Nexsas Logo" />
+                <figure className="w-[180px]">
+                  <Image src={mainLogo} alt="Wambia Dezign" className="h-auto w-full" />
                 </figure>
-                <p className="mt-4 mb-7 text-tagline-1 font-normal text-background-14/60">
+                <p className="mt-6 mb-7 text-tagline-1 font-normal whitespace-pre-line text-background-14/60">
                   {footerDescription}
                 </p>
                 <div className="flex items-center gap-3">

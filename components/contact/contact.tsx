@@ -39,7 +39,7 @@ const Contact = () => {
                 </figure>
                 <div className="space-y-2.5">
                   <p className="text-heading-6 text-accent">Visit Our Studio</p>
-                  <p className="text-accent/60">2464 Royal Ln. Mesa, New Jersey 45463</p>
+                  <p className="text-accent/60">Titan Complex, 3rd Floor, Chaka Road, Nairobi</p>
                 </div>
               </div>
 
@@ -54,7 +54,7 @@ const Contact = () => {
                   <div className="space-y-2.5">
                     <p className="text-heading-6 text-accent">Start a Conversation</p>
                     <p className="text-accent/60">
-                      <a href="mailto:hello@nexsas.com">hello@nexsas.com</a>
+                      <a href="mailto:work@wambiadzgn.com">work@wambiadzgn.com</a>
                     </p>
                   </div>
                 </div>
@@ -71,7 +71,7 @@ const Contact = () => {
                   <div className="space-y-2.5">
                     <p className="text-heading-6 text-accent">Talk to Our Team</p>
                     <p className="text-accent/60">
-                      <a href="tel:+391035256845933">+391 (0)35 2568 4593</a>
+                      <a href="tel:+254737001324">+254 737 001 324</a>
                     </p>
                   </div>
                 </div>

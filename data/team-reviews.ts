@@ -7,7 +7,7 @@ import type { TeamReview } from '@/interface';
 export const teamReviews: TeamReview[] = [
   {
     quote:
-      'Nexsas rebuilt our brand identity and website from the ground up. The new site doubled our demo requests within the first quarter.',
+      'Wambia Dezign rebuilt our brand identity and website from the ground up. The new site doubled our demo requests within the first quarter.',
     name: 'Sarah Johnson',
     jobTitle: 'CMO, Vertex Labs',
     avatar: avatar1,
@@ -23,7 +23,7 @@ export const teamReviews: TeamReview[] = [
   },
   {
     quote:
-      'We hired Nexsas for a full rebrand and launch campaign. They delivered on time, on budget, and the results exceeded every KPI we set.',
+      'We hired Wambia Dezign for a full rebrand and launch campaign. They delivered on time, on budget, and the results exceeded every KPI we set.',
     name: 'Emma Rodriguez',
     jobTitle: 'Brand Director, Lumina Co.',
     avatar: avatar3,
@@ -31,7 +31,7 @@ export const teamReviews: TeamReview[] = [
   },
   {
     quote:
-      'From strategy to development, Nexsas felt like an extension of our team. Clear communication and exceptional craft on every deliverable.',
+      'From strategy to development, Wambia Dezign felt like an extension of our team. Clear communication and exceptional craft on every deliverable.',
     name: 'Jaks Rodriguez',
     jobTitle: 'VP Marketing, Northwind',
     avatar: avatar4,

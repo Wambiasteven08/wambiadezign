@@ -40,7 +40,7 @@ const Hero = () => {
 
             <RevealAnimation delay={0.3} direction="left">
               <div className="flex w-full flex-col items-center justify-center gap-x-8 gap-y-4 md:flex-row md:gap-y-0 lg:items-start lg:justify-start">
-                <Link href="/pricing" className="inline-flex w-[80%] md:w-auto">
+                <Link href="/contact" className="inline-flex w-[80%] md:w-auto">
                   <ButtonPrimary text="Get Started" className="w-full" />
                 </Link>
                 <Link href="/services" className="inline-flex w-[80%] md:w-auto">

@@ -15,7 +15,7 @@ export interface Review {
 export const reviews: Review[] = [
   {
     quote:
-      'Nexsas rebuilt our entire brand and website in 10 weeks. The new site doubled our inbound leads within the first quarter. Their team was responsive, creative, and genuinely invested in our success.',
+      'Wambia Dezign rebuilt our entire brand and website in 10 weeks. The new site doubled our inbound leads within the first quarter. Their team was responsive, creative, and genuinely invested in our success.',
     name: 'Sarah Johnson',
     role: 'CTO, TechStartup',
     avatar: avatar1,
@@ -29,21 +29,21 @@ export const reviews: Review[] = [
   },
   {
     quote:
-      "We've partnered with Nexsas on 15+ client projects. Their design quality, clean code, and on-time delivery make them our go-to agency. Clients consistently praise the work.",
+      "We've partnered with Wambia Dezign on 15+ client projects. Their design quality, clean code, and on-time delivery make them our go-to agency. Clients consistently praise the work.",
     name: 'Emily Rodriguez',
     role: 'Agency Owner, WebSolutions',
     avatar: avatar4,
   },
   {
     quote:
-      'Our e-commerce redesign increased conversions by 65% in the first month. Nexsas optimized the checkout flow, improved product pages, and integrated analytics so we could track every improvement.',
+      'Our e-commerce redesign increased conversions by 65% in the first month. Wambia Dezign optimized the checkout flow, improved product pages, and integrated analytics so we could track every improvement.',
     name: 'David Kim',
     role: 'E-commerce Manager, ShopHub',
     avatar: avatar5,
   },
   {
     quote:
-      'Security and quality were non-negotiable for our fintech launch. Nexsas followed best practices throughout — secure handoffs, thorough QA, and documentation we could trust. Two years later, still going strong.',
+      'Security and quality were non-negotiable for our fintech launch. Wambia Dezign followed best practices throughout — secure handoffs, thorough QA, and documentation we could trust. Two years later, still going strong.',
     name: 'Rachel Thompson',
     role: 'IT Director, SecureCorp',
     avatar: avatar6,

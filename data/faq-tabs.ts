@@ -2,7 +2,7 @@ import type { FaqItem } from '@/interface';
 
 export const generalFaqs: FaqItem[] = [
   {
-    question: 'What services does Nexsas provide?',
+    question: 'What services does Wambia Dezign provide?',
     answer:
       'We specialize in UI/UX design, web development, brand strategy, and digital marketing. Whether you need a full rebrand, a new marketing site, or an ongoing creative retainer, we tailor our team to your goals and budget.',
   },
@@ -103,32 +103,32 @@ export const termsFaqs: FaqItem[] = [
   {
     question: 'What are terms & conditions?',
     answer:
-      'Accepting the Terms & Conditions ensures that you understand your rights, responsibilities, and our policies while working with Nexsas. It protects both you and our agency.',
+      'Accepting the Terms & Conditions ensures that you understand your rights, responsibilities, and our policies while working with Wambia Dezign. It protects both you and our agency.',
   },
   {
     question: 'Why do i need to accept the terms & conditions?',
     answer:
-      'Accepting the Terms & Conditions ensures that you understand your rights, responsibilities, and our policies while working with Nexsas. It protects both you and our agency.',
+      'Accepting the Terms & Conditions ensures that you understand your rights, responsibilities, and our policies while working with Wambia Dezign. It protects both you and our agency.',
   },
   {
     question: 'Can the terms & conditions change?',
     answer:
-      'Accepting the Terms & Conditions ensures that you understand your rights, responsibilities, and our policies while working with Nexsas. It protects both you and our agency.',
+      'Accepting the Terms & Conditions ensures that you understand your rights, responsibilities, and our policies while working with Wambia Dezign. It protects both you and our agency.',
   },
   {
     question: 'What happens if I violate the terms & conditions?',
     answer:
-      'Accepting the Terms & Conditions ensures that you understand your rights, responsibilities, and our policies while working with Nexsas. It protects both you and our agency.',
+      'Accepting the Terms & Conditions ensures that you understand your rights, responsibilities, and our policies while working with Wambia Dezign. It protects both you and our agency.',
   },
   {
     question: 'Where can I read the full terms & conditions?',
     answer:
-      'Accepting the Terms & Conditions ensures that you understand your rights, responsibilities, and our policies while working with Nexsas. It protects both you and our agency.',
+      'Accepting the Terms & Conditions ensures that you understand your rights, responsibilities, and our policies while working with Wambia Dezign. It protects both you and our agency.',
   },
   {
     question: 'What kind of activities are prohibited under your terms?',
     answer:
-      'Accepting the Terms & Conditions ensures that you understand your rights, responsibilities, and our policies while working with Nexsas. It protects both you and our agency.',
+      'Accepting the Terms & Conditions ensures that you understand your rights, responsibilities, and our policies while working with Wambia Dezign. It protects both you and our agency.',
   },
 ];
 

@@ -3,13 +3,13 @@ name: Nill Pack
 role: Backend Developer
 image: /images/ns-avatar-17.png
 phone: +1 (368) 567 89 54
-email: nill.pack@nexsas.com
-bio: Nill builds the systems behind Nexsas products, designing secure, scalable APIs and data models that keep applications reliable under load.
+email: nill.pack@wambiadzgn.com
+bio: Nill builds the systems behind Wambia Dezign products, designing secure, scalable APIs and data models that keep applications reliable under load.
 order: 9
 showHomePage: false
 ---
 
-Nill owns the server side of Nexsas builds, from API design and data modeling to integrations and deployment.
+Nill owns the server side of Wambia Dezign builds, from API design and data modeling to integrations and deployment.
 
 He prioritizes reliability and security, building systems that scale cleanly and are straightforward for the team to operate.
 
@@ -35,7 +35,7 @@ Backend engineer building APIs, integrations, and cloud infrastructure for SaaS 
 
 2022 - Present
 
-#### Nexsas
+#### Wambia Dezign
 
 Backend Developer owning API architecture, data, and deployment.
 

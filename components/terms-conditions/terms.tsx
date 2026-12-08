@@ -3,7 +3,7 @@ import ButtonPrimary from '@/components/shared/ui/button/button-primary';
 import Link from 'next/link';
 
 const terminationReasons = [
-  'Abusive, defamatory, or malicious behavior towards Nexsas staff or clients',
+  'Abusive, defamatory, or malicious behavior towards Wambia Dezign staff or clients',
   'Spreading false information or misleading reviews',
   'Unauthorized access, credential sharing, or misuse of client materials',
   'Involvement in hacking, spamming, piracy, or illegal activities',
@@ -26,13 +26,13 @@ const Terms = () => {
             <h2>Terms & conditions</h2>
             <div className="space-y-7">
               <p>
-                This site, Nexsas.com (hereafter referred to as Nexsas, site, or website) is owned
-                and operated by Nexsas Technologies LLC (hereafter referred to as Nexsas, we, or
+                This site, Wambia Dezign.com (hereafter referred to as Wambia Dezign, site, or website) is owned
+                and operated by Wambia Dezign Technologies LLC (hereafter referred to as Wambia Dezign, we, or
                 company).
               </p>
               <p>
                 Please carefully read, review, and understand our Terms and Conditions before using
-                this website or engaging Nexsas for digital agency services. Your access to and use
+                this website or engaging Wambia Dezign for digital agency services. Your access to and use
                 of this website indicates that you accept and agree to be bound by these terms and
                 conditions.
               </p>
@@ -52,11 +52,11 @@ const Terms = () => {
               </h3>
               <div className="space-y-6">
                 <p className="font-inter-tight text-tagline-1 text-secondary/60 font-normal">
-                  Under no circumstances shall Nexsas be liable for any direct, indirect,
+                  Under no circumstances shall Wambia Dezign be liable for any direct, indirect,
                   incidental, special, or consequential damages, including but not limited to loss
                   of data, profits, or business interruption, arising out of the use, or inability
                   to use, the materials on this site or the results of any agency services, even if
-                  Nexsas or an authorized representative has been advised of the possibility of such
+                  Wambia Dezign or an authorized representative has been advised of the possibility of such
                   damages.
                 </p>
                 <p className="font-inter-tight text-tagline-1 text-secondary/60 font-normal">
@@ -92,7 +92,7 @@ const Terms = () => {
               <h3 className="text-heading-5 text-secondary font-normal">3. Service engagements</h3>
               <div className="space-y-6">
                 <p className="font-inter-tight text-tagline-1 text-secondary/60 font-normal">
-                  Nexsas provides design, development, branding, and related digital services
+                  Wambia Dezign provides design, development, branding, and related digital services
                   through written proposals, statements of work, or service agreements. Scope,
                   timelines, fees, and deliverables are defined in those documents and take
                   precedence over general website content.
@@ -113,13 +113,13 @@ const Terms = () => {
               </h3>
               <div className="space-y-6">
                 <p className="font-inter-tight text-tagline-1 text-secondary/60 font-normal">
-                  Unless otherwise stated in your project agreement, Nexsas retains ownership of
+                  Unless otherwise stated in your project agreement, Wambia Dezign retains ownership of
                   pre-existing tools, frameworks, code libraries, processes, and creative concepts
                   used to produce your deliverables.
                 </p>
                 <p className="font-inter-tight text-tagline-1 text-secondary/60 font-normal">
                   Upon full payment, clients receive the usage rights defined in their contract for
-                  final approved deliverables. Nexsas may display completed work in its portfolio,
+                  final approved deliverables. Wambia Dezign may display completed work in its portfolio,
                   case studies, and marketing materials unless a confidentiality agreement states
                   otherwise.
                 </p>
@@ -156,7 +156,7 @@ const Terms = () => {
             <div className="space-y-2">
               <h3 className="text-heading-5 text-secondary font-normal">6. Service warranty</h3>
               <p className="font-inter-tight text-tagline-1 text-secondary/60 font-normal">
-                Nexsas delivers services with professional care and in line with agreed
+                Wambia Dezign delivers services with professional care and in line with agreed
                 specifications. Unless expressly included in your contract, we do not guarantee
                 compatibility with every browser, device, third-party plugin, hosting environment,
                 or external system. Before starting a project, you may review relevant examples or
@@ -172,7 +172,7 @@ const Terms = () => {
               </h3>
               <div className="space-y-4">
                 <p className="font-inter-tight text-tagline-1 text-secondary/60 font-normal">
-                  Nexsas reserves the right to suspend or terminate any client portal or website
+                  Wambia Dezign reserves the right to suspend or terminate any client portal or website
                   account without prior notice for reasons including but not limited to:
                 </p>
                 <ul className="space-y-2.5">
@@ -194,7 +194,7 @@ const Terms = () => {
               <h3 className="text-heading-5 text-secondary font-normal">8. Privacy policy</h3>
               <div className="space-y-4">
                 <p className="font-inter-tight text-tagline-1 text-secondary/60 font-normal">
-                  We value your privacy. Nexsas does not sell, rent, or share your personal
+                  We value your privacy. Wambia Dezign does not sell, rent, or share your personal
                   information with third parties for their own marketing. Your data is used solely
                   for purposes such as:
                 </p>
@@ -209,7 +209,7 @@ const Terms = () => {
                   ))}
                 </ul>
                 <p className="font-inter-tight text-tagline-1 text-secondary/60 font-normal">
-                  By using Nexsas services, you consent to the collection and use of your data as
+                  By using Wambia Dezign services, you consent to the collection and use of your data as
                   described in our Privacy Policy.
                 </p>
               </div>

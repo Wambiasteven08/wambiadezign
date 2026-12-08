@@ -3,8 +3,8 @@ name: WIlls Jack
 role: Marketing Director
 image: /images/ns-avatar-6.png
 phone: +1 (368) 567 89 54
-email: wills.jack@nexsas.com
-bio: Wills leads growth marketing at Nexsas, connecting creative work to pipeline through data-informed campaigns across search, social, and paid channels.
+email: wills.jack@wambiadzgn.com
+bio: Wills leads growth marketing at Wambia Dezign, connecting creative work to pipeline through data-informed campaigns across search, social, and paid channels.
 order: 6
 showHomePage: false
 ---
@@ -35,7 +35,7 @@ Head of performance leading multi-channel campaigns for B2B and consumer clients
 
 2021 - Present
 
-#### Nexsas
+#### Wambia Dezign
 
 Marketing Director owning growth strategy, campaign execution, and reporting.
 

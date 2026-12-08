@@ -11,7 +11,7 @@ const CircularCard = () => {
     <RevealAnimation delay={0.1}>
       <section className="pb-14">
         <div className="flex items-center justify-center">
-          <CircularText duration={20} radius={64} aria-label="Discover other project on Nexsas">
+          <CircularText duration={20} radius={64} aria-label="Discover other project on Wambia Dezign">
             <CircularTextRing>
               <CircularTextContent>DISCOVER OTHER PROJECT ON NEXSAS -</CircularTextContent>
             </CircularTextRing>

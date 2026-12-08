@@ -24,7 +24,7 @@ categories:
     id: our-process
   - title: Client stories
     id: client-stories
-clientQuote: Nexsas helped us find our voice and stand out in a crowded market. Our messaging finally matches the quality of our product.
+clientQuote: Wambia Dezign helped us find our voice and stand out in a crowded market. Our messaging finally matches the quality of our product.
 clientName: Elena Rossi
 clientRole: Founder, Everly
 clientAvatar: /images/ns-avatar-3.png

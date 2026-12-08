@@ -4,8 +4,8 @@ import { generateMetadata } from '@/utils/generateMetaData';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = generateMetadata(
-  'Privacy Policy || Nexsas',
-  'How Nexsas collects, uses, and protects your personal information across our website, inquiries, and client engagements.'
+  'Privacy Policy || Wambia Dezign',
+  'How Wambia Dezign collects, uses, and protects your personal information across our website, inquiries, and client engagements.'
 );
 
 const PrivacyPolicyPage = () => {

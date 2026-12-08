@@ -25,7 +25,7 @@ categories:
     id: our-process
   - title: Client stories
     id: client-stories
-clientQuote: Nexsas rebuilt our marketing site and cut load times in half. The new stack is easy for our team to maintain and finally keeps up with our campaigns.
+clientQuote: Wambia Dezign rebuilt our marketing site and cut load times in half. The new stack is easy for our team to maintain and finally keeps up with our campaigns.
 clientName: David Miller
 clientRole: CTO, Northwind Labs
 clientAvatar: /images/ns-avatar-2.png

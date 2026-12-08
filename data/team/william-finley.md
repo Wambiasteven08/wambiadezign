@@ -3,8 +3,8 @@ name: William Finley
 role: Lead Designer
 image: /images/ns-avatar-3.png
 phone: +1 (368) 567 89 54
-email: william.finley@nexsas.com
-bio: William shapes product and brand experiences at Nexsas, pairing careful craft with a research-led approach to design that converts.
+email: william.finley@wambiadzgn.com
+bio: William shapes product and brand experiences at Wambia Dezign, pairing careful craft with a research-led approach to design that converts.
 order: 3
 showHomePage: true
 cardImage: /images/ns-img-23.jpg
@@ -13,7 +13,7 @@ direction: up
 position: 'z-1 xl:left-[43%] left-[35%] top-[0%]'
 ---
 
-William leads visual and interaction design across Nexsas projects, turning goals into clear, beautiful, and usable experiences.
+William leads visual and interaction design across Wambia Dezign projects, turning goals into clear, beautiful, and usable experiences.
 
 Every layout, type choice, and interaction he designs serves a purpose — he starts with the audience and validates decisions with real behavior.
 
@@ -39,7 +39,7 @@ Senior designer on brand identity and digital product projects for high-growth c
 
 2021 - Present
 
-#### Nexsas
+#### Wambia Dezign
 
 Lead Designer overseeing UI/UX, visual direction, and the studio's design system.
 

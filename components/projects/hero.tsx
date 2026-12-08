@@ -18,7 +18,7 @@ const ProjectsHero = () => {
           </TextReveal>
           <TextReveal delay={0.2}>
             <p className="mx-auto mt-3 mb-14 max-w-xl">
-              Explore how Nexsas partners with brands on design, development, and marketing—from
+              Explore how Wambia Dezign partners with brands on design, development, and marketing—from
               product redesigns and ecommerce rebuilds to growth campaigns that convert.
             </p>
           </TextReveal>

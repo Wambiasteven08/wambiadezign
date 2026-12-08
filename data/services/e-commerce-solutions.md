@@ -16,7 +16,7 @@ categories:
     id: our-process
   - title: Client stories
     id: client-stories
-clientQuote: Our checkout conversion jumped after Nexsas rebuilt the storefront. The mobile experience is night and day, and sales followed.
+clientQuote: Our checkout conversion jumped after Wambia Dezign rebuilt the storefront. The mobile experience is night and day, and sales followed.
 clientName: Priya Sharma
 clientRole: Head of Ecommerce, Orbit
 clientAvatar: /images/ns-avatar-5.png

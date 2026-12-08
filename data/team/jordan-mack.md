@@ -3,8 +3,8 @@ name: Jordan Mack
 role: UX Designer
 image: /images/ns-avatar-15.png
 phone: +1 (368) 567 89 54
-email: jordan.mack@nexsas.com
-bio: Jordan focuses on the experience layer at Nexsas, mapping user journeys and validating flows with lightweight research before a pixel ships.
+email: jordan.mack@wambiadzgn.com
+bio: Jordan focuses on the experience layer at Wambia Dezign, mapping user journeys and validating flows with lightweight research before a pixel ships.
 order: 7
 showHomePage: false
 ---
@@ -35,7 +35,7 @@ UX designer running usability studies and shaping product flows for SaaS clients
 
 2022 - Present
 
-#### Nexsas
+#### Wambia Dezign
 
 UX Designer owning journey mapping, research, and interaction design.
 

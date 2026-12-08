@@ -28,7 +28,7 @@ testimonial:
   name: James Okonkwo
   role: Head of Product, FinovaX
   avatar: /images/ns-avatar-15.png
-  quote: Nexsas untangled years of feature creep. They made the complex feel simple without dumbing anything down for our power users.
+  quote: Wambia Dezign untangled years of feature creep. They made the complex feel simple without dumbing anything down for our power users.
 closingParagraph: FinovaX now ships new features on a foundation built for clarity and scale—without sacrificing the depth power users rely on.
 ---
 
@@ -38,7 +38,7 @@ FinovaX Pro packed powerful financial intelligence into an interface that overwh
 
 Adoption stalled because onboarding was confusing and core workflows took too many steps. Data-dense dashboards buried the insights users actually needed, and inconsistent UI patterns made the product feel harder than it was. FinovaX needed a partner to rethink the experience while keeping advanced capabilities intact.
 
-### How Nexsas turned a dense fintech tool into a product people love to use.
+### How Wambia Dezign turned a dense fintech tool into a product people love to use.
 
 We designed for the moment users need answers, not features. Once the insights came first, everything else fell into place—clearer navigation, a unified visual language, and workflows that still serve advanced analysis.
 

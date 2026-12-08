@@ -3,13 +3,13 @@ name: Picaso Mack
 role: Frontend Developer
 image: /images/ns-avatar-16.png
 phone: +1 (368) 567 89 54
-email: picaso.mack@nexsas.com
-bio: Picaso brings interfaces to life at Nexsas, building responsive, accessible components that match design intent pixel for pixel.
+email: picaso.mack@wambiadzgn.com
+bio: Picaso brings interfaces to life at Wambia Dezign, building responsive, accessible components that match design intent pixel for pixel.
 order: 8
 showHomePage: false
 ---
 
-Picaso builds the interface layer of Nexsas products, turning designs into responsive, accessible, and reusable components.
+Picaso builds the interface layer of Wambia Dezign products, turning designs into responsive, accessible, and reusable components.
 
 He cares about the details that make interfaces feel right — motion, spacing, and states — while keeping code clean and maintainable.
 
@@ -35,7 +35,7 @@ Frontend developer building component libraries and marketing sites for growth-s
 
 2023 - Present
 
-#### Nexsas
+#### Wambia Dezign
 
 Frontend Developer implementing UI components, responsive layouts, and interactions.
 

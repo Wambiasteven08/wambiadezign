@@ -17,7 +17,7 @@ categories:
     id: our-process
   - title: Client stories
     id: client-stories
-clientQuote: Nexsas set up our Figma library so design and engineering finally speak the same language. Handoffs are faster and the work looks tighter.
+clientQuote: Wambia Dezign set up our Figma library so design and engineering finally speak the same language. Handoffs are faster and the work looks tighter.
 clientName: Lena Park
 clientRole: Design Lead, Atelier
 clientAvatar: /images/ns-avatar-18.png

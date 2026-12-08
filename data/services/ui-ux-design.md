@@ -25,7 +25,7 @@ categories:
     id: our-process
   - title: Client stories
     id: client-stories
-clientQuote: The Nexsas team redesigned our entire onboarding flow in six weeks. Sign-up completion jumped 40%, and our dev team said the handoff was the cleanest they'd ever received.
+clientQuote: The Wambia Dezign team redesigned our entire onboarding flow in six weeks. Sign-up completion jumped 40%, and our dev team said the handoff was the cleanest they'd ever received.
 clientName: Sarah Chen
 clientRole: Head of Product, Lumina Health
 clientAvatar: /images/ns-avatar-1.png

@@ -8,8 +8,8 @@ import getMarkDownData from '@/utils/getMarkDownData';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = generateMetadata(
-  'Projects || Nexsas',
-  'Explore how Nexsas partners with brands on design, development, and marketing—from product redesigns and ecommerce rebuilds to campaigns that convert.'
+  'Projects || Wambia Dezign',
+  'Explore how Wambia Dezign partners with brands on design, development, and marketing—from product redesigns and ecommerce rebuilds to campaigns that convert.'
 );
 
 const ProjectsPage = () => {

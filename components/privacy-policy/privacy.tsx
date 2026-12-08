@@ -29,8 +29,8 @@ const Privacy = () => {
             </RevealAnimation>
             <RevealAnimation delay={0.2}>
               <p>
-                <span className="text-secondary">Nexsas</span> is a digital agency operated by{' '}
-                <span className="text-secondary">Nexsas Technologies LLC</span>. We design, build,
+                <span className="text-secondary">Wambia Dezign</span> is a digital agency operated by{' '}
+                <span className="text-secondary">Wambia Dezign Technologies LLC</span>. We design, build,
                 and deliver websites, brands, and digital experiences for clients worldwide. We are
                 committed to protecting your privacy and handling your information transparently.
               </p>
@@ -39,13 +39,13 @@ const Privacy = () => {
 
           <RevealAnimation delay={0.3}>
             <div className="space-y-2">
-              <h4 className="text-heading-5 font-normal text-secondary">Nexsas privacy policy</h4>
+              <h4 className="text-heading-5 font-normal text-secondary">Wambia Dezign privacy policy</h4>
               <p className="font-inter-tight text-tagline-1 font-normal text-secondary/60">
                 This Privacy Policy describes how your personal information is collected, used, and
                 shared when you visit, contact us, request a quote, create a client account, or
-                engage Nexsas for a project at{' '}
-                <a href="https://Nexsas.com" className="text-secondary">
-                  https://Nexsas.com
+                engage Wambia Dezign for a project at{' '}
+                <a href="https://Wambia Dezign.com" className="text-secondary">
+                  https://Wambia Dezign.com
                 </a>{' '}
                 (the &quot;Site&quot;).
               </p>
@@ -229,8 +229,8 @@ const Privacy = () => {
                   <li className="font-inter-tight text-tagline-2 flex items-start gap-x-2 font-normal text-secondary/60 before:mt-2 before:block before:size-1.5 before:shrink-0 before:rounded-full before:bg-card before:content-['']">
                     <span>
                       If you wish to exercise these rights, please contact us at{' '}
-                      <a href="mailto:support@Nexsas.com" className="text-secondary">
-                        support@Nexsas.com
+                      <a href="mailto:support@Wambia Dezign.com" className="text-secondary">
+                        support@Wambia Dezign.com
                       </a>
                     </span>
                   </li>

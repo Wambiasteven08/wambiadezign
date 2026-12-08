@@ -15,7 +15,7 @@ categories:
     id: our-process
   - title: Client stories
     id: client-stories
-clientQuote: Nexsas made every dollar work harder. Our CAC dropped and ROAS climbed within the first two months of working together.
+clientQuote: Wambia Dezign made every dollar work harder. Our CAC dropped and ROAS climbed within the first two months of working together.
 clientName: Daniel Cruz
 clientRole: Head of Growth, Finova
 clientAvatar: /images/ns-avatar-17.png

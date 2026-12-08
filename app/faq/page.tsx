@@ -4,8 +4,8 @@ import { generateMetadata } from '@/utils/generateMetaData';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = generateMetadata(
-  'FAQ || Nexsas',
-  'Answers to common questions about working with Nexsas — our process, timelines, retainers, deliverables, privacy, and terms.'
+  'FAQ || Wambia Dezign',
+  'Answers to common questions about working with Wambia Dezign — our process, timelines, retainers, deliverables, privacy, and terms.'
 );
 
 const FaqPage = () => {

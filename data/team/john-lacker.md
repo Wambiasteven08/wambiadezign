@@ -3,8 +3,8 @@ name: John Lacker
 role: Creative Director
 image: /images/ns-avatar-2.png
 phone: +1 (368) 567 89 54
-email: john.lacker@nexsas.com
-bio: John sets the creative direction at Nexsas, shaping brand identities and campaign concepts that are distinctive, cohesive, and built to perform.
+email: john.lacker@wambiadzgn.com
+bio: John sets the creative direction at Wambia Dezign, shaping brand identities and campaign concepts that are distinctive, cohesive, and built to perform.
 order: 2
 showHomePage: true
 cardImage: /images/ns-img-22.jpg
@@ -17,7 +17,7 @@ John leads creative across the studio, translating brand strategy into visual sy
 
 He believes strong creative is disciplined creative — grounded in insight, consistent across touchpoints, and always tied to a clear objective.
 
-He also mentors the design team and champions the craft standards that define Nexsas work.
+He also mentors the design team and champions the craft standards that define Wambia Dezign work.
 
 ### Education & early career
 
@@ -39,7 +39,7 @@ Senior art director leading identity and campaign work for consumer and lifestyl
 
 2020 - Present
 
-#### Nexsas
+#### Wambia Dezign
 
 Creative Director owning brand direction, campaign concepts, and creative quality across client engagements.
 

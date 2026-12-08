@@ -24,7 +24,7 @@ const AboutFeatures = () => {
           </RevealAnimation>
           <RevealAnimation delay={0.4}>
             <p className="mx-auto lg:max-w-[904px]">
-              Nexsas is a full-service digital agency for brands that want more than a vendor—they
+              Wambia Dezign is a full-service digital agency for brands that want more than a vendor—they
               want a studio that thinks, builds, and markets with purpose. From brand strategy and
               UI/UX design to web development and digital marketing, we shape every touchpoint to
               help you grow with clarity and confidence.

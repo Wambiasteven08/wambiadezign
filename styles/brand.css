@@ -1,6 +1,6 @@
 /* =========================================================
    Wambia Dezign brand colours
-   Dark gradient: #000000 -> #29282A
+   Dark freeform gradient: #000000 with soft #29282A pools
    These override the theme's default (light) colours.
    ========================================================= */
 @theme {
@@ -62,9 +62,12 @@ html {
   background-color: #000000;
   background-image:
     url('/images/brand/circle-loops.svg'),
-    linear-gradient(180deg, #000000 0%, #29282a 100%);
-  background-position: center center, center;
-  background-size: min(1200px, 120vmax) auto, 100% 100%;
+    radial-gradient(ellipse 55% 45% at 12% 18%, rgba(41, 40, 42, 0.55) 0%, transparent 70%),
+    radial-gradient(ellipse 45% 55% at 88% 35%, rgba(41, 40, 42, 0.4) 0%, transparent 70%),
+    radial-gradient(ellipse 60% 40% at 35% 85%, rgba(41, 40, 42, 0.35) 0%, transparent 70%),
+    radial-gradient(ellipse 35% 30% at 75% 90%, rgba(29, 28, 30, 0.5) 0%, transparent 70%);
+  background-position: center center, center, center, center, center;
+  background-size: min(1200px, 120vmax) auto, 100% 100%, 100% 100%, 100% 100%, 100% 100%;
   background-repeat: no-repeat;
   background-attachment: fixed;
 }

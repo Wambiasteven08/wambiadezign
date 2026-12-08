@@ -22,7 +22,7 @@ const FeaturedBlog = ({ posts }: FeaturedBlogProps) => {
       <div className="main-container">
         <div className="space-y-10 md:space-y-[70px]">
           <RevealAnimation delay={0.2}>
-            <h2 className="mx-auto max-w-[700px] text-center">Insights from the Nexsas studio</h2>
+            <h2 className="mx-auto max-w-[700px] text-center">Insights from the Wambia Dezign studio</h2>
           </RevealAnimation>
           <RevealAnimation delay={0.3}>
             <div className="relative">

@@ -16,7 +16,7 @@ const Experience = () => {
             </RevealAnimation>
             <RevealAnimation delay={0.2}>
               <p className="mx-auto max-w-[744px]">
-                With more than ten years in the industry, Nexsas has helped startups and established
+                With more than ten years in the industry, Wambia Dezign has helped startups and established
                 brands launch websites, campaigns, and identity systems that drive measurable growth.
               </p>
             </RevealAnimation>

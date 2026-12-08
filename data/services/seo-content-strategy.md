@@ -15,7 +15,7 @@ categories:
     id: our-process
   - title: Client stories
     id: client-stories
-clientQuote: Nexsas built our content engine from scratch. Organic traffic and qualified leads have grown every quarter since.
+clientQuote: Wambia Dezign built our content engine from scratch. Organic traffic and qualified leads have grown every quarter since.
 clientName: Tom Bennett
 clientRole: Growth Lead, Verdant
 clientAvatar: /images/ns-avatar-15.png

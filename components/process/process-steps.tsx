@@ -12,7 +12,7 @@ const ProcessSteps = () => {
           </RevealAnimation>
           <RevealAnimation delay={0.4}>
             <p className="mx-auto max-w-[692px]">
-              Every Nexsas engagement follows a proven path — aligned goals, thoughtful design,
+              Every Wambia Dezign engagement follows a proven path — aligned goals, thoughtful design,
               quality build, and a confident launch. We keep you informed and involved at every
               stage.
             </p>

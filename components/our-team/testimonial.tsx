@@ -21,7 +21,7 @@ const Testimonial = () => {
             <h2 className="mb-3">
               What our clients say about
               <br className="hidden md:block" />
-              working with <span className="text-primary-400 inline-block">Nexsas</span>
+              working with <span className="text-primary-400 inline-block">Wambia Dezign</span>
             </h2>
           </RevealAnimation>
         </div>

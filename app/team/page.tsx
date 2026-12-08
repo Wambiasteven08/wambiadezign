@@ -7,8 +7,8 @@ import { generateMetadata } from '@/utils/generateMetaData';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = generateMetadata(
-  'Team || Nexsas',
-  'Meet the designers, developers, strategists, and marketers behind Nexsas—the creative minds building brands and digital experiences that perform.'
+  'Team || Wambia Dezign',
+  'Meet the designers, developers, strategists, and marketers behind Wambia Dezign—the creative minds building brands and digital experiences that perform.'
 );
 
 const TeamPage = () => {

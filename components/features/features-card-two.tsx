@@ -39,7 +39,7 @@ const FeaturesCardTwo = () => {
           </RevealAnimation>
           <RevealAnimation delay={0.3}>
             <p className="mb-6">
-              Every Nexsas project is scoped around outcomes — stronger brand presence, higher
+              Every Wambia Dezign project is scoped around outcomes — stronger brand presence, higher
               conversions, and digital experiences that perform long after launch.
             </p>
           </RevealAnimation>

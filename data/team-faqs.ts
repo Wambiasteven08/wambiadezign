@@ -2,7 +2,7 @@ import type { FaqItem } from '@/interface';
 
 export const teamFaqs: FaqItem[] = [
   {
-    question: 'What services does Nexsas offer?',
+    question: 'What services does Wambia Dezign offer?',
     answer:
       'We provide UI/UX design, web development, brand strategy, and digital marketing. Engagements range from standalone projects — like a rebrand or campaign — to ongoing retainers where we act as your embedded creative team.',
   },

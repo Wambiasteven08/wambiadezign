@@ -24,7 +24,7 @@ categories:
     id: our-process
   - title: Client stories
     id: client-stories
-clientQuote: Nexsas connected our creative work to pipeline. For the first time we can see which campaigns actually drive revenue—and double down on them.
+clientQuote: Wambia Dezign connected our creative work to pipeline. For the first time we can see which campaigns actually drive revenue—and double down on them.
 clientName: Marcus Lee
 clientRole: VP Marketing, Cloudpeak
 clientAvatar: /images/ns-avatar-4.png

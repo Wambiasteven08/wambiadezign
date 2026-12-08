@@ -19,7 +19,7 @@ const ProcessFaq = () => {
             </RevealAnimation>
             <RevealAnimation delay={0.3}>
               <p>
-                Common questions about how Nexsas works with clients — from kickoff to launch and
+                Common questions about how Wambia Dezign works with clients — from kickoff to launch and
                 beyond.
               </p>
             </RevealAnimation>

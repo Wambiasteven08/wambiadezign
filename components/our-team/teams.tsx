@@ -13,7 +13,7 @@ interface TeamsProps {
 }
 
 const Teams = ({
-  title = 'The creative minds behind Nexsas',
+  title = 'The creative minds behind Wambia Dezign',
   description = 'Designers, developers, strategists, and marketers working together to build brands and digital experiences that perform.',
   className,
   limit,
