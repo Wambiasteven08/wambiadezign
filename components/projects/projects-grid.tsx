@@ -29,10 +29,10 @@ const ProjectsGrid = ({ projects }: ProjectsGridProps) => {
                     />
                   </figure>
                   <div className="space-y-1 px-10.5 py-8 text-center">
-                    <h3 className="text-heading-6 lg:text-heading-5 line-clamp-1 font-normal">
+                    <h3 className="text-heading-6 lg:text-heading-5 font-normal">
                       {project.title}
                     </h3>
-                    <p className="text-tagline-2 text-secondary/50 mx-auto line-clamp-2 w-full max-w-[416px] font-normal">
+                    <p className="text-tagline-2 text-secondary/50 mx-auto w-full max-w-[416px] font-normal">
                       {project.excerpt}
                     </p>
                   </div>

@@ -82,3 +82,105 @@ img[src*="-black."],
 img[src*="client-logo"] {
   filter: invert(1) brightness(1.1);
 }
+
+/* =========================================================
+   Typography system (Red Hat Display)
+   Body 18px (16px minimum), captions 14px minimum.
+   Headings 64px (hero) down to 18px (small section labels).
+   ========================================================= */
+@theme {
+  /* Every font token in the theme now uses the brand font */
+  --font-sans: var(--font-red-hat-display), 'Red Hat Display', system-ui, sans-serif;
+  --font-inter-tight: var(--font-red-hat-display), 'Red Hat Display', system-ui, sans-serif;
+  --font-manrope: var(--font-red-hat-display), 'Red Hat Display', system-ui, sans-serif;
+  --font-sora: var(--font-red-hat-display), 'Red Hat Display', system-ui, sans-serif;
+  --font-space-grotesk: var(--font-red-hat-display), 'Red Hat Display', system-ui, sans-serif;
+  --font-funnel-display: var(--font-red-hat-display), 'Red Hat Display', system-ui, sans-serif;
+  --font-instrument-serif: var(--font-red-hat-display), 'Red Hat Display', system-ui, sans-serif;
+  --font-ibm-plex-mono: var(--font-red-hat-display), 'Red Hat Display', system-ui, sans-serif;
+
+  /* Heading scale */
+  --text-heading-1: 4rem; /* 64px – hero */
+  --text-heading-1--line-height: 1.1;
+  --text-heading-2: 3rem; /* 48px */
+  --text-heading-2--line-height: 1.15;
+  --text-heading-3: 2.5rem; /* 40px */
+  --text-heading-3--line-height: 1.2;
+  --text-heading-4: 2rem; /* 32px */
+  --text-heading-4--line-height: 1.25;
+  --text-heading-5: 1.5rem; /* 24px */
+  --text-heading-5--line-height: 1.35;
+  --text-heading-6: 1.25rem; /* 20px */
+  --text-heading-6--line-height: 1.4;
+
+  /* Body & supporting text */
+  --text-tagline-new: 1.125rem; /* 18px – small section headings / lead */
+  --text-tagline-new--line-height: 1.6;
+  --text-tagline-1: 1.125rem; /* 18px – body */
+  --text-tagline-1--line-height: 1.65;
+  --text-tagline-2: 1rem; /* 16px – secondary body (minimum for content) */
+  --text-tagline-2--line-height: 1.6;
+  --text-tagline-3: 0.875rem; /* 14px – captions, labels (absolute minimum) */
+  --text-tagline-3--line-height: 1.5;
+
+  /* Make Tailwind's smallest sizes respect the 14px floor */
+  --text-xs: 0.875rem;
+  --text-xs--line-height: 1.5;
+  --text-sm: 0.875rem;
+  --text-sm--line-height: 1.5;
+  --text-base: 1rem;
+  --text-base--line-height: 1.6;
+}
+
+html {
+  font-size: 100%; /* respect the visitor's browser text-size setting */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  font-family: var(--font-red-hat-display), 'Red Hat Display', system-ui, sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.65;
+  font-optical-sizing: auto;
+  text-rendering: optimizeLegibility;
+}
+
+/* Heading weights & rhythm – clear distinction between levels */
+h1 {
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+h2 {
+  font-weight: 500;
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+h3,
+h4 {
+  font-weight: 500;
+  letter-spacing: -0.01em;
+  text-wrap: balance;
+}
+h5,
+h6 {
+  font-weight: 500;
+}
+
+/* Comfortable reading widths (in the base layer, so a component's own
+   max-width classes still win where a layout needs a narrower column) */
+@layer base {
+  p,
+  li,
+  blockquote {
+    max-width: 68ch;
+    text-wrap: pretty;
+    overflow-wrap: break-word;
+  }
+  .text-center p,
+  p.text-center,
+  .items-center > p {
+    margin-inline: auto;
+  }
+}

@@ -52,7 +52,7 @@ const BlogCard = ({ post }: BlogCardProps) => {
           <p className="xl:text-heading-5 text-heading-6 text-secondary">
             <Link href={`/blog/${post.slug}`}>{post.title}</Link>
           </p>
-          <p className="line-clamp-2">{post.description}</p>
+          <p>{post.description}</p>
         </div>
 
         <Link href={`/blog/${post.slug}`}>

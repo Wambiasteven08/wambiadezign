@@ -302,7 +302,7 @@ const MobileMenu = () => {
             >
               <ChevronRightIcon className="size-5 rotate-180 stroke-current" aria-hidden="true" />
             </button>
-            <h2 className="min-w-0 flex-1 truncate text-base font-semibold text-secondary">All pages</h2>
+            <h2 className="min-w-0 flex-1 text-base font-semibold text-secondary">All pages</h2>
           </div>
 
           <div className="min-h-0 flex-1 overflow-y-auto overscroll-contain px-3 py-4">
