@@ -56,14 +56,21 @@
   --color-ns-green: #d9d9db;
 }
 
-html,
-body {
+/* Page background: brand gradient with the "dimensional loops" circles
+   fixed in the centre of the screen behind all content. */
+html {
   background-color: #000000;
+  background-image:
+    url('/images/brand/circle-loops.svg'),
+    linear-gradient(180deg, #000000 0%, #29282a 100%);
+  background-position: center center, center;
+  background-size: min(1200px, 120vmax) auto, 100% 100%;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
 }
 
 body {
-  background-image: linear-gradient(180deg, #000000 0%, #29282a 100%);
-  background-attachment: fixed;
+  background: transparent;
   color: #f5f5f5;
 }
 
