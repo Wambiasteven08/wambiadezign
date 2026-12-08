@@ -16,8 +16,8 @@ const RootLayout = ({
   children: React.ReactNode;
 }>) => {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body className={`${fontVariables} antialiased`}>
+    <html lang="en" className={fontVariables} suppressHydrationWarning>
+      <body className="antialiased">
         <Suspense>
           <SmoothScrollProvider>
             <Navbar />
