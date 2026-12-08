@@ -51,7 +51,7 @@ const Services = () => {
               key={service.slug}
               delay={0.1 * (index + 1)}
               asChild={false}
-              className="col-span-12 sm:col-span-6 xl:col-span-3"
+              className="col-span-12 sm:col-span-6 xl:col-span-4"
             >
               <CardFlip
                 delay={0.2 + index * 0.1}

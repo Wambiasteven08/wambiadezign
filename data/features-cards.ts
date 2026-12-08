@@ -41,18 +41,18 @@ export const featureCards: FeatureCard[] = [
   },
   {
     image: img70,
-    imageAlt: 'Digital marketing',
-    title: 'Digital marketing',
+    imageAlt: 'Marketing and campaigns',
+    title: 'Marketing and campaigns',
     description:
       'SEO, paid media, and content strategies that drive traffic, leads, and measurable growth.',
     delay: 0.8,
   },
   {
     image: img71,
-    imageAlt: 'E-commerce solutions',
-    title: 'E-commerce solutions',
+    imageAlt: 'Publication design',
+    title: 'Publication design',
     description:
-      'Online stores with smooth checkout flows, product management, and conversion optimization.',
+      'Reports, magazines and brochures laid out for clarity and impact, in print and digital.',
     delay: 0.9,
   },
   {

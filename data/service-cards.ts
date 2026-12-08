@@ -24,24 +24,24 @@ export const serviceCards: ServiceItem[] = [
   },
   {
     icon: 'ns-shape-5',
-    title: 'Digital Marketing',
+    title: 'Marketing and Campaigns',
     description:
-      'Data-informed campaigns across search, social, and paid channels that attract qualified leads and customers.',
-    href: '/services/digital-marketing',
+      'Creative campaigns across social, print, outdoor and digital channels that build awareness and bring in the right customers.',
+    href: '/services/marketing-and-campaigns',
   },
   {
     icon: 'ns-shape-6',
-    title: 'E-commerce Solutions',
+    title: 'Visual & Identity Design',
     description:
-      'Custom storefronts and checkout experiences optimized for conversion, retention, and seamless shopping journeys.',
-    href: '/services/e-commerce-solutions',
+      'Logos, colour, typography and visual systems that give your brand a distinct, consistent look everywhere it appears.',
+    href: '/services/visual-identity-design',
   },
   {
     icon: 'ns-shape-7',
-    title: 'Mobile App Design',
+    title: 'Publication Design',
     description:
-      'Native and cross-platform app experiences crafted for engagement, accessibility, and long-term product growth.',
-    href: '/services/mobile-app-design',
+      'Magazines, reports, books and brochures laid out for clarity and impact, in print and digital formats.',
+    href: '/services/publication-design',
   },
   {
     icon: 'ns-shape-8',
