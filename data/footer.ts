@@ -9,8 +9,7 @@ import {
 import type { FooterColumn, SocialLink } from '@/interface';
 
 export const footerDescription =
-  'Titan Complex, 3rd Floor, Chaka Road, Nairobi
-+254 737 001 324 · work@wambiadzgn.com';
+  'Titan Complex, 3rd Floor, Chaka Road, Nairobi\n+254 737 001 324 · work@wambiadzgn.com';
 
 export const footerSocialLinks: SocialLink[] = [
   {
