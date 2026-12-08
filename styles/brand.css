@@ -184,3 +184,10 @@ h6 {
     margin-inline: auto;
   }
 }
+
+/* Prevent sideways scrolling on small screens (clips horizontally only,
+   never cuts text off vertically) */
+html,
+body {
+  overflow-x: clip;
+}

@@ -23,7 +23,7 @@ const Hero = () => {
   return (
     <section className="pt-30 md:pt-35 lg:pt-48">
       <div className="main-container">
-        <div className="flex w-full flex-col items-start justify-center gap-x-16 gap-y-10 lg:min-h-96 lg:flex-row lg:gap-y-0 xl:min-h-102.25 xl:gap-x-28">
+        <div className="flex w-full flex-col items-start justify-center gap-x-16 gap-y-10 overflow-x-clip lg:min-h-96 lg:flex-row lg:gap-y-0 xl:min-h-102.25 xl:gap-x-28">
           <div className="flex h-full w-full flex-col items-center justify-between gap-y-10 lg:w-[70%] lg:items-start lg:gap-y-0">
             <div className="space-y-4 text-center md:text-left">
               <TextReveal delay={0.1}>
