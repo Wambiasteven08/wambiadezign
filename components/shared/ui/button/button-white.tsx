@@ -16,7 +16,7 @@ const ButtonWhite = ({ text, className, ...props }: ButtonWhiteProps) => {
       data-button-wrapper
       {...props}
     >
-      <span className="border-stroke-1 bg-accent/60 flex h-full min-w-0 items-center justify-between gap-x-4 rounded-full border py-1.5 pr-[6px] pl-6">
+      <span className="border-stroke-1 bg-surface flex h-full min-w-0 items-center justify-between gap-x-4 rounded-full border py-1.5 pr-[6px] pl-6">
         <span className="relative inline-block overflow-hidden leading-[1.2]">
           <span
             data-button-upper-text

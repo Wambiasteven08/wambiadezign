@@ -15,7 +15,7 @@ Font base styles
   h4,
   h5,
   h6 {
-    @apply font-inter-tight text-black font-normal;
+    @apply font-inter-tight text-secondary font-normal;
   }
 
   h1 {
