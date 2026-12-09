@@ -1,18 +1,29 @@
 ---
 title: Brand Strategy
-description: Positioning, messaging, and visual identity that give your brand a clear voice and lasting market presence.
-iconClass: ns-shape-4
+description: >-
+  Positioning, messaging, and visual identity that give your brand a clear voice
+  and lasting market presence.
+subtitle: Distinctive identity systems that make your brand memorable.
+excerpt: >-
+  Positioning, messaging, and visual language that help your brand stand out and
+  stay consistent.
 order: 3
 showHomePage: true
-subtitle: Distinctive identity systems that make your brand memorable.
-excerpt: Positioning, messaging, and visual language that help your brand stand out and stay consistent.
-image: /images/ns-img-13.jpg
+showInGrid: true
+image: /images/brand-strategy.jpg
+iconClass: ns-shape-4
 features:
   - Brand positioning
   - Visual identity
   - Tone of voice
   - Brand guidelines
   - Logo systems
+clientQuote: >-
+  Wambia Dezign helped us find our voice and stand out in a crowded market. Our
+  messaging finally matches the quality of our product.
+clientName: Elena Rossi
+clientRole: Founder, Everly
+clientAvatar: /images/ns-avatar-3.png
 categories:
   - title: Brand Strategy
     id: brand-strategy
@@ -24,12 +35,8 @@ categories:
     id: our-process
   - title: Client stories
     id: client-stories
-clientQuote: Wambia Dezign helped us find our voice and stand out in a crowded market. Our messaging finally matches the quality of our product.
-clientName: Elena Rossi
-clientRole: Founder, Everly
-clientAvatar: /images/ns-avatar-3.png
+showUseCases: false
 ---
-
 ## Brand Strategy
 
 A strong brand is a system, not a logo. We help you define positioning, messaging, and a visual language that make your brand memorable and consistent across every touchpoint.
