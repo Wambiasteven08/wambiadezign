@@ -152,7 +152,7 @@ const CardFlip = ({
         onFocus={handleFocus}
         onBlur={handleBlur}
         onClick={handleClick}
-        className="perspective-1000 relative h-130 w-full cursor-pointer outline-none xl:h-155"
+        className="perspective-1000 relative h-130 w-full cursor-pointer outline-none lg:h-115 xl:h-120"
       >
         <div className="relative h-full w-full transform-3d">
           <div
