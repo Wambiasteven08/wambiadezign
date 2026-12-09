@@ -220,9 +220,9 @@ const CardFlip = ({
               <Link
                 ref={ctaRef}
                 href={href}
-                className="group/link hover:bg-primary-50 flex items-center justify-between rounded-xl px-3 py-2.5 transition-colors"
+                className="group/link flex items-center justify-between rounded-xl px-3 py-2.5 transition-colors hover:bg-white/5"
               >
-                <span className="font-inter-tight text-tagline-1 group-hover/link:text-primary-600 font-medium text-secondary transition-colors">
+                <span className="font-inter-tight text-tagline-1 font-medium text-secondary group-hover/link:text-white transition-colors">
                   {ctaText}
                 </span>
                 <span className="relative size-4 overflow-hidden">
