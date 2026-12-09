@@ -36,7 +36,15 @@ const TextReveal = ({
       const element = elementRef.current;
       if (!element) return;
 
-      const split = SplitText.create(element, {
+      let split: SplitText | null = null;
+      let cancelled = false;
+
+      // Measure lines only after the brand font has loaded, otherwise lines are
+      // measured with the narrower fallback font and re-wrap once it loads.
+      const fontsReady = typeof document !== 'undefined' && document.fonts ? document.fonts.ready : Promise.resolve();
+      fontsReady.then(() => {
+        if (cancelled || !element.isConnected) return;
+        split = SplitText.create(element, {
         // Split by line only: splitting letters into separate boxes widens the text
         // slightly, which made lines re-wrap at odd points (e.g. a lone "to create").
         type: 'lines',
@@ -67,10 +75,12 @@ const TextReveal = ({
             }
           );
         },
+        });
       });
 
       return () => {
-        split.revert();
+        cancelled = true;
+        split?.revert();
       };
     },
     { dependencies: [duration, delay] }
