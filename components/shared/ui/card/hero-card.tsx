@@ -15,7 +15,7 @@ const HeroCard = forwardRef<HTMLDivElement, HeroCardProps>(function HeroCard(
   ref
 ) {
   return (
-    <div ref={ref} className="absolute top-0 left-0 w-88.5 cursor-pointer space-y-8 bg-surface p-4">
+    <div ref={ref} className="absolute top-0 left-0 w-88.5 cursor-pointer space-y-8 rounded-3xl bg-surface p-4">
       <div className="flex items-center justify-between">
         <h3 className="text-heading-5 text-secondary max-w-45 font-medium">{title}</h3>
         <span
@@ -23,7 +23,7 @@ const HeroCard = forwardRef<HTMLDivElement, HeroCardProps>(function HeroCard(
           aria-hidden="true"
         />
       </div>
-      <figure className="h-81.25 w-full overflow-hidden rounded-md">
+      <figure className="h-81.25 w-full overflow-hidden rounded-2xl">
         <Image
           src={image}
           alt={imageAlt}

@@ -1,10 +1,9 @@
 import {
-  AboutApproach,
+  AboutClients,
   AboutIntro,
   AboutMissionVision,
   AboutPhilosophy,
   AboutValues,
-  AboutWhatWeDo,
 } from '@/components/about/about-content';
 import Cta from '@/components/shared/cta';
 import { generateMetadata } from '@/utils/generateMetaData';
@@ -22,8 +21,7 @@ const AboutPage = () => {
       <AboutMissionVision />
       <AboutPhilosophy />
       <AboutValues />
-      <AboutWhatWeDo />
-      <AboutApproach />
+      <AboutClients />
       <Cta
         badge="Let's talk"
         title="Let's start a creative journey."

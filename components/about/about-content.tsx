@@ -1,7 +1,7 @@
 import RevealAnimation from '@/components/animation/reveal-animation';
 import Badge from '@/components/shared/ui/badge/badge';
-import ButtonPrimary from '@/components/shared/ui/button/button-primary';
-import Link from 'next/link';
+import { marqueeLogos } from '@/data/marquee-logos';
+import Image from 'next/image';
 
 /* ---------------------------------------------------------------
    Wambia Dezign – About page content
@@ -51,56 +51,6 @@ const values = [
   {
     title: 'Growth',
     text: 'We remain curious, adaptable and open to learning. Every project is another opportunity to evolve.',
-  },
-];
-
-const whatWeDo = [
-  {
-    title: 'Brand Strategy & Identity',
-    text: 'Building distinctive brands through strategic thinking, positioning and cohesive visual identities.',
-  },
-  {
-    title: 'Graphic & Visual Communication',
-    text: 'Creating compelling visual materials that help brands communicate clearly and connect with their audiences.',
-  },
-  {
-    title: 'Editorial & Publication Design',
-    text: 'Transforming information into engaging publications, including magazines, brochures, company profiles, annual reports and catalogues.',
-  },
-  {
-    title: 'Digital Design & Development',
-    text: 'Designing and developing intuitive websites, digital platforms and user experiences that bring brands closer to their audiences.',
-  },
-  {
-    title: 'Packaging & Print Design',
-    text: 'Creating thoughtful packaging and print experiences that communicate value and make lasting impressions.',
-  },
-  {
-    title: 'Creative Campaigns & Art Direction',
-    text: 'Conceptualising and executing creative campaigns that bring ideas, messages and stories to life across different platforms.',
-  },
-];
-
-const approach = [
-  {
-    step: '01',
-    title: 'Discover',
-    text: 'We start by listening, asking questions and understanding the bigger picture. Every good solution begins with understanding the challenge.',
-  },
-  {
-    step: '02',
-    title: 'Explore',
-    text: "We research, brainstorm and experiment with ideas, identifying creative directions that align with the project's purpose.",
-  },
-  {
-    step: '03',
-    title: 'Create',
-    text: 'We bring the chosen direction to life through design, development and thoughtful execution.',
-  },
-  {
-    step: '04',
-    title: 'Deliver',
-    text: 'We refine, perfect and prepare every detail, ensuring the final outcome is ready to make its mark.',
   },
 ];
 
@@ -224,88 +174,30 @@ export const AboutValues = () => (
   </section>
 );
 
-export const AboutWhatWeDo = () => (
+export const AboutClients = () => (
   <section className="py-16 md:py-20 xl:py-28">
     <div className="main-container">
-      <div className="mb-12 grid grid-cols-12 items-end gap-y-6 md:mb-16 lg:gap-x-16">
-        <div className="col-span-12 text-center lg:col-span-6 lg:text-left">
-          <RevealAnimation delay={0.1}>
-            <div className="mb-5 flex justify-center lg:justify-start">
-              <Badge text="What We Do" />
+      <RevealAnimation delay={0.1}>
+        <div className="rounded-3xl border border-stroke-1 bg-background-2 px-6 py-12 md:px-12 md:py-16">
+          <div className="mb-10 text-center md:mb-14">
+            <div className="mb-5 flex justify-center">
+              <Badge text="Our Clients" />
             </div>
-          </RevealAnimation>
-          <RevealAnimation delay={0.2}>
-            <h2>A multidisciplinary approach to design</h2>
-          </RevealAnimation>
-        </div>
-        <div className="col-span-12 text-center lg:col-span-6 lg:text-left">
-          <RevealAnimation delay={0.3}>
-            <p className="text-tagline-1 mx-auto lg:mx-0">
-              We bring ideas to life through a multidisciplinary approach to design and digital
-              creativity.
-            </p>
-          </RevealAnimation>
-        </div>
-      </div>
-      <div className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
-        {whatWeDo.map((item, index) => (
-          <RevealAnimation key={item.title} delay={0.2 + index * 0.08}>
-            <article className={cardClass}>
-              <span className="text-tagline-3 mb-6 block font-medium tracking-[0.08em] text-secondary/50">
-                {String(index + 1).padStart(2, '0')}
-              </span>
-              <h3 className="text-heading-6 md:text-heading-5 mb-3 text-secondary">
-                {item.title}
-              </h3>
-              <p className="text-tagline-1">{item.text}</p>
-            </article>
-          </RevealAnimation>
-        ))}
-      </div>
-      <RevealAnimation delay={0.4}>
-        <div className="mt-10 flex justify-center">
-          <Link href="/services" className="w-[80%] md:w-auto">
-            <ButtonPrimary text="Explore our services" className="w-full" />
-          </Link>
+            <h2 className="mx-auto max-w-[760px]">Brands we&apos;ve worked with</h2>
+          </div>
+          <ul className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:grid-cols-4">
+            {marqueeLogos.map((logo) => (
+              <li key={logo.alt} className="flex h-14 items-center justify-center">
+                <Image
+                  src={logo.src}
+                  alt={logo.alt}
+                  className="h-8 w-auto max-w-[140px] object-contain opacity-60 brightness-0 invert transition-opacity duration-300 hover:opacity-100 md:h-9"
+                />
+              </li>
+            ))}
+          </ul>
         </div>
       </RevealAnimation>
-    </div>
-  </section>
-);
-
-export const AboutApproach = () => (
-  <section className="py-16 md:py-20 xl:py-28">
-    <div className="main-container">
-      <div className="mb-12 text-center md:mb-16">
-        <RevealAnimation delay={0.1}>
-          <div className="mb-5 flex items-center justify-center">
-            <Badge text="Our Approach" />
-          </div>
-        </RevealAnimation>
-        <RevealAnimation delay={0.2}>
-          <h2 className="mx-auto max-w-[760px]">Every creative journey is different</h2>
-        </RevealAnimation>
-        <RevealAnimation delay={0.3}>
-          <p className="text-tagline-1 mx-auto mt-4">
-            But our commitment to thoughtful work remains the same.
-          </p>
-        </RevealAnimation>
-      </div>
-      <ol className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4">
-        {approach.map((item, index) => (
-          <RevealAnimation key={item.step} delay={0.2 + index * 0.1}>
-            <li className={`${cardClass} max-w-none`}>
-              <span className="text-heading-4 mb-6 block font-light text-secondary/40">
-                {item.step}
-              </span>
-              <h3 className="text-heading-6 md:text-heading-5 mb-3 text-secondary">
-                {item.title}
-              </h3>
-              <p className="text-tagline-1">{item.text}</p>
-            </li>
-          </RevealAnimation>
-        ))}
-      </ol>
     </div>
   </section>
 );
