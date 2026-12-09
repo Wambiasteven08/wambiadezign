@@ -35,7 +35,7 @@ export type StatCard = {
 export type Testimonial = {
   name: string;
   jobTitle: string;
-  image: StaticImageData;
+  image: string;
   quoteBefore: string;
   quoteHighlight: string;
   quoteAfter: string;
@@ -138,6 +138,7 @@ export interface ServiceDetail extends MarkdownData {
   showHomePage?: boolean;
   showUseCases?: boolean;
   showIntegration?: boolean;
+  showInGrid?: boolean;
   integrationOrder?: number;
   subtitle?: string;
   excerpt?: string;

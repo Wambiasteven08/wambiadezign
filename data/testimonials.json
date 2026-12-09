@@ -1,0 +1,84 @@
+{
+  "testimonials": [
+    {
+      "quote": "The photos were sharp, clean, and made our website look premium. They truly captured the essence of our brand.",
+      "highlight": "and made our website look premium.",
+      "name": "Liam Harper",
+      "role": "Dog Trainer",
+      "photo": "/images/ns-avatar-4.jpg",
+      "showOnHomepage": true
+    },
+    {
+      "quote": "The photos were sharp, clean, and made our website look premium. They truly captured the essence of our brand.",
+      "highlight": "and made our website look premium.",
+      "name": "Maya Collins",
+      "role": "Nursing Assistant",
+      "photo": "/images/ns-avatar-5.jpg",
+      "showOnHomepage": true
+    },
+    {
+      "quote": "The photos were sharp, clean, and made our website look premium. They truly captured the essence of our brand.",
+      "highlight": "and made our website look premium.",
+      "name": "Ethan Brooks",
+      "role": "President of Sales",
+      "photo": "/images/ns-avatar-6.jpg",
+      "showOnHomepage": true
+    },
+    {
+      "quote": "The photos were sharp, clean, and made our website look premium. They truly captured the essence of our brand.",
+      "highlight": "and made our website look premium.",
+      "name": "Zoe Mitchell",
+      "role": "Web Designer",
+      "photo": "/images/ns-avatar-10.jpg",
+      "showOnHomepage": true
+    },
+    {
+      "quote": "The photos were sharp, clean, and made our website look premium. They truly captured the essence of our brand.",
+      "highlight": "and made our website look premium.",
+      "name": "Noah Bennett",
+      "role": "Marketing Coordinator",
+      "photo": "/images/ns-avatar-11.jpg",
+      "showOnHomepage": true
+    },
+    {
+      "quote": "The photos were sharp, clean, and made our website look premium. They truly captured the essence of our brand.",
+      "highlight": "and made our website look premium.",
+      "name": "Ava Morgan",
+      "role": "Medical Assistant",
+      "photo": "/images/ns-avatar-12.jpg",
+      "showOnHomepage": true
+    },
+    {
+      "quote": "Wambia Dezign rebuilt our entire brand and website in 10 weeks. The new site doubled our inbound leads within the first quarter. Their team was responsive, creative, and genuinely invested in our success.",
+      "highlight": "",
+      "name": "Sarah Johnson",
+      "role": "CTO, TechStartup",
+      "photo": "/images/ns-avatar-1.png",
+      "showOnHomepage": false
+    },
+    {
+      "quote": "The redesign process was smooth from wireframes to launch. Our bounce rate dropped 40% and time on site nearly tripled. They understood our audience and delivered exactly what we needed.",
+      "highlight": "",
+      "name": "Michael Chen",
+      "role": "Web Developer, DesignCo",
+      "photo": "/images/ns-avatar-3.png",
+      "showOnHomepage": false
+    },
+    {
+      "quote": "Our e-commerce redesign increased conversions by 65% in the first month. Wambia Dezign optimized the checkout flow, improved product pages, and integrated analytics so we could track every improvement.",
+      "highlight": "",
+      "name": "David Kim",
+      "role": "E-commerce Manager, ShopHub",
+      "photo": "/images/ns-avatar-5.png",
+      "showOnHomepage": false
+    },
+    {
+      "quote": "Security and quality were non-negotiable for our fintech launch. Wambia Dezign followed best practices throughout — secure handoffs, thorough QA, and documentation we could trust. Two years later, still going strong.",
+      "highlight": "",
+      "name": "Rachel Thompson",
+      "role": "IT Director, SecureCorp",
+      "photo": "/images/ns-avatar-6.png",
+      "showOnHomepage": false
+    }
+  ]
+}

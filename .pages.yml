@@ -87,8 +87,107 @@ content:
           format: markdown
 
   # ------------------------------------------------------------------
+  - name: services
+    label: Services
+    type: collection
+    path: data/services
+    view:
+      fields: [title, order, showHomePage]
+      default: { sort: order, order: asc }
+    fields:
+      - name: title
+        label: Service name
+        type: string
+        required: true
+      - name: description
+        label: Short description
+        type: text
+        required: true
+        description: 'One or two sentences. Shown on the Services page cards.'
+      - name: subtitle
+        label: Tagline
+        type: string
+        description: 'Shown under the name on the homepage service cards and at the top of the service page.'
+      - name: excerpt
+        label: Summary
+        type: text
+      - name: order
+        label: Order
+        type: number
+        default: 1
+        description: 'Lower numbers appear first.'
+      - name: showHomePage
+        label: Show on homepage
+        type: boolean
+        default: false
+      - name: showInGrid
+        label: Show on Services page
+        type: boolean
+        default: true
+      - name: image
+        label: Card image
+        type: image
+        description: 'Used on the homepage service cards. **Portrait, at least 900 × 1200 px.** Cropped to fit.'
+      - name: imageAlt
+        label: Image description (for accessibility)
+        type: string
+      - name: iconClass
+        label: Icon
+        type: select
+        default: ns-shape-2
+        options:
+          values:
+            - { value: ns-shape-2, label: Shape 1 }
+            - { value: ns-shape-3, label: Shape 2 }
+            - { value: ns-shape-4, label: Shape 3 }
+            - { value: ns-shape-5, label: Shape 4 }
+            - { value: ns-shape-6, label: Shape 5 }
+            - { value: ns-shape-7, label: Shape 6 }
+            - { value: ns-shape-8, label: Shape 7 }
+            - { value: ns-shape-9, label: Shape 8 }
+            - { value: ns-shape-10, label: Shape 9 }
+      - name: features
+        label: Key features
+        type: string
+        list: true
+        description: 'Short points listed on the homepage card, e.g. "Logo design".'
+      - name: clientQuote
+        label: Client quote
+        type: text
+      - name: clientName
+        label: Client name
+        type: string
+      - name: clientRole
+        label: Client role and company
+        type: string
+      - name: clientAvatar
+        label: Client photo
+        type: image
+        description: 'Square, at least 200 × 200 px.'
+      - name: categories
+        label: Page sections (side menu)
+        type: object
+        list: true
+        description: 'Side menu on the service page. Each title should match a heading in the page content below.'
+        fields:
+          - { name: title, label: Section title, type: string }
+          - { name: id, label: Link id (lowercase-with-dashes), type: string }
+      - name: showUseCases
+        label: Show in Use Cases (legacy)
+        type: boolean
+        default: false
+      - name: integrationOrder
+        label: Tools list position (leave empty)
+        type: number
+      - name: body
+        label: Page content
+        type: rich-text
+        options:
+          format: markdown
+
+  # ------------------------------------------------------------------
   - name: banners
-    label: Homepage banners
+    label: Homepage – rotating banners
     type: file
     path: data/hero-banners.json
     fields:
@@ -137,6 +236,83 @@ content:
                 - { value: ns-shape-84, label: Shape 14 }
 
   # ------------------------------------------------------------------
+  - name: process
+    label: Homepage – process steps
+    type: file
+    path: data/process.json
+    fields:
+      - name: steps
+        label: Process steps
+        type: object
+        list:
+          min: 3
+          max: 3
+          collapsible:
+            collapsed: true
+            summary: '{step} {title}'
+        description: 'The three expanding cards in the homepage Process section.'
+        fields:
+          - name: step
+            label: Step number
+            type: string
+            description: 'e.g. .01'
+          - name: label
+            label: Small label
+            type: string
+          - name: title
+            label: Title
+            type: string
+            required: true
+          - name: image
+            label: Background image
+            type: image
+            required: true
+            description: '**Portrait, at least 1200 × 1500 px.** Cropped to fit, so keep the subject centred.'
+          - name: imageAlt
+            label: Image description (for accessibility)
+            type: string
+
+  # ------------------------------------------------------------------
+  - name: testimonials
+    label: Testimonials
+    type: file
+    path: data/testimonials.json
+    fields:
+      - name: testimonials
+        label: Testimonials
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{name} – {role}'
+        description: 'All testimonials appear on the Testimonials page. Those marked "Show on homepage" also appear on the homepage (best in multiples of 3).'
+        fields:
+          - name: quote
+            label: Quote
+            type: text
+            required: true
+          - name: highlight
+            label: Highlighted phrase
+            type: string
+            description: 'Optional. Copy a phrase exactly from the quote to emphasise it on the homepage.'
+          - name: name
+            label: Name
+            type: string
+            required: true
+          - name: role
+            label: Role and company
+            type: string
+          - name: photo
+            label: Photo
+            type: image
+            required: true
+            description: '**Square, at least 200 × 200 px.**'
+          - name: showOnHomepage
+            label: Show on homepage
+            type: boolean
+            default: false
+
+  # ------------------------------------------------------------------
   - name: clients
     label: Client logos
     type: file
@@ -165,3 +341,17 @@ content:
             type: number
             default: 36
             description: 'Adjust so the logo looks balanced next to the others: around 26 for long wordmarks, 40–50 for tall or square marks.'
+
+  # ------------------------------------------------------------------
+  - name: site
+    label: Contact & social links
+    type: file
+    path: data/site.json
+    fields:
+      - { name: address, label: Studio address, type: string }
+      - { name: email, label: Email, type: string }
+      - { name: phone, label: Phone, type: string }
+      - { name: instagram, label: Instagram link, type: string }
+      - { name: behance, label: Behance link, type: string }
+      - { name: dribbble, label: Dribbble link, type: string }
+      - { name: packagingOfTheWorld, label: Packaging of the World link, type: string }

@@ -1,7 +1,18 @@
 import RevealAnimation from '@/components/animation/reveal-animation';
 import Badge from '@/components/shared/ui/badge/badge';
 import ServiceCard from '@/components/shared/ui/card/service-card';
-import { serviceCards } from '@/data/service-cards';
+import type { ServiceDetail } from '@/interface';
+import getMarkDownData from '@/utils/getMarkDownData';
+
+// Services come from the dashboard (Pages CMS): "Services"
+const serviceCards = getMarkDownData<ServiceDetail>('data/services', false, 'order')
+  .filter((service) => service.showInGrid !== false && !service.integrationOrder)
+  .map((service) => ({
+    icon: service.iconClass ?? 'ns-shape-2',
+    title: service.title,
+    description: service.description,
+    href: `/services/${service.slug}`,
+  }));
 
 const ServicesGrid = () => {
   return (

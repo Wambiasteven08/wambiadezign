@@ -1,0 +1,25 @@
+{
+  "steps": [
+    {
+      "step": ".01",
+      "label": "Clarity before creativity",
+      "title": "Deep Discovery & Strategic Planning",
+      "image": "/images/ns-img-13.jpg",
+      "imageAlt": "Deep Discovery & Strategic Planning"
+    },
+    {
+      "step": ".02",
+      "label": "Project Kick-of",
+      "title": "User-Centered Design Development",
+      "image": "/images/ns-img-26.jpg",
+      "imageAlt": "User-Centered Design Development"
+    },
+    {
+      "step": ".03",
+      "label": "Project Launch",
+      "title": "Scalable Development & Optimization",
+      "image": "/images/ns-img-28.jpg",
+      "imageAlt": "Scalable Development & Optimization"
+    }
+  ]
+}

@@ -15,16 +15,16 @@ const About = () => {
             </div>
           </RevealAnimation>
 
-          <div className="flex flex-col items-center justify-center gap-x-18 gap-y-6 lg:flex-row lg:items-end lg:gap-y-0">
+          <div className="flex flex-col items-center gap-y-6 lg:flex-row lg:items-start lg:gap-x-14 lg:gap-y-0">
             <TextReveal delay={0.2}>
               <h2 className="text-center lg:w-1/2 lg:text-left">
                 A little about our creative journey.
               </h2>
             </TextReveal>
 
-            <div className="flex flex-col items-center gap-y-8 lg:w-1/2 lg:items-end">
+            <div className="flex flex-col items-center gap-y-8 lg:w-1/2 lg:items-start lg:pt-2">
               <TextReveal delay={0.3}>
-                <p className="w-full max-w-123.5 text-center lg:text-right">
+                <p className="w-full max-w-135.75 text-center lg:mx-0 lg:text-left">
                   We are an independent creative and digital studio turning ideas into meaningful
                   brands, visuals and digital experiences.
                 </p>

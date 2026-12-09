@@ -58,7 +58,7 @@ const ProcessCard = ({ card, isActive, isDesktop, onActivate }: ProcessCardProps
           isActive && 'lg:opacity-100'
         )}
       >
-        <Image src={card.image} alt={card.imageAlt} className="size-full object-cover" />
+        <Image src={card.image} alt={card.imageAlt ?? card.title} fill sizes="(min-width: 1024px) 40vw, 100vw" className="object-cover" />
       </figure>
       <div
         className={cn(

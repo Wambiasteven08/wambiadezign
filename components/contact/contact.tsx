@@ -1,5 +1,6 @@
 import RevealAnimation from '@/components/animation/reveal-animation';
 import ContactForm from '@/components/contact/contact-form';
+import site from '@/data/site.json';
 import homeIcon from '@/public/images/icons/home-fmp.svg';
 import mailIcon from '@/public/images/icons/mail-open.svg';
 import phoneIcon from '@/public/images/icons/phone-right.svg';
@@ -39,7 +40,7 @@ const Contact = () => {
                 </figure>
                 <div className="space-y-2.5">
                   <p className="text-heading-6 text-accent">Visit Our Studio</p>
-                  <p className="text-accent/60">Titan Complex, 3rd Floor, Chaka Road, Nairobi</p>
+                  <p className="text-accent/60">{site.address}</p>
                 </div>
               </div>
 
@@ -54,7 +55,7 @@ const Contact = () => {
                   <div className="space-y-2.5">
                     <p className="text-heading-6 text-accent">Start a Conversation</p>
                     <p className="text-accent/60">
-                      <a href="mailto:work@wambiadzgn.com">work@wambiadzgn.com</a>
+                      <a href={`mailto:${site.email}`}>{site.email}</a>
                     </p>
                   </div>
                 </div>
@@ -71,7 +72,7 @@ const Contact = () => {
                   <div className="space-y-2.5">
                     <p className="text-heading-6 text-accent">Talk to Our Team</p>
                     <p className="text-accent/60">
-                      <a href="tel:+254737001324">+254 737 001 324</a>
+                      <a href={`tel:${site.phone.replace(/\s/g, '')}`}>{site.phone}</a>
                     </p>
                   </div>
                 </div>

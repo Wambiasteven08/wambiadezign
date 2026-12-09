@@ -5,34 +5,35 @@ import {
   PackageIcon,
 } from '@/components/shared/icons';
 import type { FooterColumn, SocialLink } from '@/interface';
+import site from './site.json';
 
-export const footerDescription =
-  'Titan Complex, 3rd Floor, Chaka Road, Nairobi\n+254 737 001 324 · work@wambiadzgn.com';
+export const footerDescription = `${site.address}
+${site.phone} · ${site.email}`;
 
 // Replace each href with the studio's own profile link
 export const footerSocialLinks: SocialLink[] = [
   {
     title: 'Instagram',
     label: 'Wambia Dezign on Instagram',
-    href: 'https://www.instagram.com',
+    href: site.instagram,
     icon: InstagramIcon,
   },
   {
     title: 'Behance',
     label: 'Wambia Dezign on Behance',
-    href: 'https://www.behance.net',
+    href: site.behance,
     icon: BehanceIcon,
   },
   {
     title: 'Dribbble',
     label: 'Wambia Dezign on Dribbble',
-    href: 'https://dribbble.com',
+    href: site.dribbble,
     icon: DribbbleIcon,
   },
   {
     title: 'Packaging of the World',
     label: 'Wambia Dezign on Packaging of the World',
-    href: 'https://packagingoftheworld.com',
+    href: site.packagingOfTheWorld,
     icon: PackageIcon,
   },
 ]

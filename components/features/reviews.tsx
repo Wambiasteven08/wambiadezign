@@ -47,14 +47,16 @@ const Reviews = () => {
                     key={review.name}
                     className="hover:shadow-1 w-full max-w-[358px] min-w-[358px] shrink-0 rounded-[20px] bg-background-1/90 p-8 transition-colors duration-300 ease-linear hover:bg-surface"
                   >
-                    <p className="line-clamp-4 text-wrap">{review.quote}</p>
+                    <p className="text-wrap">{review.quote}</p>
                     <div className="my-8 h-px w-full bg-stroke-4" />
                     <div className="flex items-center gap-3">
                       <figure className="size-12 overflow-hidden rounded-full">
                         <Image
                           src={review.avatar}
-                          alt="avatar"
-                          className="h-full w-full bg-linear-[156deg,#83E7EE_2.92%,#C6F56F_91%]"
+                          alt={review.name}
+                          width={48}
+                          height={48}
+                          className="h-full w-full object-cover"
                         />
                       </figure>
                       <div>

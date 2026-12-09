@@ -37,11 +37,11 @@ const TextReveal = ({
       if (!element) return;
 
       const split = SplitText.create(element, {
-        type: 'lines, words, chars',
+        // Split by line only: splitting letters into separate boxes widens the text
+        // slightly, which made lines re-wrap at odd points (e.g. a lone "to create").
+        type: 'lines',
         mask: 'lines',
         linesClass: 'line',
-        wordsClass: 'word',
-        charsClass: 'letter',
         autoSplit: true,
         onSplit(self) {
           if (!self.lines.length) return;
@@ -57,9 +57,7 @@ const TextReveal = ({
               ease: 'text-reveal-ease',
               onStart: () => {
                 if (!element.isConnected) return;
-                const letters = self.chars?.filter(Boolean) ?? [];
                 gsap.set(element, { opacity: 1 });
-                if (letters.length) gsap.set(letters, { opacity: 1 });
               },
               scrollTrigger: {
                 trigger: element,
