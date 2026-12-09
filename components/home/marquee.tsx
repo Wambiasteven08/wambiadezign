@@ -12,11 +12,11 @@ const Marquee = () => {
         <FastMarquee autoFill speed={40} gradient={false}>
           <div className="flex w-max items-center gap-x-14 pl-14 md:gap-x-20 md:pl-20">
             {marqueeLogos.map((logo) => (
-              <figure key={logo.alt} className="flex h-14 shrink-0 items-center">
+              <figure key={logo.alt} className="flex h-16 shrink-0 items-center">
                 <Image
                   src={logo.src}
                   alt={logo.alt}
-                  style={{ height: logo.height }}
+                  style={{ height: Math.round(logo.height * 1.15) }}
                   className="w-auto opacity-70 transition-opacity duration-300 hover:opacity-100"
                 />
               </figure>
