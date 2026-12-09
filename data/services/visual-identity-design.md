@@ -1,18 +1,30 @@
 ---
 title: Visual & Identity Design
-description: Logos, colour, typography and visual systems that give your brand a distinct, consistent look everywhere it appears.
-iconClass: ns-shape-6
+description: >-
+  Logos, colour, typography and visual systems that give your brand a distinct,
+  consistent look everywhere it appears.
+subtitle: A visual identity people recognise at a glance.
+excerpt: >-
+  Distinctive logos, colour palettes, type and graphic systems, documented so
+  your team can use them with confidence.
 order: 5
 showHomePage: true
-subtitle: A visual identity people recognise at a glance.
-excerpt: Distinctive logos, colour palettes, type and graphic systems, documented so your team can use them with confidence.
-image: /images/ns-img-13.jpg
+showInGrid: true
+image: /images/visual-identity.jpg
+iconClass: ns-shape-6
 features:
   - Logo design
   - Colour & typography
   - Visual systems
   - Brand guidelines
   - Brand collateral
+clientQuote: >-
+  Wambia Dezign gave us an identity that finally matches the quality of our
+  work. Everything from our signage to our social posts now feels like one
+  brand.
+clientName: Client name
+clientRole: Role, Company
+clientAvatar: /images/ns-avatar-16.png
 categories:
   - title: Visual & Identity Design
     id: visual-identity-design
@@ -24,12 +36,8 @@ categories:
     id: our-process
   - title: Client stories
     id: client-stories
-clientQuote: Wambia Dezign gave us an identity that finally matches the quality of our work. Everything from our signage to our social posts now feels like one brand.
-clientName: Client name
-clientRole: Role, Company
-clientAvatar: /images/ns-avatar-16.png
+showUseCases: false
 ---
-
 ## Visual & Identity Design
 
 We create visual identities that make your brand instantly recognisable. Logo, colour, typography and graphic elements work together as one system, so your brand looks and feels consistent wherever people meet it.
