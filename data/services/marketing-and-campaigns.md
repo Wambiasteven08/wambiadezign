@@ -1,18 +1,29 @@
 ---
 title: Marketing and Campaigns
-description: Creative campaigns across social, print, outdoor and digital channels that build awareness and bring in the right customers.
-iconClass: ns-shape-5
+description: >-
+  Creative campaigns across social, print, outdoor and digital channels that
+  build awareness and bring in the right customers.
+subtitle: Data-backed campaigns that attract and retain the right audience.
+excerpt: >-
+  Strategy and execution across channels to grow visibility, engagement, and
+  measurable revenue.
 order: 4
 showHomePage: true
-subtitle: Data-backed campaigns that attract and retain the right audience.
-excerpt: Strategy and execution across channels to grow visibility, engagement, and measurable revenue.
-image: /images/ns-img-14.jpg
+showInGrid: true
+image: /images/marketing.jpg
+iconClass: ns-shape-5
 features:
-  - 'SEO & content'
+  - SEO & content
   - Paid media
   - Social campaigns
-  - 'Analytics & reporting'
+  - Analytics & reporting
   - Email marketing
+clientQuote: >-
+  Wambia Dezign connected our creative work to pipeline. For the first time we
+  can see which campaigns actually drive revenue—and double down on them.
+clientName: Marcus Lee
+clientRole: VP Marketing, Cloudpeak
+clientAvatar: /images/ns-avatar-4.png
 categories:
   - title: Marketing and Campaigns
     id: marketing-and-campaigns
@@ -24,12 +35,8 @@ categories:
     id: our-process
   - title: Client stories
     id: client-stories
-clientQuote: Wambia Dezign connected our creative work to pipeline. For the first time we can see which campaigns actually drive revenue—and double down on them.
-clientName: Marcus Lee
-clientRole: VP Marketing, Cloudpeak
-clientAvatar: /images/ns-avatar-4.png
+showUseCases: false
 ---
-
 ## Marketing and Campaigns
 
 We design data-backed campaigns that attract and retain the right audience. Every program is anchored to business outcomes—qualified leads, pipeline, and revenue—not vanity metrics.
