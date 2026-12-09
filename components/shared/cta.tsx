@@ -4,7 +4,19 @@ import Badge from '@/components/shared/ui/badge/badge';
 import ButtonPrimary from '@/components/shared/ui/button/button-primary';
 import Link from 'next/link';
 
-const Cta = () => {
+interface CtaProps {
+  badge?: string;
+  title?: string;
+  description?: string;
+  buttonText?: string;
+}
+
+const Cta = ({
+  badge = 'CTA',
+  title = 'Ready to build something that grows with your brand?',
+  description = 'Tell us about your goals—we\'ll map the design, development, and marketing path that gets you from vision to measurable results.',
+  buttonText = 'Contact Us',
+}: CtaProps) => {
   return (
     <section className="py-18 lg:py-28">
       <div className="main-container">
@@ -12,20 +24,15 @@ const Cta = () => {
           <div className="space-y-5">
             <RevealAnimation>
               <div className="flex items-center justify-center">
-                <Badge text="CTA" />
+                <Badge text={badge} />
               </div>
             </RevealAnimation>
             <div className="space-y-3 text-center">
               <TextReveal delay={0.2}>
-                <h2 className="mx-auto max-w-[700px]">
-                  Ready to build something that grows with your brand?
-                </h2>
+                <h2 className="mx-auto max-w-[700px]">{title}</h2>
               </TextReveal>
               <TextReveal delay={0.3}>
-                <p className="mx-auto max-w-[600px]">
-                  Tell us about your goals—we&apos;ll map the design, development, and marketing
-                  path that gets you from vision to measurable results.
-                </p>
+                <p className="mx-auto max-w-[600px]">{description}</p>
               </TextReveal>
             </div>
           </div>
@@ -33,7 +40,7 @@ const Cta = () => {
           <RevealAnimation delay={0.4}>
             <div className="flex items-center justify-center">
               <Link href="/contact" className="w-[80%] md:w-auto">
-                <ButtonPrimary text="Contact Us" className="w-full" />
+                <ButtonPrimary text={buttonText} className="w-full" />
               </Link>
             </div>
           </RevealAnimation>

@@ -1,28 +1,35 @@
-import AboutFeatures from '@/components/about/features';
-import OurMission from '@/components/about/our-mission';
-import OurVision from '@/components/about/our-vision';
+import {
+  AboutApproach,
+  AboutIntro,
+  AboutMissionVision,
+  AboutPhilosophy,
+  AboutValues,
+  AboutWhatWeDo,
+} from '@/components/about/about-content';
 import Cta from '@/components/shared/cta';
-import Team from '@/components/shared/team';
 import { generateMetadata } from '@/utils/generateMetaData';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = generateMetadata(
   'About || Wambia Dezign',
-  'Wambia Dezign is a full-service digital agency uniting brand strategy, UI/UX design, web development, and marketing to help ambitious brands grow with purpose.'
+  'Wambia Dezign is an independent creative and digital studio in Nairobi, bringing together strategy, creativity and technology to turn ideas into meaningful brands, publications, campaigns and digital experiences.'
 );
 
 const AboutPage = () => {
   return (
-    <div className="bg-background-13">
-      <AboutFeatures />
-      <OurMission />
-      <OurVision />
-      <Team
-        title="The people behind Wambia Dezign"
-        description="A multidisciplinary team of designers, developers, and strategists dedicated to building brands and digital experiences that deliver results."
-        limit={6}
+    <div>
+      <AboutIntro />
+      <AboutMissionVision />
+      <AboutPhilosophy />
+      <AboutValues />
+      <AboutWhatWeDo />
+      <AboutApproach />
+      <Cta
+        badge="Let's talk"
+        title="Let's start a creative journey."
+        description="Have an idea, a challenge or something you've been meaning to bring to life? We'd love to hear about it. Let's explore what's possible and create something meaningful together."
+        buttonText="Start a project"
       />
-      <Cta />
     </div>
   );
 };
