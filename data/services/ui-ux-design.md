@@ -1,19 +1,30 @@
 ---
 title: UI/UX Design
-description: Research-driven interfaces and prototypes that turn complex ideas into intuitive, delightful user experiences.
-iconClass: ns-shape-2
+description: >-
+  Research-driven interfaces and prototypes that turn complex ideas into
+  intuitive, delightful user experiences.
+subtitle: Intuitive interfaces designed to turn visitors into loyal users.
+excerpt: >-
+  Research-driven experiences that feel effortless, look polished, and convert
+  with purpose.
 order: 1
 showHomePage: true
-showUseCases: true
-subtitle: Intuitive interfaces designed to turn visitors into loyal users.
-excerpt: Research-driven experiences that feel effortless, look polished, and convert with purpose.
-image: /images/ns-img-11.jpg
+showInGrid: true
+image: /images/ui-design.jpg
+iconClass: ns-shape-2
 features:
-  - 'User research & wireframes'
+  - User research & wireframes
   - Interactive prototyping
   - Design systems
   - Usability testing
   - Mobile app design
+clientQuote: >-
+  The Wambia Dezign team redesigned our entire onboarding flow in six weeks.
+  Sign-up completion jumped 40%, and our dev team said the handoff was the
+  cleanest they'd ever received.
+clientName: Sarah Chen
+clientRole: Head of Product, Lumina Health
+clientAvatar: /images/ns-avatar-1.png
 categories:
   - title: UI/UX Design
     id: uiux-design
@@ -25,12 +36,8 @@ categories:
     id: our-process
   - title: Client stories
     id: client-stories
-clientQuote: The Wambia Dezign team redesigned our entire onboarding flow in six weeks. Sign-up completion jumped 40%, and our dev team said the handoff was the cleanest they'd ever received.
-clientName: Sarah Chen
-clientRole: Head of Product, Lumina Health
-clientAvatar: /images/ns-avatar-1.png
+showUseCases: true
 ---
-
 ## UI/UX Design
 
 Great products start with great experiences. Our UI/UX team combines user research, strategic thinking, and visual craft to design interfaces that feel effortless—and drive measurable business outcomes.
