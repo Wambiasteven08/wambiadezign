@@ -24,10 +24,10 @@ const Hero = () => {
 
           <RevealAnimation delay={0.3}>
             <div className="mt-10 flex w-full flex-col items-center justify-center gap-4 sm:flex-row sm:gap-5 md:mt-12">
-              <Link href="/projects" className="inline-flex w-[80%] sm:w-auto">
+              <Link href="/projects" className="inline-flex w-auto max-w-full sm:w-auto">
                 <ButtonPrimary text="Explore Our Work" className="w-full" />
               </Link>
-              <Link href="/contact" className="inline-flex w-[80%] sm:w-auto">
+              <Link href="/contact" className="inline-flex w-auto max-w-full sm:w-auto">
                 <ButtonWhite text="Let's Talk" className="w-full" />
               </Link>
             </div>

@@ -68,7 +68,7 @@ const FeaturesCardTwo = () => {
             ))}
           </ul>
           <RevealAnimation delay={0.7}>
-            <div className="mx-auto w-[80%] sm:w-auto md:mx-0">
+            <div className="mx-auto w-auto max-w-full sm:w-auto md:mx-0">
               <Link href="/contact">
                 <ButtonPrimary text="Talk to our team" />
               </Link>

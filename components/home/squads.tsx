@@ -40,7 +40,7 @@ const Squads = () => {
 
             <RevealAnimation delay={0.3}>
               <div className="flex shrink-0 items-center justify-center">
-                <Link href="/team" className="w-[80%] md:w-auto">
+                <Link href="/team" className="w-auto max-w-full md:w-auto">
                   <ButtonWhite text="View All Members" className="w-full" />
                 </Link>
               </div>

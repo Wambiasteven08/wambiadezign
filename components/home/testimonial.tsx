@@ -33,7 +33,7 @@ const Testimonial = () => {
 
             <RevealAnimation delay={0.3}>
               <div className="flex shrink-0 items-center justify-center">
-                <Link href="/testimonials" className="w-[80%] md:w-auto">
+                <Link href="/testimonials" className="w-auto max-w-full md:w-auto">
                   <ButtonWhite text="View All Testimonials" className="w-full" />
                 </Link>
               </div>

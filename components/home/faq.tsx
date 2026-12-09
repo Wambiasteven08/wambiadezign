@@ -39,7 +39,7 @@ const Faq = () => {
 
               <RevealAnimation delay={0.3}>
                 <div className="flex shrink-0 items-center justify-center lg:items-start lg:justify-start">
-                  <Link href="/faq" className="w-[80%] md:w-auto">
+                  <Link href="/faq" className="w-auto max-w-full md:w-auto">
                     <ButtonWhite text="Explore FAQ" className="w-full" />
                   </Link>
                 </div>

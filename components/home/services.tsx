@@ -35,7 +35,7 @@ const Services = () => {
             </div>
             <RevealAnimation delay={0.3}>
               <div className="flex shrink-0 items-center justify-center">
-                <Link href="/services" className="w-[80%] md:w-auto">
+                <Link href="/services" className="w-auto max-w-full md:w-auto">
                   <ButtonPrimary text="Get started" className="w-full" />
                 </Link>
               </div>

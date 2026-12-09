@@ -39,7 +39,7 @@ const Cta = ({
 
           <RevealAnimation delay={0.4}>
             <div className="flex items-center justify-center">
-              <Link href="/contact" className="w-[80%] md:w-auto">
+              <Link href="/contact" className="w-auto max-w-full md:w-auto">
                 <ButtonPrimary text={buttonText} className="w-full" />
               </Link>
             </div>

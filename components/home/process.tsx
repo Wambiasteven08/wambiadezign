@@ -33,7 +33,7 @@ const Process = () => {
                   </p>
                 </TextReveal>
                 <RevealAnimation delay={0.4}>
-                  <div className="inline-block w-[80%] shrink-0 md:w-auto">
+                  <div className="inline-block w-auto max-w-full shrink-0 md:w-auto">
                     <Link href="/process">
                       <ButtonPrimary text="Get started" className="w-full" />
                     </Link>

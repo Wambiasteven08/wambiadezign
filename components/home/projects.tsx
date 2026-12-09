@@ -39,7 +39,7 @@ const Projects = () => {
 
             <RevealAnimation delay={0.3}>
               <div className="flex shrink-0 items-center justify-center">
-                <Link href="/projects" className="w-[80%] md:w-auto">
+                <Link href="/projects" className="w-auto max-w-full md:w-auto">
                   <ButtonWhite text="View All Projects" className="w-full" />
                 </Link>
               </div>

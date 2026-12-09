@@ -89,7 +89,7 @@ const LearnBlog = ({ posts }: LearnBlogProps) => {
         </div>
 
         <RevealAnimation delay={0.2}>
-          <div className="mx-auto mt-14 flex w-[80%] items-center justify-center sm:w-auto">
+          <div className="mx-auto mt-14 flex w-auto max-w-full items-center justify-center sm:w-auto">
             <Link href="/blog">
               <ButtonPrimary text="Explore more blog" />
             </Link>

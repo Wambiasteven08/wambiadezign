@@ -30,7 +30,7 @@ const About = () => {
                 </p>
               </TextReveal>
               <RevealAnimation delay={0.4}>
-                <div className="inline-block w-[80%] shrink-0 text-center lg:w-auto">
+                <div className="inline-block w-auto max-w-full shrink-0 text-center lg:w-auto">
                   <Link href="/about">
                     <ButtonWhite text="Explore Our Story" className="w-full" />
                   </Link>
