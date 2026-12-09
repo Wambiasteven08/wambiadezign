@@ -2,6 +2,7 @@ import SmoothScrollProvider from '@/components/animation/smooth-scroll';
 import Footer from '@/components/shared/layout/footer';
 import MobileMenu from '@/components/shared/layout/mobile-menu';
 import Navbar from '@/components/shared/layout/navbar';
+import ScrollToTop from '@/components/shared/scroll-to-top';
 import { defaultMetadata } from '@/utils/generateMetaData';
 import { fontVariables } from '@/utils/font';
 import type { Metadata } from 'next';
@@ -24,6 +25,7 @@ const RootLayout = ({
             <MobileMenu />
             <main>{children}</main>
             <Footer />
+            <ScrollToTop />
           </SmoothScrollProvider>
         </Suspense>
       </body>
