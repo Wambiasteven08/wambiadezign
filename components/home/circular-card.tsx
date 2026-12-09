@@ -14,7 +14,7 @@ const CircularCard = () => {
           <CircularText duration={20} radius={64} aria-label="Discover our work at Wambia Dezign">
             <CircularTextRing>
               <CircularTextContent>
-                {'DISCOVER OUR WORK · WAMBIA DEZIGN · '.replace(/ /g, '\u00A0')}
+                DISCOVER·OUR·WORK·WAMBIA·DEZIGN·
               </CircularTextContent>
             </CircularTextRing>
             <CircularTextIcon>
