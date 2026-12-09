@@ -12,19 +12,11 @@ const Footer = () => {
       <div className="main-container">
         <RevealAnimation delay={0.1} offset={10} start="top 105%">
           <div className="grid grid-cols-1 items-center gap-y-8 py-14 md:grid-cols-3 md:py-16">
-            {/* Centre: logo + legal (first on mobile) */}
-            <div className="flex flex-col items-center gap-4 md:order-2">
-              <Link href="/" aria-label="Wambia Dezign home" className="block w-11 transition-opacity duration-300 hover:opacity-70">
+            {/* Centre: logo (first on mobile) */}
+            <div className="flex flex-col items-center md:order-2">
+              <Link href="/" aria-label="Wambia Dezign home" className="block w-14 transition-opacity duration-300 hover:opacity-70">
                 <Image src={wambiaIcon} alt="Wambia Dezign" className="h-auto w-full" />
               </Link>
-              <nav aria-label="Legal" className="text-tagline-3 flex items-center gap-4 text-secondary/50">
-                <Link href="/privacy-policy" className="transition-colors hover:text-secondary">
-                  Privacy
-                </Link>
-                <Link href="/terms-conditions" className="transition-colors hover:text-secondary">
-                  Terms
-                </Link>
-              </nav>
             </div>
 
             {/* Left: copyright */}
