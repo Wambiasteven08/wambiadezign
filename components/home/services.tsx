@@ -45,7 +45,7 @@ const Services = () => {
       </div>
 
       <RevealAnimation delay={0.4}>
-        <div className="mx-5 grid grid-cols-12 gap-6 mx-auto max-w-[1040px]">
+        <div className="mx-5 grid grid-cols-12 gap-6 lg:mx-auto lg:max-w-[1040px]">
           {services.map((service, index) => (
             <RevealAnimation
               key={service.slug}
