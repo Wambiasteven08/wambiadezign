@@ -1,6 +1,5 @@
 import Contact from '@/components/contact/contact';
 import ContactMap from '@/components/contact/contact-map';
-import Cta from '@/components/shared/cta';
 import { generateMetadata } from '@/utils/generateMetaData';
 import type { Metadata } from 'next';
 
@@ -14,7 +13,6 @@ const ContactPage = () => {
     <div>
       <Contact />
       <ContactMap />
-      <Cta />
     </div>
   );
 };

@@ -191,3 +191,8 @@ html,
 body {
   overflow-x: clip;
 }
+
+/* Welcome animation: hidden before paint when already seen this session */
+.intro-seen #wd-intro {
+  display: none;
+}
