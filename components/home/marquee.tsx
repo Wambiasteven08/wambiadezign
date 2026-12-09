@@ -8,12 +8,16 @@ import FastMarquee from 'react-fast-marquee';
 const Marquee = () => {
   return (
     <RevealAnimation delay={0.5} direction="right">
-      <div className="relative w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_2.5rem,black_calc(100%-2.5rem),transparent)]">
+      <div className="relative w-full overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_5rem,black_calc(100%-5rem),transparent)]">
         <FastMarquee autoFill speed={40} gradient={false}>
-          <div className="flex w-max items-center gap-x-8 pl-8">
+          <div className="flex w-max items-center gap-x-14 pl-14 md:gap-x-20 md:pl-20">
             {marqueeLogos.map((logo) => (
-              <figure key={logo.alt} className="h-8 w-25 shrink-0">
-                <Image src={logo.src} alt={logo.alt} className="size-full object-contain" />
+              <figure key={logo.alt} className="h-8 w-28 shrink-0 md:h-9">
+                <Image
+                  src={logo.src}
+                  alt={logo.alt}
+                  className="size-full object-contain opacity-60 brightness-0 invert transition-opacity duration-300 hover:opacity-100"
+                />
               </figure>
             ))}
           </div>
