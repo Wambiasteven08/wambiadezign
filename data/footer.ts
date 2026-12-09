@@ -52,23 +52,17 @@ export const footerSocialLinks: SocialLink[] = [
 
 export const footerColumns: FooterColumn[] = [
   {
-    title: 'Company',
+    title: 'Menu',
     links: [
+      { title: 'Home', href: '/' },
       { title: 'About Us', href: '/about' },
-      { title: 'Team', href: '/team' },
+      { title: 'Services', href: '/services' },
+      { title: 'Projects', href: '/projects' },
       { title: 'Contact Us', href: '/contact' },
     ],
   },
   {
-    title: 'Support',
-    links: [
-      { title: 'FAQ', href: '/faq' },
-      { title: 'Process', href: '/process' },
-      { title: 'Contact', href: '/contact' },
-    ],
-  },
-  {
-    title: 'Legal Policies',
+    title: 'Legal',
     links: [
       { title: 'Terms & Conditions', href: '/terms-conditions' },
       { title: 'Privacy Policy', href: '/privacy-policy' },

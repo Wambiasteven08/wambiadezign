@@ -263,16 +263,6 @@ const MobileMenu = () => {
                 </li>
               ))}
               <li>
-                <button
-                  type="button"
-                  className="mobile-nav-mega flex w-full cursor-pointer items-center justify-between gap-2 text-left text-heading-6 text-secondary transition-colors"
-                  onClick={openPanel}
-                >
-                  All pages
-                  <ChevronRightIcon className="size-4.5 shrink-0 stroke-secondary" aria-hidden="true" />
-                </button>
-              </li>
-              <li>
                 <Link
                   href="/contact"
                   className="mobile-nav-link block text-heading-6 text-secondary transition-colors"

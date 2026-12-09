@@ -128,10 +128,10 @@ export const AboutIntro = () => (
         </RevealAnimation>
       </div>
 
-      <div className="mx-auto mt-14 max-w-[760px] space-y-6 md:mt-20">
+      <div className="mx-auto mt-14 max-w-[760px] space-y-6 text-center md:mt-20">
         {introParagraphs.map((text, index) => (
           <RevealAnimation key={index} delay={0.2 + index * 0.1}>
-            <p className="text-tagline-1 max-w-none">{text}</p>
+            <p className="text-tagline-1 mx-auto max-w-none">{text}</p>
           </RevealAnimation>
         ))}
         <RevealAnimation delay={0.6}>
@@ -169,9 +169,9 @@ export const AboutPhilosophy = () => (
   <section className="py-16 md:py-20 xl:py-28">
     <div className="main-container">
       <div className="grid grid-cols-12 gap-y-8 lg:gap-x-16">
-        <div className="col-span-12 lg:col-span-5">
+        <div className="col-span-12 text-center lg:col-span-5 lg:text-left">
           <RevealAnimation delay={0.1}>
-            <div className="mb-5 flex items-start">
+            <div className="mb-5 flex justify-center lg:justify-start">
               <Badge text="Our Philosophy" />
             </div>
           </RevealAnimation>
@@ -179,10 +179,10 @@ export const AboutPhilosophy = () => (
             <h2>Great design starts with curiosity</h2>
           </RevealAnimation>
         </div>
-        <div className="col-span-12 space-y-6 lg:col-span-7 lg:pt-14">
+        <div className="col-span-12 space-y-6 text-center lg:col-span-7 lg:pt-14 lg:text-left">
           {philosophy.map((text, index) => (
             <RevealAnimation key={index} delay={0.3 + index * 0.1}>
-              <p className="text-tagline-1">{text}</p>
+              <p className="text-tagline-1 mx-auto lg:mx-0">{text}</p>
             </RevealAnimation>
           ))}
         </div>
@@ -228,9 +228,9 @@ export const AboutWhatWeDo = () => (
   <section className="py-16 md:py-20 xl:py-28">
     <div className="main-container">
       <div className="mb-12 grid grid-cols-12 items-end gap-y-6 md:mb-16 lg:gap-x-16">
-        <div className="col-span-12 lg:col-span-6">
+        <div className="col-span-12 text-center lg:col-span-6 lg:text-left">
           <RevealAnimation delay={0.1}>
-            <div className="mb-5 flex items-start">
+            <div className="mb-5 flex justify-center lg:justify-start">
               <Badge text="What We Do" />
             </div>
           </RevealAnimation>
@@ -238,9 +238,9 @@ export const AboutWhatWeDo = () => (
             <h2>A multidisciplinary approach to design</h2>
           </RevealAnimation>
         </div>
-        <div className="col-span-12 lg:col-span-6">
+        <div className="col-span-12 text-center lg:col-span-6 lg:text-left">
           <RevealAnimation delay={0.3}>
-            <p className="text-tagline-1">
+            <p className="text-tagline-1 mx-auto lg:mx-0">
               We bring ideas to life through a multidisciplinary approach to design and digital
               creativity.
             </p>

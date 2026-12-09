@@ -9,10 +9,10 @@ import {
 import type { MegaMenuFeature, MegaMenuItem, NavItem } from '@/interface';
 
 export const navItems: NavItem[] = [
-  { title: 'About us', href: '/about' },
+  { title: 'Home', href: '/' },
+  { title: 'About Us', href: '/about' },
   { title: 'Services', href: '/services' },
   { title: 'Projects', href: '/projects' },
-  { title: 'Blog', href: '/blog' },
 ];
 
 export const allPagesMenuColumns: MegaMenuItem[][] = [
