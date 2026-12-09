@@ -1,83 +1,57 @@
 import RevealAnimation from '@/components/animation/reveal-animation';
-import {
-  footerColumns,
-  footerCopyright,
-  footerDescription,
-  footerSocialLinks,
-} from '@/data/footer';
-import mainLogo from '@/public/images/logo/wambia-stacked.svg';
+import { footerCopyright, footerSocialLinks } from '@/data/footer';
+import wambiaIcon from '@/public/images/logo/wambia-icon.svg';
 import Image from 'next/image';
 import Link from 'next/link';
-import { Fragment } from 'react';
 
+/* Minimal footer: copyright (left) · Wambia Dezign icon (centre) · social links (right).
+   Stacks and centres on small screens. */
 const Footer = () => {
   return (
-    <footer className="footer relative z-0 mt-20 overflow-hidden border-t border-stroke-1 bg-[#050505]">
+    <footer className="footer relative z-0 mt-20 bg-[#050505]">
       <div className="main-container">
-        <div className="grid grid-cols-12 justify-between gap-x-0 gap-y-16 pt-20 pb-12 md:pt-24">
-          <RevealAnimation delay={0.1} asChild>
-            <div className="col-span-12 xl:col-span-4">
-              <div className="max-w-[306px]">
-                <figure className="w-[180px]">
-                  <Image src={mainLogo} alt="Wambia Dezign" className="h-auto w-full" />
-                </figure>
-                <p className="mt-6 mb-7 text-tagline-1 font-normal whitespace-pre-line text-background-14/60">
-                  {footerDescription}
-                </p>
-                <div className="flex items-center gap-3">
-                  {footerSocialLinks.map((item, index) => {
-                    const Icon = item.icon;
-
-                    return (
-                      <Fragment key={item.href}>
-                        <a
-                          href={item.href}
-                          target="_blank"
-                          rel="noopener noreferrer"
-                          className="inline-block transition-transform duration-500 hover:-translate-y-1"
-                        >
-                          <span className="sr-only">{item.label}</span>
-                          <Icon className="size-6" aria-hidden="true" />
-                        </a>
-                        {index < footerSocialLinks.length - 1 && (
-                          <div className="h-6 w-px bg-stroke-3" />
-                        )}
-                      </Fragment>
-                    );
-                  })}
-                </div>
-              </div>
+        <RevealAnimation delay={0.1} offset={10} start="top 105%">
+          <div className="grid grid-cols-1 items-center gap-y-8 py-14 md:grid-cols-3 md:py-16">
+            {/* Centre: logo + legal (first on mobile) */}
+            <div className="flex flex-col items-center gap-4 md:order-2">
+              <Link href="/" aria-label="Wambia Dezign home" className="block w-11 transition-opacity duration-300 hover:opacity-70">
+                <Image src={wambiaIcon} alt="Wambia Dezign" className="h-auto w-full" />
+              </Link>
+              <nav aria-label="Legal" className="text-tagline-3 flex items-center gap-4 text-secondary/50">
+                <Link href="/privacy-policy" className="transition-colors hover:text-secondary">
+                  Privacy
+                </Link>
+                <Link href="/terms-conditions" className="transition-colors hover:text-secondary">
+                  Terms
+                </Link>
+              </nav>
             </div>
-          </RevealAnimation>
 
-          <div className="col-span-12 grid grid-cols-12 gap-x-0 gap-y-8 xl:col-span-8">
-            {footerColumns.map((column, index) => (
-              <div key={column.title} className="col-span-12 md:col-span-4">
-                <RevealAnimation delay={(index + 2) / 10} asChild>
-                  <div className="space-y-8">
-                    <p className="text-tagline-1 font-medium text-secondary sm:text-heading-6">
-                      {column.title}
-                    </p>
-                    <ul className="space-y-5">
-                      {column.links.map((item) => (
-                        <li key={item.href}>
-                          <Link href={item.href} className="footer-link-v2">
-                            {item.title}
-                          </Link>
-                        </li>
-                      ))}
-                    </ul>
-                  </div>
-                </RevealAnimation>
-              </div>
-            ))}
-          </div>
-        </div>
+            {/* Left: copyright */}
+            <p className="text-tagline-3 mx-auto text-center font-medium tracking-[0.06em] text-secondary/60 uppercase md:order-1 md:mx-0 md:text-left">
+              {footerCopyright}
+            </p>
 
-        <RevealAnimation delay={0.7} offset={10} start="top 105%" asChild>
-          <div className="relative pt-[26px] pb-[42px] text-center">
-            <div className="absolute top-0 right-0 left-0 mx-auto h-px origin-center bg-stroke-3" />
-            <p className="text-tagline-1 font-medium text-secondary">{footerCopyright}</p>
+            {/* Right: social links */}
+            <ul className="flex items-center justify-center gap-6 md:order-3 md:justify-end">
+              {footerSocialLinks.map((item) => {
+                const Icon = item.icon;
+                return (
+                  <li key={item.title}>
+                    <a
+                      href={item.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      title={item.title}
+                      className="flex size-10 items-center justify-center text-secondary transition-opacity duration-300 hover:opacity-60"
+                    >
+                      <span className="sr-only">{item.label}</span>
+                      <Icon className="size-6" aria-hidden="true" />
+                    </a>
+                  </li>
+                );
+              })}
+            </ul>
           </div>
         </RevealAnimation>
       </div>

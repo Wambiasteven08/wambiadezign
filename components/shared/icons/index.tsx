@@ -1031,3 +1031,23 @@ export const CheckIcon = ({ className, ...props }: IconProps) => (
     />
   </svg>
 );
+
+/** Generic package/box outline used for the Packaging of the World profile link */
+export const PackageIcon = ({ className, ...props }: IconProps) => (
+  <svg
+    xmlns="http://www.w3.org/2000/svg"
+    viewBox="0 0 24 24"
+    fill="none"
+    stroke="currentColor"
+    strokeWidth={1.5}
+    strokeLinecap="round"
+    strokeLinejoin="round"
+    className={className}
+    {...props}
+  >
+    <path d="M21 7.5 12 3 3 7.5v9L12 21l9-4.5v-9Z" />
+    <path d="m3 7.5 9 4.5 9-4.5" />
+    <path d="M12 12v9" />
+    <path d="m7.5 5.25 9 4.5" />
+  </svg>
+);
