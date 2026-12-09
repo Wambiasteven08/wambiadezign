@@ -1,19 +1,30 @@
 ---
 title: Web Development
-description: Fast, scalable websites and web apps built with modern frameworks, clean code, and performance in mind.
-iconClass: ns-shape-3
+description: >-
+  Fast, scalable websites and web apps built with modern frameworks, clean code,
+  and performance in mind.
+subtitle: Fast, scalable builds engineered to drive real business growth.
+excerpt: >-
+  Clean architecture and modern stacks that keep your product reliable, secure,
+  and ready to scale.
 order: 2
 showHomePage: true
-showUseCases: true
-subtitle: Fast, scalable builds engineered to drive real business growth.
-excerpt: Clean architecture and modern stacks that keep your product reliable, secure, and ready to scale.
-image: /images/ns-img-12.jpg
+showInGrid: true
+image: /images/web-development.jpg
+iconClass: ns-shape-3
 features:
   - Custom web applications
-  - 'CMS & eCommerce'
+  - CMS & eCommerce
   - API integrations
   - Performance optimization
   - Cloud deployment
+clientQuote: >-
+  Wambia Dezign rebuilt our marketing site and cut load times in half. The new
+  stack is easy for our team to maintain and finally keeps up with our
+  campaigns.
+clientName: David Miller
+clientRole: CTO, Northwind Labs
+clientAvatar: /images/ns-avatar-2.png
 categories:
   - title: Web Development
     id: web-development
@@ -25,12 +36,8 @@ categories:
     id: our-process
   - title: Client stories
     id: client-stories
-clientQuote: Wambia Dezign rebuilt our marketing site and cut load times in half. The new stack is easy for our team to maintain and finally keeps up with our campaigns.
-clientName: David Miller
-clientRole: CTO, Northwind Labs
-clientAvatar: /images/ns-avatar-2.png
+showUseCases: true
 ---
-
 ## Web Development
 
 We build fast, reliable web experiences engineered for real business growth. From marketing sites to complex web applications, our team writes clean, maintainable code on modern frameworks that scale with you.
