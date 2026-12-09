@@ -46,7 +46,7 @@ const Hero = () => {
       </div>
 
       <RevealAnimation delay={0.5}>
-        <div className="relative mt-20 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_6rem,black_calc(100%-6rem),transparent)] md:mt-24">
+        <div className="relative mt-10 overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_6rem,black_calc(100%-6rem),transparent)] md:mt-14">
           <HeroRotatingCards />
         </div>
       </RevealAnimation>

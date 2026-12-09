@@ -60,10 +60,10 @@ const HeroRotatingCards = () => {
   );
 
   return (
-    <div className="relative -mt-25 h-[76vh] w-full overflow-hidden max-[376px]:h-[70vh] md:h-[102vh] xl:-mt-40">
+    <div className="relative h-[520px] w-full overflow-hidden sm:h-[600px] md:h-[680px] xl:h-[740px]">
       <div
         ref={wheelRef}
-        className="absolute top-[145%] left-1/2 flex h-[300vw] max-h-500 w-[300vw] max-w-500 -translate-x-1/2 -translate-y-1/2 items-center justify-center"
+        className="absolute top-[calc(min(150vw,1000px)+320px)] left-1/2 flex h-[300vw] max-h-500 w-[300vw] max-w-500 -translate-x-1/2 -translate-y-1/2 items-center justify-center"
       >
         {heroCards.map((card, index) => (
           <HeroCard
