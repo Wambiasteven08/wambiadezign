@@ -1,46 +1,44 @@
 import RevealAnimation from '@/components/animation/reveal-animation';
-import TextReveal from '@/components/animation/text-reveal';
-import FunFactsGrid from '@/components/home/fun-facts-grid';
 import Badge from '@/components/shared/ui/badge/badge';
-import ButtonPrimary from '@/components/shared/ui/button/button-primary';
-import Link from 'next/link';
+
+const facts = [
+  { value: '6+', label: 'Years of creativity', text: 'Turning ideas into visual experiences.' },
+  { value: '06', label: 'Creative disciplines', text: 'Different ways to bring ideas to life.' },
+  { value: '∞', label: 'Ideas to explore', text: 'Always curious. Always creating.' },
+  { value: '01', label: 'Creative journey', text: 'One philosophy. Endless possibilities.' },
+];
 
 const FunFacts = () => {
   return (
-    <section className="py-18 md:py-28 xl:py-39">
+    <section className="py-18 md:py-28 xl:py-39" aria-labelledby="fun-facts-heading">
       <div className="main-container">
-        <div className="space-y-8 md:space-y-18">
-          <div className="space-y-7 md:space-y-14">
-            <div className="space-y-5 text-center">
-              <RevealAnimation delay={0.1}>
-                <div className="flex items-center justify-center">
-                  <Badge text="FUN FACTS" />
-                </div>
-              </RevealAnimation>
-              <div className="space-y-3">
-                <TextReveal delay={0.2}>
-                  <h2>Driven by results, backed by numbers</h2>
-                </TextReveal>
-                <TextReveal delay={0.3}>
-                  <p className="mx-auto max-w-[755px]">
-                    Every number you see here represents more than just data—it reflects real work,
-                    real clients, and real results. From successful project deliveries to measurable
-                    growth and client satisfaction
-                  </p>
-                </TextReveal>
-              </div>
+        <div className="space-y-12 md:space-y-16">
+          <RevealAnimation delay={0.1}>
+            <div className="flex items-center justify-center">
+              <Badge text="A FEW THINGS ABOUT US" />
             </div>
+          </RevealAnimation>
+          <h2 id="fun-facts-heading" className="sr-only">
+            A few things about us
+          </h2>
 
-            <RevealAnimation delay={0.3}>
-              <div className="flex shrink-0 items-center justify-center">
-                <Link href="/projects" className="w-[80%] md:w-auto">
-                  <ButtonPrimary text="View All Projects" className="w-full" />
-                </Link>
-              </div>
-            </RevealAnimation>
-          </div>
-
-          <FunFactsGrid />
+          <ul className="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 xl:grid-cols-4">
+            {facts.map((fact, index) => (
+              <RevealAnimation key={fact.label} delay={0.2 + index * 0.1}>
+                <li className="border-stroke-1 border-t pt-8 text-center sm:text-left">
+                  <p
+                    className="mx-auto max-w-none font-light text-secondary sm:mx-0"
+                    style={{ fontSize: 'clamp(3rem, 2.2rem + 2.5vw, 4.5rem)', lineHeight: 1 }}
+                    aria-label={fact.value === '∞' ? 'Infinite' : undefined}
+                  >
+                    {fact.value}
+                  </p>
+                  <h3 className="text-heading-6 mt-6 text-secondary">{fact.label}</h3>
+                  <p className="text-tagline-1 mx-auto mt-2 max-w-[260px] sm:mx-0">{fact.text}</p>
+                </li>
+              </RevealAnimation>
+            ))}
+          </ul>
         </div>
       </div>
     </section>
