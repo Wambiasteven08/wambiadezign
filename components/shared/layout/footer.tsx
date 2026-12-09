@@ -20,7 +20,7 @@ const Footer = () => {
             </div>
 
             {/* Left: copyright */}
-            <p className="text-tagline-3 mx-auto text-center font-medium tracking-[0.06em] text-secondary/60 uppercase md:order-1 md:mx-0 md:text-left">
+            <p className="text-tagline-3 mx-auto text-center font-medium text-secondary/60 uppercase md:order-1 md:mx-0 md:text-left">
               {footerCopyright}
             </p>
 
