@@ -1,18 +1,29 @@
 ---
 title: Publication Design
-description: Magazines, reports, books and brochures laid out for clarity and impact, in print and digital formats.
-iconClass: ns-shape-7
+description: >-
+  Magazines, reports, books and brochures laid out for clarity and impact, in
+  print and digital formats.
+subtitle: Long-form content that is a pleasure to read.
+excerpt: >-
+  Editorial layouts for annual reports, magazines, books, catalogues and
+  brochures that make information clear and engaging.
 order: 6
 showHomePage: true
-subtitle: Long-form content that is a pleasure to read.
-excerpt: Editorial layouts for annual reports, magazines, books, catalogues and brochures that make information clear and engaging.
-image: /images/ns-img-12.jpg
+showInGrid: true
+image: /images/publication-design.jpg
+iconClass: ns-shape-7
 features:
   - Annual reports
   - Magazines & books
   - Brochures & catalogues
   - Editorial layout
   - Print-ready files
+clientQuote: >-
+  Our annual report went from a dense document nobody read to something our
+  stakeholders actually looked forward to receiving.
+clientName: Client name
+clientRole: Role, Company
+clientAvatar: /images/ns-avatar-4.png
 categories:
   - title: Publication Design
     id: publication-design
@@ -24,12 +35,8 @@ categories:
     id: our-process
   - title: Client stories
     id: client-stories
-clientQuote: Our annual report went from a dense document nobody read to something our stakeholders actually looked forward to receiving.
-clientName: Client name
-clientRole: Role, Company
-clientAvatar: /images/ns-avatar-4.png
+showUseCases: false
 ---
-
 ## Publication Design
 
 We design publications that turn long-form content into a clear, engaging reading experience. Thoughtful structure, typography and imagery guide readers through every page, whether it is printed or read on screen.
