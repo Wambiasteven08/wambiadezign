@@ -61,7 +61,7 @@ const WhyUs = () => {
           <RevealAnimation delay={0.2} direction="left" asChild={false} className="col-span-12 lg:col-span-4">
             <div className="border-stroke-1 flex min-h-[347px] items-end rounded-xl border p-8">
               <h3 className="text-heading-6 lg:text-heading-5 font-normal">
-                Save hours of design and rendering time
+                Better when we create together
               </h3>
             </div>
           </RevealAnimation>
@@ -70,14 +70,14 @@ const WhyUs = () => {
             <RevealAnimation delay={0.3} direction="up" asChild={false}>
               <div className="border-stroke-1 flex min-h-[347px] items-end rounded-xl border p-8">
                 <h3 className="text-heading-6 lg:text-heading-5 font-normal">
-                  Scale visual content across formats, styles, and platforms
+                  Creativity without Boundaries
                 </h3>
               </div>
             </RevealAnimation>
             <RevealAnimation delay={0.4} asChild={false}>
               <div className="border-stroke-1 flex min-h-[347px] items-end overflow-hidden rounded-xl border p-8">
                 <h3 className="text-heading-6 lg:text-heading-5 font-normal">
-                  Customize outputs with ease—no design background required
+                  A collaborative journey
                 </h3>
               </div>
             </RevealAnimation>
@@ -93,7 +93,7 @@ const WhyUs = () => {
                 aria-hidden
               />
               <h3 className="text-heading-6 lg:text-heading-5 relative z-10 font-normal text-white">
-                Save hours of design and rendering time
+                Growing together
               </h3>
             </div>
           </RevealAnimation>

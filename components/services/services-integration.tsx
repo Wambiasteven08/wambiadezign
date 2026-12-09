@@ -55,26 +55,27 @@ const ServicesIntegration = () => {
             <div className="mx-auto max-w-[592px] text-center lg:mx-0 lg:max-w-full lg:text-left">
               <div className="mb-8 space-y-5">
                 <RevealAnimation delay={0.2}>
-                  <div className="flex items-start">
+                  <div className="flex justify-center lg:justify-start">
                     <Badge text="Tools & tech" />
                   </div>
                 </RevealAnimation>
                 <div className="mb-8 space-y-3">
                   <RevealAnimation delay={0.3}>
                     <h2 className="mx-auto max-w-[592px] lg:mx-0">
-                      Built with the tools and platforms your business already trusts.
+                      The tools behind the creativity.
                     </h2>
                   </RevealAnimation>
                   <RevealAnimation delay={0.4}>
-                    <p>
-                      We work across industry-standard design, development, and analytics
-                      ecosystems—so every project integrates cleanly with your existing stack and
-                      scales as you grow.
+                    <p className="mx-auto lg:mx-0">
+                      We combine industry-standard creative software, design platforms and modern
+                      web technologies to bring ideas to life. Our toolkit allows us to move
+                      seamlessly from concept development and visual design to digital experiences
+                      and final execution.
                     </p>
                   </RevealAnimation>
                 </div>
               </div>
-              <ul className="mb-14 flex items-center gap-6 max-sm:flex-col sm:items-start">
+              <ul className="mb-10 flex flex-wrap items-center justify-center gap-6 max-sm:flex-col lg:justify-start">
                 {tools.map((tool, index) => (
                   <RevealAnimation key={tool.slug} delay={0.5 + index * 0.1} asChild={false}>
                     <li className="flex items-center gap-2">
@@ -89,6 +90,12 @@ const ServicesIntegration = () => {
                   </RevealAnimation>
                 ))}
               </ul>
+              <RevealAnimation delay={0.6}>
+                <p className="text-heading-6 mx-auto mb-10 font-normal text-secondary lg:mx-0">
+                  Technology gives us the tools. Creativity gives them direction. We bring both
+                  together to create meaningful experiences.
+                </p>
+              </RevealAnimation>
               <RevealAnimation delay={0.7}>
                 <div>
                   <Link href="/contact" className="inline-block">

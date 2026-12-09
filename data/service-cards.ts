@@ -44,13 +44,6 @@ export const serviceCards: ServiceItem[] = [
     href: '/services/publication-design',
   },
   {
-    icon: 'ns-shape-8',
-    title: 'SEO & Content Strategy',
-    description:
-      'Search-optimized content and site architecture that builds authority and brings the right audience to you.',
-    href: '/services/seo-content-strategy',
-  },
-  {
     icon: 'ns-shape-9',
     title: 'Brand Identity Design',
     description:
@@ -58,10 +51,10 @@ export const serviceCards: ServiceItem[] = [
     href: '/services/brand-identity-design',
   },
   {
-    icon: 'ns-shape-10',
-    title: 'Performance Marketing',
+    icon: 'ns-shape-8',
+    title: 'Packaging Design',
     description:
-      'Paid media, retargeting, and conversion optimization that maximize return on every marketing dollar spent.',
-    href: '/services/performance-marketing',
+      'Packaging, labels and product visuals that communicate quality, stand out on the shelf and strengthen brand recognition.',
+    href: '/services/packaging-design',
   },
 ];
