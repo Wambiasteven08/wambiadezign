@@ -1,9 +1,15 @@
 # Wambia Dezign content dashboard (Pages CMS – https://app.pagescms.org)
 # Every save commits to GitHub and Vercel republishes the site in ~2 minutes.
 
+# All site images live in public/images, so existing images preview in the
+# dashboard. New uploads can go in the "uploads" folder (or any folder).
 media:
-  input: public/images/uploads
-  output: /images/uploads
+  - name: images
+    label: Images
+    input: public/images
+    output: /images
+    categories: [image]
+    rename: safe
 
 content:
   # ------------------------------------------------------------------
