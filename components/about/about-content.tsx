@@ -185,13 +185,14 @@ export const AboutClients = () => (
             </div>
             <h2 className="mx-auto max-w-[760px]">Brands we&apos;ve worked with</h2>
           </div>
-          <ul className="grid grid-cols-2 gap-x-6 gap-y-10 sm:grid-cols-3 lg:grid-cols-4">
+          <ul className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3 lg:grid-cols-5">
             {marqueeLogos.map((logo) => (
-              <li key={logo.alt} className="flex h-14 items-center justify-center">
+              <li key={logo.alt} className="flex h-20 items-center justify-center">
                 <Image
                   src={logo.src}
                   alt={logo.alt}
-                  className="h-8 w-auto max-w-[140px] object-contain opacity-60 brightness-0 invert transition-opacity duration-300 hover:opacity-100 md:h-9"
+                  style={{ height: Math.round(logo.height * 1.1) }}
+                  className="w-auto max-w-full object-contain opacity-70 transition-opacity duration-300 hover:opacity-100"
                 />
               </li>
             ))}
