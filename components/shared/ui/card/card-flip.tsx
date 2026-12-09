@@ -183,9 +183,9 @@ const CardFlip = ({
           <div
             ref={backRef}
             data-card-flip-back
-            className="border-stroke-11/25 absolute inset-0 flex flex-col rounded-xl border bg-surface p-6 backface-hidden"
+            className="border-stroke-11/25 absolute inset-0 flex flex-col rounded-xl border bg-surface p-5 backface-hidden xl:p-6"
           >
-            <div className="flex-1 space-y-6">
+            <div className="min-h-0 flex-1 space-y-5">
               <div className="space-y-2">
                 <span
                   ref={numberRef}
@@ -200,7 +200,7 @@ const CardFlip = ({
                   <p ref={descriptionRef}>{description}</p>
                 </div>
               </div>
-              <ul className="space-y-2.5">
+              <ul className="space-y-2">
                 {features.map((feature, index) => (
                   <li
                     key={feature}
@@ -208,7 +208,7 @@ const CardFlip = ({
                       featureRefs.current[index] = node;
                     }}
                     data-card-flip-feature
-                    className="text-tagline-2 text-background-14 sm:text-tagline-1 flex items-center gap-2"
+                    className="text-tagline-2 text-background-14 flex items-center gap-2"
                   >
                     <ArrowRightIcon className="stroke-primary-400 size-3.5 shrink-0" />
                     <span>{feature}</span>
@@ -216,11 +216,11 @@ const CardFlip = ({
                 ))}
               </ul>
             </div>
-            <div className="border-stroke-11/25 mt-6 border-t pt-6">
+            <div className="border-stroke-11/25 mt-4 shrink-0 border-t pt-3">
               <Link
                 ref={ctaRef}
                 href={href}
-                className="group/link hover:bg-primary-50 flex items-center justify-between rounded-xl p-3 transition-colors"
+                className="group/link hover:bg-primary-50 flex items-center justify-between rounded-xl px-3 py-2.5 transition-colors"
               >
                 <span className="font-inter-tight text-tagline-1 group-hover/link:text-primary-600 font-medium text-secondary transition-colors">
                   {ctaText}
