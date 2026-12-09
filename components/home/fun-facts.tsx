@@ -22,7 +22,7 @@ const FunFacts = () => {
             A few things about us
           </h2>
 
-          <ul className="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 xl:grid-cols-4">
+          <ul className="grid grid-cols-1 gap-x-8 gap-y-12 sm:grid-cols-2 lg:grid-cols-4">
             {facts.map((fact, index) => (
               <RevealAnimation key={fact.label} delay={0.2 + index * 0.1}>
                 <li className="border-stroke-1 border-t pt-8 text-center sm:text-left">
@@ -31,7 +31,11 @@ const FunFacts = () => {
                     style={{ fontSize: 'clamp(3rem, 2.2rem + 2.5vw, 4.5rem)', lineHeight: 1 }}
                     aria-label={fact.value === '∞' ? 'Infinite' : undefined}
                   >
-                    {fact.value}
+                    {fact.value === '∞' ? (
+                      <span className="inline-block origin-left scale-[1.35]">∞</span>
+                    ) : (
+                      fact.value
+                    )}
                   </p>
                   <h3 className="text-heading-6 mt-6 text-secondary">{fact.label}</h3>
                   <p className="text-tagline-1 mx-auto mt-2 max-w-[260px] sm:mx-0">{fact.text}</p>
