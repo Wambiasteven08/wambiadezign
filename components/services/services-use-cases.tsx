@@ -1,6 +1,5 @@
 import RevealAnimation from '@/components/animation/reveal-animation';
 import Badge from '@/components/shared/ui/badge/badge';
-import ButtonPrimaryV2 from '@/components/shared/ui/button/button-primary-v2';
 import { cn } from '@/utils/cn';
 import Link from 'next/link';
 
@@ -74,11 +73,6 @@ const ServicesUseCases = () => {
                     <Link href={useCase.href}>{useCase.title}</Link>
                   </h3>
                   <p className="text-tagline-1 max-w-none">{useCase.description}</p>
-                </div>
-                <div>
-                  <Link href={useCase.href} className="inline-block" aria-label={`Read more about ${useCase.title}`}>
-                    <ButtonPrimaryV2 text="Read more" />
-                  </Link>
                 </div>
               </article>
             </RevealAnimation>
