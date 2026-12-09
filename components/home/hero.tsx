@@ -27,24 +27,23 @@ const Hero = () => {
           <div className="flex h-full w-full flex-col items-center justify-between gap-y-10 lg:w-[70%] lg:items-start lg:gap-y-0">
             <div className="space-y-4 text-center md:text-left">
               <TextReveal delay={0.1}>
-                <h1>Build, launch, and grow—all from one powerful platform</h1>
+                <h1>It&apos;s a Creative Journey.</h1>
               </TextReveal>
               <TextReveal delay={0.2}>
                 <p>
-                  No fluff, no unnecessary complexity. Just smart design and powerful functionality{' '}
-                  <br className="hidden md:block" />
-                  focused on one goal—helping your business grow faster and smarter.
+                  We bring ideas to life through thoughtful design, creative thinking and digital
+                  experiences.
                 </p>
               </TextReveal>
             </div>
 
             <RevealAnimation delay={0.3} direction="left">
               <div className="flex w-full flex-col items-center justify-center gap-x-8 gap-y-4 md:flex-row md:gap-y-0 lg:items-start lg:justify-start">
-                <Link href="/contact" className="inline-flex w-[80%] md:w-auto">
-                  <ButtonPrimary text="Get Started" className="w-full" />
+                <Link href="/projects" className="inline-flex w-[80%] md:w-auto">
+                  <ButtonPrimary text="Explore Our Work" className="w-full" />
                 </Link>
-                <Link href="/services" className="inline-flex w-[80%] md:w-auto">
-                  <ButtonWhite text="Learn more" className="w-full" />
+                <Link href="/contact" className="inline-flex w-[80%] md:w-auto">
+                  <ButtonWhite text="Let's Talk" className="w-full" />
                 </Link>
               </div>
             </RevealAnimation>

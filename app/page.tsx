@@ -12,8 +12,8 @@ import { generateMetadata } from '@/utils/generateMetaData';
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = generateMetadata(
-  'Digital Agency || Wambia Dezign',
-  'Wambia Dezign is a digital agency that designs, builds, and grows brands through UI/UX, web development, brand strategy, and marketing that converts.'
+  'Wambia Dezign || It\'s a Creative Journey',
+  'Wambia Dezign is an independent creative and digital studio in Nairobi. We bring ideas to life through thoughtful design, creative thinking and digital experiences.'
 );
 
 const HomePage = () => {
