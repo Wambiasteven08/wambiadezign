@@ -152,7 +152,7 @@ const CardFlip = ({
         onFocus={handleFocus}
         onBlur={handleBlur}
         onClick={handleClick}
-        className="perspective-1000 relative h-130 w-full cursor-pointer outline-none lg:h-105 xl:h-110"
+        className="perspective-1000 relative h-130 w-full cursor-pointer outline-none lg:h-110 xl:h-115"
       >
         <div className="relative h-full w-full transform-3d">
           <div
@@ -185,7 +185,7 @@ const CardFlip = ({
             data-card-flip-back
             className="border-stroke-11/25 absolute inset-0 flex flex-col rounded-xl border bg-surface p-5 backface-hidden xl:p-6"
           >
-            <div className="min-h-0 flex-1 space-y-5">
+            <div className="min-h-0 flex-1 space-y-4">
               <div className="space-y-2">
                 <span
                   ref={numberRef}
@@ -197,7 +197,7 @@ const CardFlip = ({
                   <h3 ref={titleRef} className="font-inter-tight text-heading-5 text-secondary">
                     {title}
                   </h3>
-                  <p ref={descriptionRef}>{description}</p>
+                  <p ref={descriptionRef} className="text-tagline-2">{description}</p>
                 </div>
               </div>
               <ul className="space-y-2">
