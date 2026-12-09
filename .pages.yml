@@ -1,0 +1,167 @@
+# Wambia Dezign content dashboard (Pages CMS – https://app.pagescms.org)
+# Every save commits to GitHub and Vercel republishes the site in ~2 minutes.
+
+media:
+  input: public/images/uploads
+  output: /images/uploads
+
+content:
+  # ------------------------------------------------------------------
+  - name: projects
+    label: Projects
+    type: collection
+    path: data/projects
+    view:
+      fields: [title, order, showHomePage]
+      default: { sort: order, order: asc }
+    fields:
+      - name: title
+        label: Project title
+        type: string
+        required: true
+      - name: titleItalic
+        label: Title (second line, in italics)
+        type: string
+        description: 'Optional. Shown after the title, e.g. "brand identity".'
+      - name: excerpt
+        label: Short description
+        type: string
+        required: true
+        description: 'One line shown on project cards.'
+      - name: order
+        label: Order
+        type: number
+        default: 1
+        description: 'Lower numbers appear first.'
+      - name: showHomePage
+        label: Show on homepage
+        type: boolean
+        default: false
+      - name: heroImage
+        label: Main image
+        type: image
+        required: true
+        description: 'Large banner at the top of the project page. **Landscape, at least 2400 × 1300 px.** Images are cropped to fit, so keep the subject centred.'
+      - name: image
+        label: Card image
+        type: image
+        description: 'Optional thumbnail for project cards. **Landscape, at least 1600 × 1200 px.** Uses the main image if empty.'
+      - name: imageAlt
+        label: Image description (for accessibility)
+        type: string
+      - name: details
+        label: Project details
+        type: object
+        fields:
+          - { name: client, label: Client, type: string }
+          - { name: year, label: Year, type: string }
+          - { name: services, label: Services, type: string }
+          - { name: location, label: Location, type: string }
+          - { name: duration, label: Duration, type: string }
+      - name: before
+        label: The challenge (points)
+        type: string
+        list: true
+      - name: after
+        label: The outcome (points)
+        type: string
+        list: true
+      - name: testimonial
+        label: Client testimonial
+        type: object
+        fields:
+          - { name: quote, label: Quote, type: text }
+          - { name: name, label: Name, type: string }
+          - { name: role, label: Role and company, type: string }
+          - name: avatar
+            label: Photo
+            type: image
+            description: 'Square, at least 200 × 200 px.'
+      - name: closingParagraph
+        label: Closing paragraph
+        type: text
+      - name: body
+        label: Project story
+        type: rich-text
+        options:
+          format: markdown
+
+  # ------------------------------------------------------------------
+  - name: banners
+    label: Homepage banners
+    type: file
+    path: data/hero-banners.json
+    fields:
+      - name: banners
+        label: Rotating banner cards
+        type: object
+        list:
+          min: 6
+          collapsible:
+            collapsed: true
+            summary: '{index}. {title}'
+        description: 'The cards that rotate under the homepage hero. Keep at least 6 for a full wheel.'
+        fields:
+          - name: title
+            label: Title
+            type: string
+            required: true
+            description: 'Short, 2–3 words.'
+          - name: image
+            label: Image
+            type: image
+            required: true
+            description: '**Square, at least 1000 × 1000 px.** Cropped to fit.'
+          - name: imageAlt
+            label: Image description (for accessibility)
+            type: string
+          - name: icon
+            label: Icon
+            type: select
+            default: ns-shape-1
+            options:
+              values:
+                - { value: ns-shape-1, label: Shape 1 }
+                - { value: ns-shape-8, label: Shape 2 }
+                - { value: ns-shape-12, label: Shape 3 }
+                - { value: ns-shape-18, label: Shape 4 }
+                - { value: ns-shape-24, label: Shape 5 }
+                - { value: ns-shape-28, label: Shape 6 }
+                - { value: ns-shape-36, label: Shape 7 }
+                - { value: ns-shape-42, label: Shape 8 }
+                - { value: ns-shape-48, label: Shape 9 }
+                - { value: ns-shape-56, label: Shape 10 }
+                - { value: ns-shape-60, label: Shape 11 }
+                - { value: ns-shape-70, label: Shape 12 }
+                - { value: ns-shape-72, label: Shape 13 }
+                - { value: ns-shape-84, label: Shape 14 }
+
+  # ------------------------------------------------------------------
+  - name: clients
+    label: Client logos
+    type: file
+    path: data/clients.json
+    fields:
+      - name: clients
+        label: Clients
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{name}'
+        description: 'Shown in the homepage logo strip and the About page. Logos are automatically displayed in white.'
+        fields:
+          - name: name
+            label: Client name
+            type: string
+            required: true
+          - name: logo
+            label: Logo
+            type: image
+            required: true
+            description: '**PNG or SVG with a transparent background**, at least 200 px tall.'
+          - name: height
+            label: Display size (px)
+            type: number
+            default: 36
+            description: 'Adjust so the logo looks balanced next to the others: around 26 for long wordmarks, 40–50 for tall or square marks.'

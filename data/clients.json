@@ -1,0 +1,54 @@
+{
+  "clients": [
+    {
+      "name": "African Originals",
+      "logo": "/images/clients/african-originals.png",
+      "height": 43
+    },
+    {
+      "name": "Grounded",
+      "logo": "/images/clients/grounded.png",
+      "height": 27
+    },
+    {
+      "name": "Hellena's Kitchen",
+      "logo": "/images/clients/hellenas-kitchen.png",
+      "height": 44
+    },
+    {
+      "name": "Kenya Airways",
+      "logo": "/images/clients/kenya-airways.png",
+      "height": 30
+    },
+    {
+      "name": "Kenya Railways",
+      "logo": "/images/clients/kenya-railways.png",
+      "height": 52
+    },
+    {
+      "name": "Ministry of Information, Communications and the Digital Economy",
+      "logo": "/images/clients/ministry-of-ict.png",
+      "height": 29
+    },
+    {
+      "name": "Silentnight",
+      "logo": "/images/clients/silentnight.png",
+      "height": 38
+    },
+    {
+      "name": "Sportsbet.io",
+      "logo": "/images/clients/sportsbet.png",
+      "height": 26
+    },
+    {
+      "name": "WRC World Rally Championship",
+      "logo": "/images/clients/wrc.png",
+      "height": 40
+    },
+    {
+      "name": "Zoho",
+      "logo": "/images/clients/zoho.png",
+      "height": 41
+    }
+  ]
+}

@@ -1,12 +1,12 @@
 import { cn } from '@/utils/cn';
-import Image, { type StaticImageData } from 'next/image';
+import Image from 'next/image';
 import { forwardRef } from 'react';
 
 interface HeroCardProps {
   title: string;
   icon: string;
-  image: StaticImageData;
-  imageAlt: string;
+  image: string;
+  imageAlt?: string;
   priority?: boolean;
 }
 
@@ -23,11 +23,12 @@ const HeroCard = forwardRef<HTMLDivElement, HeroCardProps>(function HeroCard(
           aria-hidden="true"
         />
       </div>
-      <figure className="h-81.25 w-full overflow-hidden rounded-2xl">
+      <figure className="relative h-81.25 w-full overflow-hidden rounded-2xl">
         <Image
           src={image}
-          alt={imageAlt}
-          className="size-full object-cover"
+          alt={imageAlt ?? title}
+          fill
+          className="object-cover"
           priority={priority}
           loading={priority ? 'eager' : 'lazy'}
           sizes="354px"

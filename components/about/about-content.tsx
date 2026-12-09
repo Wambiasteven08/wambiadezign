@@ -1,7 +1,6 @@
 import RevealAnimation from '@/components/animation/reveal-animation';
 import Badge from '@/components/shared/ui/badge/badge';
 import { marqueeLogos } from '@/data/marquee-logos';
-import Image from 'next/image';
 
 /* ---------------------------------------------------------------
    Wambia Dezign – About page content
@@ -188,11 +187,13 @@ export const AboutClients = () => (
           <ul className="grid grid-cols-2 gap-x-8 gap-y-10 sm:grid-cols-3 lg:grid-cols-5">
             {marqueeLogos.map((logo) => (
               <li key={logo.alt} className="flex h-20 items-center justify-center">
-                <Image
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
                   src={logo.src}
                   alt={logo.alt}
+                  loading="lazy"
                   style={{ height: Math.round(logo.height * 1.1) }}
-                  className="w-auto max-w-full object-contain opacity-70 transition-opacity duration-300 hover:opacity-100"
+                  className="w-auto max-w-full object-contain brightness-0 invert opacity-70 transition-opacity duration-300 hover:opacity-100"
                 />
               </li>
             ))}

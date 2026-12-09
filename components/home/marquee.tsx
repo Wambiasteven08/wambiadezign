@@ -2,7 +2,6 @@
 
 import RevealAnimation from '@/components/animation/reveal-animation';
 import { marqueeLogos } from '@/data/marquee-logos';
-import Image from 'next/image';
 import FastMarquee from 'react-fast-marquee';
 
 const Marquee = () => {
@@ -13,11 +12,13 @@ const Marquee = () => {
           <div className="flex w-max items-center gap-x-14 pl-14 md:gap-x-20 md:pl-20">
             {marqueeLogos.map((logo) => (
               <figure key={logo.alt} className="flex h-16 shrink-0 items-center">
-                <Image
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img
                   src={logo.src}
                   alt={logo.alt}
+                  loading="lazy"
                   style={{ height: Math.round(logo.height * 1.15) }}
-                  className="w-auto opacity-70 transition-opacity duration-300 hover:opacity-100"
+                  className="w-auto brightness-0 invert opacity-70 transition-opacity duration-300 hover:opacity-100"
                 />
               </figure>
             ))}
