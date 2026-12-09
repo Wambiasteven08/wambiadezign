@@ -8,7 +8,7 @@ import Link from 'next/link';
    Stacks and centres on small screens. */
 const Footer = () => {
   return (
-    <footer className="footer relative z-0 mt-20 bg-[#050505]">
+    <footer className="footer relative z-0 bg-[#050505]">
       <div className="main-container">
         <RevealAnimation delay={0.1} offset={10} start="top 105%">
           <div className="grid grid-cols-1 items-center gap-y-8 py-14 md:grid-cols-3 md:py-16">
