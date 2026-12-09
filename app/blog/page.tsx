@@ -16,7 +16,7 @@ const BlogPage = () => {
   const featuredPosts = posts.slice(0, 3);
 
   return (
-    <div className="bg-background-13">
+    <div>
       <FeaturedBlog posts={featuredPosts} />
       <LearnBlog posts={posts} />
       <Cta />

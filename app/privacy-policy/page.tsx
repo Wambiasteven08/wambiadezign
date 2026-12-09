@@ -10,7 +10,7 @@ export const metadata: Metadata = generateMetadata(
 
 const PrivacyPolicyPage = () => {
   return (
-    <div className="bg-background-13">
+    <div>
       <Privacy />
       <Cta />
     </div>

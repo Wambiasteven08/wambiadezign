@@ -104,10 +104,7 @@ const Hero = () => {
       </div>
 
       <RevealAnimation delay={0.5}>
-        <div className="relative overflow-hidden">
-          <div className="pointer-events-none absolute top-0 left-0 z-10 h-full bg-linear-to-r from-background-13 to-transparent sm:w-24" />
-          <div className="pointer-events-none absolute top-0 right-0 z-10 h-full bg-linear-to-l from-background-13 to-transparent sm:w-24" />
-          <div className="pointer-events-none absolute bottom-0 left-0 z-10 h-24 w-full bg-linear-to-t from-background-13 to-transparent" />
+        <div className="relative overflow-hidden [mask-image:linear-gradient(to_right,transparent,black_6rem,black_calc(100%-6rem),transparent)]">
 
           <HeroRotatingCards />
         </div>

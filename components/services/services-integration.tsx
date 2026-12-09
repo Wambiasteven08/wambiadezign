@@ -17,7 +17,7 @@ const ServicesIntegration = () => {
     .slice(0, 3);
 
   return (
-    <section className="bg-background-2 overflow-hidden pt-[100px] pb-[100px] lg:pt-[200px]">
+    <section className="overflow-hidden pt-[100px] pb-[100px] lg:pt-[200px]">
       <div className="main-container">
         <div className="grid grid-cols-1 items-center justify-center gap-y-28 sm:gap-y-10 md:gap-y-20 lg:mb-[120px] lg:grid-cols-2 lg:gap-[100px]">
           <div className="max-lg:order-0">

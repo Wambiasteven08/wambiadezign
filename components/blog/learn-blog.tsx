@@ -28,7 +28,7 @@ const LearnBlog = ({ posts }: LearnBlogProps) => {
       : posts.filter((post) => post.tag.toLowerCase() === activeCategory.toLowerCase());
 
   return (
-    <section className="bg-background-2 py-14 md:py-[100px]">
+    <section className="py-14 md:py-[100px]">
       <div className="main-container">
         {/* desktop tabs */}
         <div

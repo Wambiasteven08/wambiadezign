@@ -36,7 +36,7 @@ const useCases = [
 
 const ServicesUseCases = () => {
   return (
-    <section className="bg-background-2 pt-[80px] pb-[80px] xl:pb-[200px]">
+    <section className="pt-[80px] pb-[80px] xl:pb-[200px]">
       <div className="main-container">
         <div className="mb-[70px] flex flex-col items-center justify-between gap-6 lg:flex-row lg:items-end lg:gap-16">
           <div className="flex-1 text-center lg:text-left">

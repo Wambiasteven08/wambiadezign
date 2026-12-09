@@ -8,7 +8,7 @@ import FastMarquee from 'react-fast-marquee';
 
 const Reviews = () => {
   return (
-    <section className="overflow-hidden bg-background-3 py-12 md:py-20 lg:py-28">
+    <section className="overflow-hidden py-12 md:py-20 lg:py-28">
       <div className="main-container">
         <div className="mx-auto mb-10 max-w-[804px] space-y-5 text-center md:mb-8 lg:mb-14">
           <RevealAnimation delay={0.1}>

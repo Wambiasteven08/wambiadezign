@@ -11,7 +11,7 @@ export const metadata: Metadata = generateMetadata(
 
 const ContactPage = () => {
   return (
-    <div className="bg-background-13">
+    <div>
       <Contact />
       <ContactMap />
       <Cta />

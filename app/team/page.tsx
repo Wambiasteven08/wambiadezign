@@ -13,7 +13,7 @@ export const metadata: Metadata = generateMetadata(
 
 const TeamPage = () => {
   return (
-    <div className="bg-background-13">
+    <div>
       <Teams />
       <Experience />
       <Testimonial />

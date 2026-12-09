@@ -11,7 +11,7 @@ export const metadata: Metadata = generateMetadata(
 
 const ProcessPage = () => {
   return (
-    <div className="bg-background-13">
+    <div>
       <ProcessSteps />
       <ProcessFaq />
       <Cta />

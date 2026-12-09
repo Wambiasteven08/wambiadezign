@@ -1,12 +1,10 @@
 import About from '@/components/home/about';
 import CircularCard from '@/components/home/circular-card';
-import Faq from '@/components/home/faq';
 import FunFacts from '@/components/home/fun-facts';
 import Hero from '@/components/home/hero';
 import Process from '@/components/home/process';
 import Projects from '@/components/home/projects';
 import Services from '@/components/home/services';
-import Squads from '@/components/home/squads';
 import Testimonial from '@/components/home/testimonial';
 import TrustedByClients from '@/components/home/trusted-by-clients';
 import Cta from '@/components/shared/cta';
@@ -20,7 +18,7 @@ export const metadata: Metadata = generateMetadata(
 
 const HomePage = () => {
   return (
-    <div className="bg-background-13">
+    <div>
       <Hero />
       <CircularCard />
       <About />
@@ -28,10 +26,8 @@ const HomePage = () => {
       <Process />
       <Projects />
       <TrustedByClients />
-      <Squads />
       <FunFacts />
       <Testimonial />
-      <Faq />
       <Cta />
     </div>
   );

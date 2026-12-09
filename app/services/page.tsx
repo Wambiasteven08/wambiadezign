@@ -12,7 +12,7 @@ export const metadata: Metadata = generateMetadata(
 
 const ServicesPage = () => {
   return (
-    <div className="bg-background-13">
+    <div>
       <ServicesGrid />
       <ServicesIntegration />
       <ServicesUseCases />

@@ -30,7 +30,7 @@ const ServiceDetailsPage = async ({ params }: { params: Promise<{ slug: string }
   const data = doc.data as Partial<ServiceDetail>;
 
   return (
-    <div className="bg-background-13">
+    <div>
       <Content data={data} content={doc.content} />
       <Cta />
     </div>

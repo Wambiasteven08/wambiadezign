@@ -7,7 +7,7 @@ import Link from 'next/link';
 
 const NotFound = () => {
   return (
-    <section className="bg-background-13 pt-20 md:pt-25 lg:pt-39">
+    <section className="pt-20 md:pt-25 lg:pt-39">
       <div className="main-container">
         <RevealAnimation delay={0.1}>
           <div className="relative w-full overflow-hidden rounded-2xl p-8">

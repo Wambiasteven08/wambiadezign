@@ -5,7 +5,7 @@ import ButtonPrimarySubmit from '@/components/shared/ui/button/button-primary-su
 
 const Contact = () => {
   return (
-    <section className="bg-background-2 pt-14 pb-14 md:pt-16 md:pb-16 lg:pt-[88px] lg:pb-[88px] xl:pt-[200px] xl:pb-[200px]">
+    <section className="pt-14 pb-14 md:pt-16 md:pb-16 lg:pt-[88px] lg:pb-[88px] xl:pt-[200px] xl:pb-[200px]">
       <div className="main-container space-y-[70px]">
         <div className="mx-auto max-w-[650px] space-y-5 text-center">
           <RevealAnimation delay={0.2}>

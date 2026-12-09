@@ -31,7 +31,7 @@ const BlogDetailsPage = async ({ params }: { params: Promise<{ slug: string }> }
   const data = doc.data as Partial<BlogPost>;
 
   return (
-    <div className="bg-background-13">
+    <div>
       <DetailsBody data={data} content={doc.content} />
       <RelatedBlog currentSlug={slug} />
       <Cta />

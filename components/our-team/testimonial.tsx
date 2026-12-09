@@ -9,7 +9,7 @@ import FastMarquee from 'react-fast-marquee';
 
 const Testimonial = () => {
   return (
-    <section className="bg-background-2 overflow-hidden pt-20 pb-14 md:pt-24 md:pb-16 lg:pt-[150px] lg:pb-[88px] xl:pt-[200px] xl:pb-[100px]">
+    <section className="overflow-hidden pt-20 pb-14 md:pt-24 md:pb-16 lg:pt-[150px] lg:pb-[88px] xl:pt-[200px] xl:pb-[100px]">
       <div className="mx-auto max-w-[1440px] px-4 md:px-[67px]">
         <div className="mb-[70px] text-center">
           <RevealAnimation delay={0.1}>

@@ -16,7 +16,7 @@ const ProjectsPage = () => {
   const projects = getMarkDownData<ProjectDetail>('data/projects', false, 'order');
 
   return (
-    <div className="bg-background-13">
+    <div>
       <ProjectsHero />
       <ProjectsGrid projects={projects} />
       <WhyUs />

@@ -13,7 +13,7 @@ export const metadata: Metadata = generateMetadata(
 
 const FeaturesPage = () => {
   return (
-    <div className="bg-background-13">
+    <div>
       <Features />
       <Team
         title="The creative minds behind Wambia Dezign"
