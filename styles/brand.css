@@ -196,3 +196,10 @@ body {
 .intro-seen #wd-intro {
   display: none;
 }
+
+/* Animated (line-by-line) text: use normal wrapping so the measured lines
+   match what is shown. Balanced/pretty wrapping made lines re-wrap. */
+[data-text-reveal],
+[data-text-reveal] * {
+  text-wrap: wrap;
+}
