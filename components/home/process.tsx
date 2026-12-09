@@ -19,14 +19,14 @@ const Process = () => {
 
             <div className="flex flex-col items-center gap-y-5 lg:flex-row lg:items-start lg:gap-x-14 lg:gap-y-0">
               <TextReveal delay={0.2}>
-                <h2 className="max-w-172.75 text-center lg:text-left">
+                <h2 className="text-center lg:w-1/2 lg:text-left">
                   From concept to conversion— a process built for real results
                 </h2>
               </TextReveal>
 
-              <div className="flex max-w-135.75 flex-col items-center gap-y-8 lg:items-start">
+              <div className="flex flex-col items-center gap-y-8 lg:w-1/2 lg:items-start lg:pt-2">
                 <TextReveal delay={0.3}>
-                  <p className="w-full max-w-135.75 text-center lg:text-left">
+                  <p className="w-full max-w-135.75 text-center lg:mx-0 lg:text-left">
                     Our goal is not just to deliver a finished product, but to create an experience
                     that connects with users, performs flawlessly, and drives measurable growth for
                     your business.
