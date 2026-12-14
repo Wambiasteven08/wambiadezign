@@ -1,14 +1,14 @@
 ---
-title: FinovaX Pro
+title: "Royal Carat "
 titleItalic: platform redesign
 excerpt: Advanced Financial Intelligence Platform
-heroImage: /images/opai-img-480.jpg
 order: 1
 showHomePage: true
-image: /images/ns-img-15.jpg
+heroImage: /images/main-banner-01.jpg
+image: /images/card-banner-01.jpg
 details:
   client: James Okonkwo
-  year: '2025'
+  year: "2025"
   services: UX, Design system
   location: Remote
   duration: 10 weeks
@@ -25,13 +25,15 @@ after:
   - Faster onboarding and a measurable lift in activation.
   - Support tickets tied to confusion dropped sharply.
 testimonial:
+  quote: >-
+    Wambia Dezign untangled years of feature creep. They made the complex feel
+    simple without dumbing anything down for our power users.
   name: James Okonkwo
   role: Head of Product, FinovaX
-  avatar: /images/ns-avatar-15.png
-  quote: Wambia Dezign untangled years of feature creep. They made the complex feel simple without dumbing anything down for our power users.
-closingParagraph: FinovaX now ships new features on a foundation built for clarity and scale—without sacrificing the depth power users rely on.
+closingParagraph: >-
+  FinovaX now ships new features on a foundation built for clarity and
+  scale—without sacrificing the depth power users rely on.
 ---
-
 FinovaX Pro packed powerful financial intelligence into an interface that overwhelmed new users. We partnered with their team on a full UX redesign and design system, simplifying complex data into clear, actionable views—without sacrificing depth for power users.
 
 ### Powerful features hidden behind a steep learning curve.
