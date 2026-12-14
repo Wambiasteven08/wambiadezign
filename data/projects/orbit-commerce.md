@@ -1,14 +1,14 @@
 ---
-title: Orbit Commerce
-titleItalic: ecommerce rebuild
+title: Fruit & Nut Granola
+titleItalic: Packaging Design
 excerpt: Scalable E-commerce Experience Platform
-heroImage: /images/opai-img-481.jpg
 order: 2
 showHomePage: true
-image: /images/ns-img-16.jpg
+heroImage: /images/fn-main-banner-01.jpg
+image: /images/fn-card-banner-01.jpg
 details:
   client: James Okonkwo
-  year: '2025'
+  year: "2025"
   services: UX, Ecommerce
   location: Remote
   duration: 12 weeks
@@ -25,13 +25,17 @@ after:
   - A modular design system for seasonal campaigns.
   - Phased rollout with no downtime.
 testimonial:
+  quote: >-
+    We knew the site was holding us back, but we couldn't afford a six-month
+    rebuild that paused revenue. Wambia Dezign scoped the work clearly, kept us
+    in the loop weekly, and launched without a single day of downtime.
   name: James Okonkwo
   role: VP of Ecommerce, Orbit Commerce
-  avatar: /images/ns-avatar-18.png
-  quote: We knew the site was holding us back, but we couldn't afford a six-month rebuild that paused revenue. Wambia Dezign scoped the work clearly, kept us in the loop weekly, and launched without a single day of downtime.
-closingParagraph: The numbers speak for themselves—conversion up, bounce rate down, and the team finally has a store they're proud to market. Wambia Dezign didn't just deliver a website; they delivered a platform Orbit can grow on for years.
+closingParagraph: >-
+  The numbers speak for themselves—conversion up, bounce rate down, and the team
+  finally has a store they're proud to market. Wambia Dezign didn't just deliver
+  a website; they delivered a platform Orbit can grow on for years.
 ---
-
 Orbit Commerce came to Wambia Dezign with a storefront that couldn't keep pace with growth—slow load times, a fragmented checkout flow, and a mobile experience that was costing sales. We led a full platform rebuild: brand refresh, UX redesign, headless commerce architecture, and a performance-first launch strategy. The result was a faster, clearer shopping experience built to convert at every touchpoint.
 
 ### A legacy store that was losing customers at checkout.
