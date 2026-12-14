@@ -34,7 +34,7 @@ closingParagraph: >-
   FinovaX now ships new features on a foundation built for clarity and
   scale—without sacrificing the depth power users rely on.
 ---
-FinovaX Pro packed powerful financial intelligence into an interface that overwhelmed new users. We partnered with their team on a full UX redesign and design system, simplifying complex data into clear, actionable views—without sacrificing depth for power users.
+Royal Carat packed powerful financial intelligence into an interface that overwhelmed new users. We partnered with their team on a full UX redesign and design system, simplifying complex data into clear, actionable views—without sacrificing depth for power users.
 
 ### Powerful features hidden behind a steep learning curve.
 
