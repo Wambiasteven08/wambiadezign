@@ -129,6 +129,21 @@
       "name": "Hilton Garden Inn",
       "logo": "/images/hilton-garden-inn-09.svg",
       "height": 40
+    },
+    {
+      "name": "Janus Continental Group",
+      "logo": "/images/jcg-group-09.svg",
+      "height": 36
+    },
+    {
+      "name": "Dufry",
+      "logo": "/images/dufry-09.svg",
+      "height": 36
+    },
+    {
+      "name": "Kenya Revenue Authority",
+      "logo": "/images/kra-09.svg",
+      "height": 36
     }
   ]
 }
