@@ -114,6 +114,11 @@
       "name": "Saif Real Estate",
       "logo": "/images/saif-real-estate-09.svg",
       "height": 36
+    },
+    {
+      "name": "Nairobi Coffee Exchange",
+      "logo": "/images/nairobi-coffee-exchange-09.svg",
+      "height": 36
     }
   ]
 }
