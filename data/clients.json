@@ -104,6 +104,11 @@
       "name": "The Olive Oryx",
       "logo": "/images/the-olive-oryx-05.svg",
       "height": 36
+    },
+    {
+      "name": "City Blue Hotels",
+      "logo": "/images/cityblue-hotels-09.svg",
+      "height": 36
     }
   ]
 }
