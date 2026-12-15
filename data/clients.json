@@ -109,6 +109,11 @@
       "name": "City Blue Hotels",
       "logo": "/images/cityblue-hotels-09.svg",
       "height": 36
+    },
+    {
+      "name": "Saif Real Estate",
+      "logo": "/images/saif-real-estate-09.svg",
+      "height": 36
     }
   ]
 }
