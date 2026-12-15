@@ -49,6 +49,61 @@
       "name": "Zoho",
       "logo": "/images/clients/zoho.png",
       "height": 41
+    },
+    {
+      "name": "Banana Pay",
+      "logo": "/images/banana-pay-05.svg",
+      "height": 36
+    },
+    {
+      "name": "Basic Realty",
+      "logo": "/images/basic-realty-05.svg",
+      "height": 36
+    },
+    {
+      "name": "Boma Yangu",
+      "logo": "/images/boma-yangu-05.svg",
+      "height": 36
+    },
+    {
+      "name": "Farman Real Estate",
+      "logo": "/images/farman-real-estate-05.svg",
+      "height": 36
+    },
+    {
+      "name": "Mandevu",
+      "logo": "/images/mandevu-05.svg",
+      "height": 36
+    },
+    {
+      "name": "NG-CDF",
+      "logo": "/images/ng-cdf-05.svg",
+      "height": 36
+    },
+    {
+      "name": "RedBull",
+      "logo": "/images/redbull-05.svg",
+      "height": 36
+    },
+    {
+      "name": "Riara Schools",
+      "logo": "/images/riara-schools-05.svg",
+      "height": 36
+    },
+    {
+      "name": "Sauti Sessions",
+      "logo": "/images/sauti-sessions-05.svg",
+      "height": 36
+    },
+    {
+      "name": "Summer Tides",
+      "logo": "/images/summer-tides-05.svg",
+      "height": 36
+    },
+    {
+      "name": "The Olive Oryx",
+      "logo": "/images/the-olive-oryx-05.svg",
+      "height": 36
     }
   ]
 }
