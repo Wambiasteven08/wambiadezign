@@ -119,6 +119,16 @@
       "name": "Nairobi Coffee Exchange",
       "logo": "/images/nairobi-coffee-exchange-09.svg",
       "height": 55
+    },
+    {
+      "name": "Women In International Security",
+      "logo": "/images/wiis-09.svg",
+      "height": 40
+    },
+    {
+      "name": "Hilton Garden Inn",
+      "logo": "/images/hilton-garden-inn-09.svg",
+      "height": 40
     }
   ]
 }
